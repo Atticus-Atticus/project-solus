@@ -13,11 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://bgeadqxeitvap" path="res://Scenes/Objects/DoorObjectHome.tscn" id="9_fce30"]
 [ext_resource type="Texture2D" uid="uid://c2rcdbe07c4xw" path="res://Temp Textures/TempTextureBlue.png" id="10_unp4q"]
 [ext_resource type="PackedScene" uid="uid://drbinwxqdhmbn" path="res://Scenes/Objects/tutorial_door.tscn" id="12_x7ktj"]
-[ext_resource type="PackedScene" uid="uid://dxd5e17wrkapr" path="res://Models/Ship/Calihan Ship.gltf" id="14_jss2i"]
-[ext_resource type="PackedScene" uid="uid://6lu31r05ib36" path="res://Particles/thruster_effect.tscn" id="15_reklg"]
 [ext_resource type="Texture2D" uid="uid://bmvbyikpfi6he" path="res://Models/Textures/Secret .png" id="17_d4b3c"]
 [ext_resource type="PackedScene" uid="uid://b45p76r754ycy" path="res://Scenes/Objects/DoorInteractionObject.tscn" id="17_unp4q"]
-[ext_resource type="PackedScene" uid="uid://32a206g6l5m4" path="res://Scenes/Objects/Player.tscn" id="19_uauxw"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_uauxw"]
 shader = ExtResource("2_d4b3c")
@@ -138,7 +135,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("17_d4b3c")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -2742,40 +2739,7 @@ transform = Transform3D(0.99999994, 0, 0, 0, 1.5, 0, 0, 0, 3, -19.5, 5.5, -69)
 
 [node name="Background" type="Node3D" parent="." unique_id=2067783619]
 
-[node name="blockbench_export6" parent="Background" unique_id=1987038473 instance=ExtResource("14_jss2i")]
-transform = Transform3D(2.6135747, -4.7348948, -2.598076, 3.6742349, 3.6742349, -2.9999998, 3.9584374, -0.28420293, 4.5000005, 24, 4, 4)
-
-[node name="Thruster Effect" parent="Background/blockbench_export6" unique_id=711331580 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, 0.142942, 0.166796, 0.411317)
-
-[node name="Thruster Effect3" parent="Background/blockbench_export6" unique_id=1087905401 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, -0.144602, 0.166796, 0.411317)
-
-[node name="Thruster Effect2" parent="Background/blockbench_export6" unique_id=821047441 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, 0.159636, 0.0657587, 0.126627)
-
-[node name="Thruster Effect4" parent="Background/blockbench_export6" unique_id=296511509 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, -0.158084, 0.0657587, 0.126627)
-
-[node name="blockbench_export7" parent="Background" unique_id=1241881823 instance=ExtResource("14_jss2i")]
-transform = Transform3D(25.000004, 0, -43.30127, 0, 50, 0, 43.30127, 0, 25.000004, -73, -12, 9)
-
-[node name="Thruster Effect" parent="Background/blockbench_export7" unique_id=1616786806 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, 0.142942, 0.166796, 0.411317)
-
-[node name="Thruster Effect3" parent="Background/blockbench_export7" unique_id=1145091330 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, -0.144602, 0.166796, 0.411317)
-
-[node name="Thruster Effect2" parent="Background/blockbench_export7" unique_id=1549272601 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, 0.159636, 0.0657587, 0.126627)
-
-[node name="Thruster Effect4" parent="Background/blockbench_export7" unique_id=1143377734 instance=ExtResource("15_reklg")]
-transform = Transform3D(-2.18557e-09, 0, -0.05, 0, 0.05, 0, 0.05, 0, -2.18557e-09, -0.158084, 0.0657587, 0.126627)
-
 [node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1374621128]
 transform = Transform3D(0.46466818, 0, 0, 0, 0.5463561, 0, 0, 0, 1, -43.97285, 1.9753287, -22.968985)
 billboard = 2
 sprite_frames = SubResource("SpriteFrames_21jvv")
-
-[node name="Player" parent="." unique_id=1048792437 instance=ExtResource("19_uauxw")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0.7455697, 0)

@@ -615,6 +615,7 @@ anim_player = NodePath("AnimationPlayer")
 anim_tree = NodePath("AnimationTree")
 
 [node name="Root Base Model M" type="Node3D" parent="." unique_id=1032126999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 
 [node name="Skeleton3D" type="Skeleton3D" parent="Root Base Model M" unique_id=1245928108]
 bones/0/name = "Root Base Model M_2"
@@ -636,7 +637,7 @@ bones/2/parent = 1
 bones/2/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.04375, 0)
 bones/2/enabled = true
 bones/2/position = Vector3(0, -0.04375, 0)
-bones/2/rotation = Quaternion(-0.016347077, 0, 0, 0.9998664)
+bones/2/rotation = Quaternion(-0.019888716, 0, 0, 0.9998023)
 bones/2/scale = Vector3(1, 1, 1)
 bones/3/name = "Neck"
 bones/3/parent = 2
@@ -650,7 +651,7 @@ bones/4/parent = 3
 bones/4/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0125, -0.0015625)
 bones/4/enabled = true
 bones/4/position = Vector3(0, 0.0125, -0.0015625)
-bones/4/rotation = Quaternion(-0.059945084, 0, 0, 0.9982018)
+bones/4/rotation = Quaternion(-0.06348054, 0, 0, 0.9979831)
 bones/4/scale = Vector3(1, 1, 1)
 bones/5/name = "Face"
 bones/5/parent = 4
@@ -727,14 +728,14 @@ bones/15/parent = 2
 bones/15/rest = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, 0.09375, 0.178125, -0.0015625)
 bones/15/enabled = true
 bones/15/position = Vector3(0.09375, 0.178125, -0.0015625)
-bones/15/rotation = Quaternion(0.016280534, 0.0014243621, 0.087144114, 0.9960617)
+bones/15/rotation = Quaternion(0.019813033, 0.001733416, 0.08713854, 0.99599767)
 bones/15/scale = Vector3(1, 1, 1)
 bones/16/name = "Right Lower Arm"
 bones/16/parent = 15
 bones/16/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0015625, -0.1328125, 0)
 bones/16/enabled = true
 bones/16/position = Vector3(0.0015625, -0.1328125, 0)
-bones/16/rotation = Quaternion(0.016307734, -0.0010688653, -0.0653944, 0.9977257)
+bones/16/rotation = Quaternion(0.019846134, -0.0013007844, -0.0653902, 0.9976616)
 bones/16/scale = Vector3(1, 1, 1)
 bones/17/name = "Right Hand"
 bones/17/parent = 16
@@ -790,14 +791,14 @@ bones/24/parent = 2
 bones/24/rest = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -0.09375, 0.178125, -0.0015625)
 bones/24/enabled = true
 bones/24/position = Vector3(-0.09375, 0.178125, -0.0015625)
-bones/24/rotation = Quaternion(0.016280534, -0.0014243621, -0.087144114, 0.9960617)
+bones/24/rotation = Quaternion(0.019813033, -0.001733416, -0.08713854, 0.99599767)
 bones/24/scale = Vector3(1, 1, 1)
 bones/25/name = "Left Lower Arm"
 bones/25/parent = 24
 bones/25/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0015625, -0.1328125, 0)
 bones/25/enabled = true
 bones/25/position = Vector3(-0.0015625, -0.1328125, 0)
-bones/25/rotation = Quaternion(0.016307734, 0.0010688653, 0.0653944, 0.9977257)
+bones/25/rotation = Quaternion(0.019846134, 0.0013007844, 0.0653902, 0.9976616)
 bones/25/scale = Vector3(1, 1, 1)
 bones/26/name = "Left Hand"
 bones/26/parent = 25
@@ -923,7 +924,7 @@ parameters/OneShot/internal_active = false
 parameters/OneShot/request = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1782654572]
-transform = Transform3D(0.20089965, 0, 0, 0, 0.9241691, 0, 0, 0, 0.1533515, 0, 0.465073, 0)
+transform = Transform3D(0.20089965, 0, 0, 0, 0.9241691, 0, 0, 0, 0.1533515, 0, -0.037028536, -0.009181306)
 shape = SubResource("BoxShape3D_1awqx")
 debug_color = Color(0.9958388, 0, 0.18939912, 1)
 
@@ -944,5 +945,6 @@ stream = ExtResource("22_4y6pr")
 volume_db = -80.0
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1231807142]
+path_height_offset = -0.5
 debug_enabled = true
 debug_path_custom_color = Color(1, 0, 0, 1)

@@ -1,54 +1,85 @@
 extends Node3D
 
-@export var yaw_speed := 1.5
-@export var pitch_speed := 1.5
-@export var pitch_min_deg := -35.0
-@export var pitch_max_deg := 35.0
-@export var starting_rotation: Vector3
+@onready var camera_3d: Camera3D = $Hinge/Camera3D
+@onready var hinge: Node3D = $Hinge
+@onready var anim: AnimationPlayer = $AnimationPlayer
 
-var in_trigger := false
-var character: Node3D = null
+var is_tracking = false
+var returning_to_idle = false
 
-@onready var yaw_pivot: Node3D = $YawPivot
-@onready var pitch_pivot: Node3D = $YawPivot/PitchPivot
-@onready var cam: Camera3D = $YawPivot/PitchPivot/Camera3D
+var saved_rotation: Vector3
 
+@export var tracking_speed: float = 2.5
+@export var return_speed: float = 2.5
 
-func _ready() -> void:
-	yaw_pivot.set_rotation_degrees(starting_rotation)
+var in_trigger = false
+# Used to determine whether something has entered the trigger. default false
+
+var character
+# Used to determine what the camera will look at
+
 
 func _process(delta: float) -> void:
-	if not (in_trigger and character):
-		return
 
-	#YAW (horizontal)
-	var to_target := character.global_position - yaw_pivot.global_position
-	to_target.y = 0.0
-	if to_target.length() > 0.001:
-		var desired_yaw := atan2(to_target.x, to_target.z) # radians
-		yaw_pivot.rotation.y = lerp_angle(yaw_pivot.rotation.y, desired_yaw, 1.0 - exp(-yaw_speed * delta))
+	# Character detected
+	if in_trigger and character != null:
 
-	#PITCH (vertical)
-	var to_target_full := character.global_position - pitch_pivot.global_position
-	var flat_dist := Vector2(to_target_full.x, to_target_full.z).length()
-	var desired_pitch := -atan2(to_target_full.y, flat_dist)
-	var min_r := deg_to_rad(pitch_min_deg)
-	var max_r := deg_to_rad(pitch_max_deg)
-	desired_pitch = clamp(desired_pitch, min_r, max_r)
+		# Transition into tracking
+		if not is_tracking:
+			anim.pause()
+			saved_rotation = hinge.global_rotation
+			is_tracking = true
+			returning_to_idle = false
 
-	pitch_pivot.rotation.x = lerp_angle(pitch_pivot.rotation.x, desired_pitch, 1.0 - exp(-pitch_speed * delta))
+		# Track character
+		var target_rotation = hinge.global_transform.looking_at(
+			character.global_position,
+			Vector3.UP
+		).basis.get_euler()
 
-	# make current
-	#if not cam.is_current():
-		#cam.make_current()
+		# Clamp camera pitch (X axis)
+		target_rotation.x = clamp(
+			target_rotation.x,
+			deg_to_rad(-60.0),
+			deg_to_rad(45.0)
+		)
 
-	# Zoom (clamp added so it can't go silly)
+		# Smoothly rotate towards character
+		hinge.global_rotation = hinge.global_rotation.slerp(
+			target_rotation,
+			tracking_speed * delta
+		)
+
+	# Character no longer detected
+	elif is_tracking:
+
+		is_tracking = false
+		returning_to_idle = true
+
+	# Return to saved rotation
+	if returning_to_idle:
+
+		var current_rotation = hinge.global_rotation
+
+		hinge.global_rotation = hinge.global_rotation.slerp(
+			saved_rotation,
+			return_speed * delta
+		)
+
+		# Check if camera has nearly returned to original rotation
+		if current_rotation.distance_to(saved_rotation) < 0.02:
+
+			hinge.global_rotation = saved_rotation
+			returning_to_idle = false
+			anim.play("CamIdle")
+
+	# Camera FOV controls
 	if Input.is_action_pressed("F_Key"):
-		cam.fov = clamp(cam.fov + 0.5, 30.0, 110.0)
+		camera_3d.fov = clamp(camera_3d.fov + 0.5, 30.0, 110.0)
+
 	if Input.is_action_pressed("R_Key"):
-		cam.fov = clamp(cam.fov - 0.5, 30.0, 110.0)
-	if Input.is_action_just_pressed("Debug"):
-		print(cam.fov)
+		camera_3d.fov = clamp(camera_3d.fov - 0.5, 30.0, 110.0)
+
 
 func _make_cam_current():
-	cam.make_current()
+	camera_3d.make_current()

@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://cutbg3csr0lcw"]
 
 [ext_resource type="Script" uid="uid://c71ikpd5yt3pw" path="res://Scripts/door_key_pad_script.gd" id="1_57slu"]
-[ext_resource type="Texture2D" uid="uid://dmx7sehyyirkw" path="res://Models/Textures/TempTextureWhite.png" id="3_57slu"]
 [ext_resource type="Texture2D" uid="uid://dt42df25udopj" path="res://Models/KeyPad/KeyPadBig_0.png" id="4_3aoit"]
 [ext_resource type="FontFile" uid="uid://cl13vdpjsrg3q" path="res://Fonts/whitrabt.ttf" id="4_ro2fv"]
 [ext_resource type="PackedScene" uid="uid://xqa10t4rt0ql" path="res://Scenes/User Interface/PointerScene.tscn" id="5_81v41"]
@@ -11,8 +10,7 @@
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ceyyw"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vs0u0"]
-albedo_texture = ExtResource("3_57slu")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ro2fv"]
 emission = Color(0, 1, 0, 1)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nj7sm"]
@@ -1090,7 +1088,7 @@ shape = SubResource("BoxShape3D_ceyyw")
 
 [node name="sphere" type="MeshInstance3D" parent="." unique_id=292025231]
 transform = Transform3D(-5, 1.8264595e-07, -7.325529e-07, 0, 4.8514786, 1.2096094, 7.54979e-07, 1.2096094, -4.8514786, 8.493514e-08, 5.934717, -5.446823)
-material_override = SubResource("StandardMaterial3D_vs0u0")
+material_override = SubResource("StandardMaterial3D_ro2fv")
 mesh = SubResource("ArrayMesh_pim6t")
 skeleton = NodePath("")
 
@@ -1228,4 +1226,4 @@ text = "0000"
 label_settings = SubResource("LabelSettings_p517m")
 
 [node name="Camera3D" parent="." unique_id=1570521019 instance=ExtResource("8_57slu")]
-transform = Transform3D(1, 0, 0, 0, 0.9971546, 0.07538358, 0, -0.07538358, 0.9971546, 0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 0.9971546, 0.07538358, 0, -0.07538358, 0.9971546, 0, 2, 0)

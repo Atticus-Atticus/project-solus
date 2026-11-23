@@ -138,7 +138,7 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
@@ -181,7 +181,7 @@ text = "
 >
 >
 > Pause Input recognised...
-> Program is now paused.
+> Viewing is now paused.
 >
 >
 >

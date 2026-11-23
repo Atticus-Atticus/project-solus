@@ -134,7 +134,7 @@ data = PackedVector3Array(1.25, 0.1875, -3.5, -1.2501, 0.1875, -3.2812998, 1.25,
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wc6kv"]
 transparency = 1
-albedo_color = Color(1, 1, 1, 0.49019608)
+albedo_color = Color(1, 1, 1, 0.78431374)
 albedo_texture = ExtResource("2_roufd")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j3mk1"]
