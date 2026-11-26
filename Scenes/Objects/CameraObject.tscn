@@ -104,4 +104,3 @@ skeleton = NodePath("")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=778643914]
 libraries/ = SubResource("AnimationLibrary_7e0cg")
-autoplay = &"CamIdle"

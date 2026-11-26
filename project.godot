@@ -52,6 +52,7 @@ window/stretch/mode="viewport"
 Supplies=""
 Player=""
 ShadowLights=""
+PlayerTail=""
 
 [input]
 
