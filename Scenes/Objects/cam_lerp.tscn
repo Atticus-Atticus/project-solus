@@ -15,7 +15,7 @@ script = ExtResource("1_wg0gj")
 mesh = SubResource("BoxMesh_g4v7s")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=690080413]
-path_height_offset = 0.5
+path_height_offset = -0.5
 debug_enabled = true
 debug_path_custom_color = Color(0, 0.4536953, 0.79581714, 1)
 

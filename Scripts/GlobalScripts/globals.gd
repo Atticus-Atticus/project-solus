@@ -21,7 +21,7 @@ var InputType = 2
 # 1 = manual control
 # 2 = auto control
 
-
+var MasterVolume = 50
 
 var PlayerControls = true
 #disable or enable player controls

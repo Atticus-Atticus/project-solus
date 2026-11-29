@@ -7544,7 +7544,7 @@ visible = false
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -5.958336, 9.5, -41.5)
 
 [node name="CameraTrigger" parent="CameraMallHall12" unique_id=1754550958 instance=ExtResource("4_di1hq")]
-transform = Transform3D(52.22799, 0, 0, 0, 16.4736, 0, 0, 0, 67.68861, 20.376528, 1.2584534, -12.687241)
+transform = Transform3D(52.22799, 0, 0, 0, 24.710405, 0, 0, 0, 67.68861, 20.376528, -8.741547, -12.687241)
 visible = false
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=482219605]
