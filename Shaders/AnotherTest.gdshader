@@ -32,16 +32,16 @@ vec4 adjust_contrast(vec4 color) {
 // Applies the tiled texture on top of the original texture imitating 
 // photoshop's HARD MIX blending mode
 vec4 hard_mix(vec4 color1, vec4 color2) {
-    vec4 result; // The resulting texture
-    for (int i = 0; i < 4; i++) { // loop through the four channels
-        float value = color1[i] + color2[i]; // add the values of the two colors
-        if (value >= 1.0) { // if the value is greater than or equal to 1.0, set it to 1.0
-            result[i] = 1.0;
-        } else { // otherwise, set it to 0.0
-            result[i] = 0.0;
-        }
-    }
-    return result; // return the result color
+	vec4 result; // The resulting texture
+	for (int i = 0; i < 4; i++) { // loop through the four channels
+		float value = color1[i] + color2[i]; // add the values of the two colors
+		if (value >= 1.0) { // if the value is greater than or equal to 1.0, set it to 1.0
+			result[i] = 1.0;
+		} else { // otherwise, set it to 0.0
+			result[i] = 0.0;
+		}
+	}
+	return result; // return the result color
 }
 
 

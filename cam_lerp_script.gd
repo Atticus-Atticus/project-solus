@@ -1,10 +1,10 @@
 extends CharacterBody3D
 
 @export var follow_target: Node3D
-@export var move_speed: float = 2.5
+@export var move_speed: float = 3
 @export var acceleration: float = 5.0
 @export var update_interval: float = 0.3
-@export var stopping_distance: float = 0.1
+@export var stopping_distance: float = 0.75
 @export var slowdown_distance: float = 3.0
 @export var movement_delay: float = 0.25
 
