@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://sdf0bkxg5qt7"]
+[gd_scene format=3 uid="uid://sdf0bkxg5qt7"]
 
-[ext_resource type="Script" path="res://Scripts/locked_door2_interactable_trigger.gd" id="1_hlbeo"]
+[ext_resource type="Script" uid="uid://oqm327s04vmw" path="res://Scripts/locked_door2_interactable_trigger.gd" id="1_hlbeo"]
 [ext_resource type="Texture2D" uid="uid://l0t8xiw70xma" path="res://Temp Textures/TempPurple.png" id="2_vibgs"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8i2dr"]
@@ -10,14 +10,14 @@ albedo_texture = ExtResource("2_vibgs")
 
 [sub_resource type="BoxMesh" id="BoxMesh_mif46"]
 
-[node name="LockedDoorInteractableNode" type="Node3D"]
+[node name="LockedDoorInteractableNode" type="Node3D" unique_id=1777153184]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1557398212]
 script = ExtResource("1_hlbeo")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=71291304]
 shape = SubResource("BoxShape3D_8i2dr")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=258564316]
 material_override = SubResource("StandardMaterial3D_h37ha")
 mesh = SubResource("BoxMesh_mif46")

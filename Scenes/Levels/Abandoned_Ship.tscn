@@ -1541,25 +1541,21 @@ mesh = ExtResource("31_8jojy")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.88784, 1.013279e-06, -3.4995604)
 material_override = SubResource("StandardMaterial3D_r8pbn")
 mesh = SubResource("ArrayMesh_r8m6w")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Sidewalk_Rubble_02" type="MeshInstance3D" parent="NavigationRegion3D/Clutter" unique_id=2069017229]
 transform = Transform3D(0.866025, 0, -0.5, 0, 1, 0, 0.5, 0, 0.866025, -5.951437, 1.013279e-06, -11.19744)
 material_override = SubResource("StandardMaterial3D_2vimj")
 mesh = SubResource("ArrayMesh_fgyr5")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Sidewalk_Rubble_03" type="MeshInstance3D" parent="NavigationRegion3D/Clutter" unique_id=416130241]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, -4.37617, 1.013279e-06, -11.60169)
 material_override = SubResource("StandardMaterial3D_2vimj")
 mesh = SubResource("ArrayMesh_fgyr5")
-skeleton = NodePath("")
 
 [node name="SM_Prop_RubbishPile_02" type="MeshInstance3D" parent="NavigationRegion3D/Clutter" unique_id=1871487560]
 transform = Transform3D(-0.9983433, 0, -0.057528913, 0, 1, 0, 0.057528913, 0, -0.9983433, -1.5396156, 1.013279e-06, -12.130536)
 material_override = SubResource("StandardMaterial3D_vfwiw")
 mesh = SubResource("ArrayMesh_ck0yl")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D10" type="CollisionShape3D" parent="NavigationRegion3D/Clutter" unique_id=1707340989]
 transform = Transform3D(-6.556706e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.556706e-08, 6.7329745, 0.004911989, -15.632028)
@@ -1568,19 +1564,16 @@ shape = SubResource("ConcavePolygonShape3D_3vw0k")
 [node name="SM_Prop_Shelf_Preset_02" type="MeshInstance3D" parent="NavigationRegion3D/Clutter/CollisionShape3D10" unique_id=1370972822]
 material_override = SubResource("StandardMaterial3D_oc334")
 mesh = SubResource("ArrayMesh_87lal")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Cables_Ceiling_02" type="MeshInstance3D" parent="NavigationRegion3D/Clutter" unique_id=1252016339]
 transform = Transform3D(0.839421, 0, -0.543482, 0, 1, 0, 0.543482, 0, 0.839421, 0.8948002, 4.2845383, -6.5600395)
 material_override = SubResource("StandardMaterial3D_tjcde")
 mesh = SubResource("ArrayMesh_gg2hd")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Cables_Ceiling_03" type="MeshInstance3D" parent="NavigationRegion3D/Clutter" unique_id=941465070]
 transform = Transform3D(0.887767, 0, 0.460293, 0, 1, 0, -0.460293, 0, 0.887767, 0.8948002, 4.271051, -24.507143)
 material_override = SubResource("StandardMaterial3D_tjcde")
 mesh = SubResource("ArrayMesh_gg2hd")
-skeleton = NodePath("")
 
 [node name="SpacesuitHelmet" type="MeshInstance3D" parent="NavigationRegion3D/Clutter" unique_id=518173241]
 transform = Transform3D(-0.140119, -2.40166, -1.79232, -2.99563, 0.0637169, 0.148812, -0.0810647, 1.79666, -2.40113, -4.859944, 0.17571199, -11.15592)
@@ -1592,7 +1585,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.52428, 0.0062319934, -10.61
 
 [node name="CameraAirlock" parent="." unique_id=754971535 instance=ExtResource("5_413vk")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 3.3191, 4.45594, -4.20087)
-starting_rotation = Vector3(15, 45, 0)
 
 [node name="CameraTrigger" parent="CameraAirlock" unique_id=1988479703 instance=ExtResource("6_hd5g5")]
 transform = Transform3D(70.5464, 0, 0, 0, 12.0669, 0, 0, 0, 85.7708, 11.511, -10.178403, 10.360802)
@@ -1600,7 +1592,6 @@ visible = false
 
 [node name="CameraAirlock3" parent="." unique_id=2049381599 instance=ExtResource("5_413vk")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 19.268501, 4.45594, 3.7730498)
-starting_rotation = Vector3(15, 45, 0)
 
 [node name="CameraTrigger" parent="CameraAirlock3" unique_id=713942039 instance=ExtResource("6_hd5g5")]
 transform = Transform3D(35.5715, 0, 0, 0, 12.0669, 0, 0, 0, 64.0711, -10.914604, -12.3841, -28.549103)
@@ -1611,7 +1602,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 4)
 
 [node name="CameraFlightDeck" parent="." unique_id=595184220 instance=ExtResource("5_413vk")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 5.56218, 4.6584973, -16.082901)
-starting_rotation = Vector3(15, 45, 0)
 
 [node name="CameraTrigger" parent="CameraFlightDeck" unique_id=589198654 instance=ExtResource("6_hd5g5")]
 transform = Transform3D(38.9746, 0, 0, 0, 10.9824, 0, 0, 0, 44.585, 10.504801, -12.6126, 1.1732559)

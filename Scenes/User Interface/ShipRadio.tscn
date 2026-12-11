@@ -1946,237 +1946,190 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.33
 
 [node name="Floor" type="MeshInstance3D" parent="RadioModel" unique_id=1704546984]
 mesh = SubResource("ArrayMesh_ap7pc")
-skeleton = NodePath("")
 
 [node name="Freq Cylinder" type="MeshInstance3D" parent="RadioModel" unique_id=1331444222]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.6875, 1.25, -1.375)
 mesh = SubResource("ArrayMesh_lv0r6")
-skeleton = NodePath("")
 
 [node name="Power Button" type="MeshInstance3D" parent="RadioModel" unique_id=1395396971]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 0.9375, -1)
 mesh = SubResource("ArrayMesh_hm5w5")
-skeleton = NodePath("")
 
 [node name="cylinder3" type="MeshInstance3D" parent="RadioModel" unique_id=1456128483]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 1.8125, -2.4375)
 mesh = SubResource("ArrayMesh_yglvp")
-skeleton = NodePath("")
 
 [node name="cylinder4" type="MeshInstance3D" parent="RadioModel" unique_id=489011397]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 1.8125, -2.25)
 mesh = SubResource("ArrayMesh_eoth3")
-skeleton = NodePath("")
 
 [node name="cylinder5" type="MeshInstance3D" parent="RadioModel" unique_id=1458960700]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 1.8125, -2.0625)
 mesh = SubResource("ArrayMesh_v5vvb")
-skeleton = NodePath("")
 
 [node name="cylinder6" type="MeshInstance3D" parent="RadioModel" unique_id=976940712]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 1.8125, -1.875)
 mesh = SubResource("ArrayMesh_o35kx")
-skeleton = NodePath("")
 
 [node name="cylinder7" type="MeshInstance3D" parent="RadioModel" unique_id=507395490]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 1.8125, -1.6875)
 mesh = SubResource("ArrayMesh_017x7")
-skeleton = NodePath("")
 
 [node name="cylinder8" type="MeshInstance3D" parent="RadioModel" unique_id=56447243]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.59375, 1.8125, -1.5)
 mesh = SubResource("ArrayMesh_xv05o")
-skeleton = NodePath("")
 
 [node name="Volume Cylinder" type="MeshInstance3D" parent="RadioModel" unique_id=1650878057]
 transform = Transform3D(0, -1, 0, 1, 0, 0, 0, 0, 1, -1.6875, 1.25, -2.1875)
 mesh = SubResource("ArrayMesh_ajnb5")
-skeleton = NodePath("")
 
 [node name="mesh" type="MeshInstance3D" parent="RadioModel" unique_id=1929052427]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 0.75, -0.2875)
 mesh = SubResource("ArrayMesh_kbo4o")
-skeleton = NodePath("")
 
 [node name="mesh2" type="MeshInstance3D" parent="RadioModel" unique_id=763614397]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8125, 1, -2.9375)
 mesh = SubResource("ArrayMesh_3qlq5")
-skeleton = NodePath("")
 
 [node name="mesh3" type="MeshInstance3D" parent="RadioModel" unique_id=274548500]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -2.6875, 0.5375, -3)
 mesh = SubResource("ArrayMesh_mc7sc")
-skeleton = NodePath("")
 
 [node name="mesh4" type="MeshInstance3D" parent="RadioModel" unique_id=1544519623]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -2.6875, 0.5375, -2.6875)
 mesh = SubResource("ArrayMesh_8xfye")
-skeleton = NodePath("")
 
 [node name="mesh5" type="MeshInstance3D" parent="RadioModel" unique_id=390817722]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, -2.6875, 0.5375, -2.375)
 mesh = SubResource("ArrayMesh_4p6e6")
-skeleton = NodePath("")
 
 [node name="mesh6" type="MeshInstance3D" parent="RadioModel" unique_id=796304307]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 1.3125, -3.25)
 mesh = SubResource("ArrayMesh_e6pil")
-skeleton = NodePath("")
 
 [node name="mesh7" type="MeshInstance3D" parent="RadioModel" unique_id=2084529195]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 1.3125, -3.0625)
 mesh = SubResource("ArrayMesh_stpiy")
-skeleton = NodePath("")
 
 [node name="mesh8" type="MeshInstance3D" parent="RadioModel" unique_id=245551960]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 1.3125, -2.875)
 mesh = SubResource("ArrayMesh_iba4g")
-skeleton = NodePath("")
 
 [node name="mesh9" type="MeshInstance3D" parent="RadioModel" unique_id=1604954553]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 1.125, -2.875)
 mesh = SubResource("ArrayMesh_rjcex")
-skeleton = NodePath("")
 
 [node name="mesh10" type="MeshInstance3D" parent="RadioModel" unique_id=1245045982]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 1.125, -3.0625)
 mesh = SubResource("ArrayMesh_gjsss")
-skeleton = NodePath("")
 
 [node name="mesh11" type="MeshInstance3D" parent="RadioModel" unique_id=2140851238]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 1.125, -3.25)
 mesh = SubResource("ArrayMesh_wwi36")
-skeleton = NodePath("")
 
 [node name="mesh12" type="MeshInstance3D" parent="RadioModel" unique_id=1404691201]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 0.9375, -3.25)
 mesh = SubResource("ArrayMesh_yl20y")
-skeleton = NodePath("")
 
 [node name="mesh13" type="MeshInstance3D" parent="RadioModel" unique_id=524475158]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 0.9375, -3.0625)
 mesh = SubResource("ArrayMesh_5xsd5")
-skeleton = NodePath("")
 
 [node name="mesh14" type="MeshInstance3D" parent="RadioModel" unique_id=1653904684]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 0.9375, -2.875)
 mesh = SubResource("ArrayMesh_w5g0r")
-skeleton = NodePath("")
 
 [node name="mesh15" type="MeshInstance3D" parent="RadioModel" unique_id=1341502682]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8375, 0.75, -3.0625)
 mesh = SubResource("ArrayMesh_lsbrr")
-skeleton = NodePath("")
 
 [node name="mesh16" type="MeshInstance3D" parent="RadioModel" unique_id=1969397424]
 transform = Transform3D(0.6087614, -0.7933534, 0, 0.7933534, 0.6087614, 0, 0, 0, 1, -2.4125, 0.59375, -3.1875)
 mesh = SubResource("ArrayMesh_j4dmp")
-skeleton = NodePath("")
 
 [node name="mesh17" type="MeshInstance3D" parent="RadioModel" unique_id=2071585714]
 transform = Transform3D(0.6087614, 0.7933534, 0, -0.7933534, 0.6087614, 0, 0, 0, 1, -2.4125, 0.59375, -2.875)
 mesh = SubResource("ArrayMesh_52ell")
-skeleton = NodePath("")
 
 [node name="mesh18" type="MeshInstance3D" parent="RadioModel" unique_id=897079645]
 transform = Transform3D(0.6087614, 0.7933534, 0, -0.7933534, 0.6087614, 0, 0, 0, 1, -2.4125, 0.59375, -2.5625)
 mesh = SubResource("ArrayMesh_6cssv")
-skeleton = NodePath("")
 
 [node name="mesh19" type="MeshInstance3D" parent="RadioModel" unique_id=175909084]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -1.025, 1.125, -4.3125)
 mesh = SubResource("ArrayMesh_uk1kc")
-skeleton = NodePath("")
 
 [node name="mesh20" type="MeshInstance3D" parent="RadioModel" unique_id=32890290]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -1.025, 1.125, -4.875)
 mesh = SubResource("ArrayMesh_yk2yw")
-skeleton = NodePath("")
 
 [node name="mesh21" type="MeshInstance3D" parent="RadioModel" unique_id=1811019904]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -1.025, 1.125, -5.4375)
 mesh = SubResource("ArrayMesh_pwj31")
-skeleton = NodePath("")
 
 [node name="mesh22" type="MeshInstance3D" parent="RadioModel" unique_id=1880992114]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1375, 1.178125, -5.4375)
 mesh = SubResource("ArrayMesh_ip2g1")
-skeleton = NodePath("")
 
 [node name="mesh23" type="MeshInstance3D" parent="RadioModel" unique_id=1282881556]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.8375, 1.5625, -4.3125)
 mesh = SubResource("ArrayMesh_1x3mh")
-skeleton = NodePath("")
 
 [node name="mesh24" type="MeshInstance3D" parent="RadioModel" unique_id=1321869873]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.8375, 1.5625, -4.875)
 mesh = SubResource("ArrayMesh_pxdc6")
-skeleton = NodePath("")
 
 [node name="mesh25" type="MeshInstance3D" parent="RadioModel" unique_id=742329284]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.8375, 1.5625, -5.4375)
 mesh = SubResource("ArrayMesh_ijiga")
-skeleton = NodePath("")
 
 [node name="mesh26" type="MeshInstance3D" parent="RadioModel" unique_id=571210834]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.5875, 2, -5.4375)
 mesh = SubResource("ArrayMesh_mjtgb")
-skeleton = NodePath("")
 
 [node name="mesh27" type="MeshInstance3D" parent="RadioModel" unique_id=49242791]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.5875, 2, -4.875)
 mesh = SubResource("ArrayMesh_yk431")
-skeleton = NodePath("")
 
 [node name="mesh28" type="MeshInstance3D" parent="RadioModel" unique_id=1689476269]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.5875, 2, -4.3125)
 mesh = SubResource("ArrayMesh_wgnhd")
-skeleton = NodePath("")
 
 [node name="mesh29" type="MeshInstance3D" parent="RadioModel" unique_id=349656071]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.4, 2.4375, -4.3125)
 mesh = SubResource("ArrayMesh_pjrun")
-skeleton = NodePath("")
 
 [node name="mesh30" type="MeshInstance3D" parent="RadioModel" unique_id=154094400]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.4, 2.4375, -4.875)
 mesh = SubResource("ArrayMesh_fnvqb")
-skeleton = NodePath("")
 
 [node name="mesh31" type="MeshInstance3D" parent="RadioModel" unique_id=399837797]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.4, 2.4375, -5.4375)
 mesh = SubResource("ArrayMesh_l1fyc")
-skeleton = NodePath("")
 
 [node name="mesh32" type="MeshInstance3D" parent="RadioModel" unique_id=1876490890]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.2125, 2.875, -5.4375)
 mesh = SubResource("ArrayMesh_mmx46")
-skeleton = NodePath("")
 
 [node name="mesh33" type="MeshInstance3D" parent="RadioModel" unique_id=1537753482]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.2125, 2.875, -4.875)
 mesh = SubResource("ArrayMesh_peq38")
-skeleton = NodePath("")
 
 [node name="mesh34" type="MeshInstance3D" parent="RadioModel" unique_id=245680194]
 transform = Transform3D(0.9238795, 0.3826835, 0, -0.3826835, 0.9238795, 0, 0, 0, 1, -0.2125, 2.875, -4.3125)
 mesh = SubResource("ArrayMesh_lmdhm")
-skeleton = NodePath("")
 
 [node name="mesh35" type="MeshInstance3D" parent="RadioModel" unique_id=1554700035]
 transform = Transform3D(0.7071067, 0, -0.7071068, 0, 1, 0, 0.7071068, 0, 0.7071067, -2.375, 0.3875, -4.8703127)
 mesh = SubResource("ArrayMesh_jr1f3")
-skeleton = NodePath("")
 
 [node name="Floor" type="MeshInstance3D" parent="." unique_id=243944725]
 transform = Transform3D(-3.059797e-07, 0, 7, 0, 7, 0, -7, 0, -3.059797e-07, -1.442646, -5.404898, 53.242767)
 mesh = SubResource("ArrayMesh_38p3t")
-skeleton = NodePath("")
 
 [node name="cuboid" type="MeshInstance3D" parent="." unique_id=971510087]
 transform = Transform3D(-3.059797e-07, 0, 7, 0, 7, 0, -7, 0, -3.059797e-07, -26.601007, 3.8968964, 14.906471)
 mesh = SubResource("ArrayMesh_b4iaf")
-skeleton = NodePath("")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=18151750]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3202422, 2.300123, 4.144098)

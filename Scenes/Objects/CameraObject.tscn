@@ -100,7 +100,6 @@ fov = 90.0
 transform = Transform3D(-2, 4.5391424e-08, -1.6885079e-07, 0, 1.9314278, 0.5192174, 1.7484555e-07, 0.5192174, -1.9314278, -4.7657178e-07, -0.17890778, 0.0030355453)
 material_override = SubResource("StandardMaterial3D_8l4jo")
 mesh = SubResource("ArrayMesh_ujjle")
-skeleton = NodePath("")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=778643914]
 libraries/ = SubResource("AnimationLibrary_7e0cg")

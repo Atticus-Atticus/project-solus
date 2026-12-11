@@ -96,7 +96,6 @@ shape = SubResource("ConcavePolygonShape3D_pvb2o")
 
 [node name="DoorRight" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=1770954917]
 mesh = SubResource("ArrayMesh_1gbj6")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=684750864]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0)
@@ -104,4 +103,3 @@ shape = SubResource("ConcavePolygonShape3D_dbhxn")
 
 [node name="DoorLeft" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D2" unique_id=1474615292]
 mesh = SubResource("ArrayMesh_2vse5")
-skeleton = NodePath("")

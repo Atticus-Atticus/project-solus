@@ -373,7 +373,6 @@ stream = ExtResource("3_dimn6")
 transform = Transform3D(0.81136, 0, 0.584547, 0, 1, 0, -0.584547, 0, 0.81136, 6.60612, 2.60122, -30.469)
 material_override = SubResource("StandardMaterial3D_ach71")
 mesh = SubResource("ArrayMesh_07ed1")
-skeleton = NodePath("")
 
 [node name="Bonnie2" parent="." unique_id=272303827 instance=ExtResource("5_f457w")]
 transform = Transform3D(0.699092, 0, 0.388934, 0, 0.8, 0, -0.388934, 0, 0.699092, 5.48416, 0.6852, -29.5691)
@@ -396,12 +395,10 @@ shape = SubResource("ConcavePolygonShape3D_wdm7u")
 
 [node name="Floor" type="MeshInstance3D" parent="CollisionShape3D53" unique_id=2005513036]
 mesh = SubResource("ArrayMesh_q17dn")
-skeleton = NodePath("")
 
 [node name="cuboid" type="MeshInstance3D" parent="CollisionShape3D53" unique_id=649640759]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.53125, 1.3125, -3.6625)
 mesh = SubResource("ArrayMesh_qks4t")
-skeleton = NodePath("")
 
 [node name="Brimpie-3" type="MeshInstance3D" parent="." unique_id=1993824993]
 transform = Transform3D(1000, 0, 0, 0, 1000, 0, 0, 0, 1000, 684, -383, -949.676)

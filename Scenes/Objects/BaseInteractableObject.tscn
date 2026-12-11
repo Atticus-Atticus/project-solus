@@ -1,18 +1,18 @@
-[gd_scene load_steps=4 format=3 uid="uid://bpbu7t7gs6g46"]
+[gd_scene format=3 uid="uid://bpbu7t7gs6g46"]
 
-[ext_resource type="Script" path="res://Scripts/test_interactable_trigger.gd" id="1_o5xm6"]
+[ext_resource type="Script" uid="uid://ejuley2hr6cd" path="res://Scripts/test_interactable_trigger.gd" id="1_o5xm6"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8i2dr"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_mif46"]
 
-[node name="BaseInteractableNode" type="Node3D"]
+[node name="BaseInteractableNode" type="Node3D" unique_id=932588439]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1522076049]
 script = ExtResource("1_o5xm6")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1703477490]
 shape = SubResource("BoxShape3D_8i2dr")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=50591291]
 mesh = SubResource("BoxMesh_mif46")

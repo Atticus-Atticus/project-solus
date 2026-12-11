@@ -181,7 +181,6 @@ shadow_mesh = SubResource("ArrayMesh_tajjq")
 [node name="Floor" type="MeshInstance3D" parent="." unique_id=872402941]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_kaqol")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=259367199]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
@@ -190,7 +189,6 @@ shape = SubResource("ConcavePolygonShape3D_1bscb")
 [node name="Ceiling" type="MeshInstance3D" parent="." unique_id=511443850]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_w1a88")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=850233448]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
@@ -199,7 +197,6 @@ shape = SubResource("ConcavePolygonShape3D_5lg32")
 [node name="Walls2" type="MeshInstance3D" parent="." unique_id=710807538]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_roufd")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1002886677]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
@@ -209,4 +206,3 @@ shape = SubResource("ConcavePolygonShape3D_q5rfs")
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2.052881, 0, 0, -0.0019068718)
 material_override = SubResource("StandardMaterial3D_wc6kv")
 mesh = SubResource("ArrayMesh_rrbcx")
-skeleton = NodePath("")

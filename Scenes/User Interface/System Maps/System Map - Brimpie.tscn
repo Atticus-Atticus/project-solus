@@ -157,7 +157,7 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
@@ -739,11 +739,11 @@ position = Vector2(4101, 2864)
 
 [node name="Panel" type="Panel" parent="Camera2D" unique_id=930862826]
 visible = false
-layout_direction = 1
 offset_left = 211.0
 offset_top = -402.0
 offset_right = 873.0
 offset_bottom = 440.0
+layout_direction = 1
 theme = ExtResource("14_wfmlv")
 
 [node name="Label" type="Label" parent="Camera2D/Panel" unique_id=1422538092]

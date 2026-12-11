@@ -1,13 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://dtqxgv38xf2ma"]
+[gd_scene format=3 uid="uid://dtqxgv38xf2ma"]
 
-[ext_resource type="Script" path="res://Scripts/Bonnie_Interactable_Script.gd" id="1_u3k8l"]
+[ext_resource type="Script" uid="uid://dq1na8f3xyfko" path="res://Scripts/Bonnie_Interactable_Script.gd" id="1_u3k8l"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_uxe4x"]
 
-[node name="BonnieInteractable" type="Node3D"]
+[node name="BonnieInteractable" type="Node3D" unique_id=2034111725]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2089184203]
 script = ExtResource("1_u3k8l")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=397906052]
 shape = SubResource("BoxShape3D_uxe4x")

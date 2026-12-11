@@ -2631,7 +2631,6 @@ skeleton = NodePath("../NavigationRegion3D/LevelStaticBox/CollisionShape3D215")
 
 [node name="Camera" parent="Cameras" unique_id=1294855615 instance=ExtResource("6_tsagn")]
 transform = Transform3D(0.2, 0, -3.4969112e-08, 0, 0.2, 0, 3.4969112e-08, 0, 0.2, -14, 5, -4)
-starting_rotation = Vector3(0, 180, 0)
 
 [node name="CameraTrigger" parent="Cameras/Camera" unique_id=1609956293 instance=ExtResource("7_fce30")]
 transform = Transform3D(165.8533, 0, -1.8189894e-12, 0, 38.72, 0, 0, 0, 105.600006, 4.9999924, -10, -2.3392525)

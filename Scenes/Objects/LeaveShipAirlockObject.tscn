@@ -108,7 +108,6 @@ shape = SubResource("ConcavePolygonShape3D_t2as6")
 
 [node name="AirlockFrame" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D12" unique_id=568314058]
 mesh = SubResource("ArrayMesh_lspu2")
-skeleton = NodePath("")
 
 [node name="AnimationPlayerObjective" type="AnimationPlayer" parent="StaticBody3D" unique_id=251004211]
 root_node = NodePath("../OmniLight3D")

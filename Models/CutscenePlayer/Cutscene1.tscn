@@ -159,157 +159,157 @@ _data = {
 [node name="blockbench_export" unique_id=994117362 instance=ExtResource("1_1ngcu")]
 script = ExtResource("2_6uv8x")
 
-[node name="Upper Body" parent="Node/Root Base Model M/Root Center" index="0"]
+[node name="Upper Body" parent="Node/Root Base Model M/Root Center" parent_id_path=PackedInt32Array(46125442) index="0" unique_id=1052895453]
 transform = Transform3D(1, 0, 0, 0, 0.999048, 0.043619372, 0, -0.043619372, 0.999048, 0, -0.025, 0)
 
-[node name="Head Part" parent="Node/Root Base Model M/Root Center/Upper Body/Neck2" index="1"]
+[node name="Head Part" parent="Node/Root Base Model M/Root Center/Upper Body/Neck2" parent_id_path=PackedInt32Array(1835034623) index="1" unique_id=823994807]
 transform = Transform3D(0.99144506, 5.5879363e-09, -0.13052621, 0.017037088, 0.99144495, 0.12940955, 0.12940957, -0.13052623, 0.982963, 0, 0.0125, -0.0046875)
 
-[node name="EyeBrow Right2" parent="Node/Root Base Model M/Root Center/Upper Body/Neck2/Head Part/Face/EyeBrows" index="1"]
+[node name="EyeBrow Right2" parent="Node/Root Base Model M/Root Center/Upper Body/Neck2/Head Part/Face/EyeBrows" parent_id_path=PackedInt32Array(1797085331) index="1" unique_id=1015692289]
 transform = Transform3D(0.999048, 0.04361938, 0, -0.04361938, 0.999048, 0, 0, 0, 1, 0.0015625, 0.0296875, 0.0078125)
 
-[node name="Right Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" index="4"]
+[node name="Right Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" index="4" unique_id=992407230]
 transform = Transform3D(0.99141294, -0.13028193, 0.011289527, 0.13064624, 0.990533, -0.042133085, -0.0056934743, 0.043246206, 0.999048, 0.09375, 0.178125, -0.009375)
 
-[node name="Right Lower Arm2" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2" index="3"]
+[node name="Right Lower Arm2" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2" index="3" unique_id=915707682]
 transform = Transform3D(0.99144495, 0.13040195, -0.005693471, -0.13052621, 0.990501, -0.043246206, -1.3969841e-09, 0.043619376, 0.999048, 0.0015625, -0.132813, 0.0015625)
 
-[node name="Right Hand" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2" index="3"]
+[node name="Right Hand" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2" index="3" unique_id=1426979334]
 transform = Transform3D(-0.99619496, 0.087072745, 0.0038017072, 0.08715577, 0.99524593, 0.04345339, -2.7474023e-08, 0.04361937, -0.999048, 0, -0.11875, 0)
 
-[node name="Right Thumb Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Thumb Lower" index="3"]
+[node name="Right Thumb Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Thumb Lower" parent_id_path=PackedInt32Array(1790435095) index="3" unique_id=667338232]
 transform = Transform3D(1, 0, 0, 0, 0.96592593, -0.25881907, 0, 0.25881907, 0.96592593, 0.0046875, -0.028125, 0.0046875)
 
-[node name="Right Index Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="5"]
+[node name="Right Index Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="5" unique_id=452888715]
 transform = Transform3D(0.98480797, -0.17364824, 0, 0.17364824, 0.98480797, 0, 0, 0, 1, -0.00625, -0.04375, 0.0109375)
 
-[node name="Right Index Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Index Lower" index="3"]
+[node name="Right Index Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Index Lower" index="3" unique_id=1583540543]
 transform = Transform3D(0.96592593, -0.25881907, 0, 0.25881907, 0.96592593, 0, 0, 0, 1, 0, -0.0171875, 0)
 
-[node name="Right Fingers Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="6"]
+[node name="Right Fingers Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="6" unique_id=436001187]
 transform = Transform3D(0.98480797, -0.17101002, 0.0301537, 0.17364822, 0.969846, -0.17101012, -1.8626456e-09, 0.17364812, 0.984808, -0.00625, -0.0421875, -0.0078125)
 
-[node name="Right Fingers Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Fingers Lower" index="3"]
+[node name="Right Fingers Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Fingers Lower" index="3" unique_id=1162121835]
 transform = Transform3D(0.96592593, -0.25881907, 0, 0.25881907, 0.96592593, 0, 0, 0, 1, 0, -0.0192212, -0.001385)
 
-[node name="Left Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" index="5"]
+[node name="Left Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" index="5" unique_id=419227354]
 transform = Transform3D(0.99144495, 0.13040195, -0.005693471, -0.13052621, 0.990501, -0.043246206, -1.3969841e-09, 0.043619376, 0.999048, -0.09375, 0.178125, -0.009375)
 
-[node name="Left Lower Arm2" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2" index="3"]
+[node name="Left Lower Arm2" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2" index="3" unique_id=1054818367]
 transform = Transform3D(0.99144495, -0.13040195, 0.005693471, 0.13052621, 0.990501, -0.043246206, 1.3969841e-09, 0.043619376, 0.999048, -0.0015625, -0.132813, 0.0015625)
 
-[node name="Left Hand" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2" index="3"]
+[node name="Left Hand" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2" index="3" unique_id=998524086]
 transform = Transform3D(-0.99619496, -0.087072745, -0.0038017072, -0.08715577, 0.99524593, 0.04345339, 2.7474023e-08, 0.04361937, -0.999048, 0, -0.11875, 0)
 
-[node name="Left Thumb Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand/Left Thumb Lower" index="3"]
+[node name="Left Thumb Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand/Left Thumb Lower" parent_id_path=PackedInt32Array(1693172787) index="3" unique_id=1017920066]
 transform = Transform3D(1, 0, 0, 0, 0.96592593, -0.25881907, 0, 0.25881907, 0.96592593, -0.0046875, -0.028125, 0.0046875)
 
-[node name="Left Index Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand" index="5"]
+[node name="Left Index Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand" index="5" unique_id=396474050]
 transform = Transform3D(0.98480797, 0.17364824, 0, -0.17364824, 0.98480797, 0, 0, 0, 1, 0.00625, -0.04375, 0.0109375)
 
-[node name="Left Index Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand/Left Index Lower" index="3"]
+[node name="Left Index Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand/Left Index Lower" index="3" unique_id=752358990]
 transform = Transform3D(0.98480797, 0.17364824, 0, -0.17364824, 0.98480797, 0, 0, 0, 1, 0, -0.0171875, 0)
 
-[node name="Left Fingers Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand" index="6"]
+[node name="Left Fingers Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand" index="6" unique_id=1807483948]
 transform = Transform3D(0.98480797, 0.17101002, -0.0301537, -0.17364822, 0.969846, -0.17101012, 1.8626456e-09, 0.17364812, 0.984808, 0.00625, -0.0421875, -0.0078125)
 
-[node name="Left Fingers Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand/Left Fingers Lower" index="3"]
+[node name="Left Fingers Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Left Upper Arm2/Left Lower Arm2/Left Hand/Left Fingers Lower" index="3" unique_id=1996628678]
 transform = Transform3D(0.98480797, 0.17364824, 0, -0.17364824, 0.98480797, 0, 0, 0, 1, 0, -0.0192212, -0.001385)
 
-[node name="Lower Body" parent="Node/Root Base Model M/Root Center" index="1"]
+[node name="Lower Body" parent="Node/Root Base Model M/Root Center" parent_id_path=PackedInt32Array(46125442) index="1" unique_id=776133671]
 transform = Transform3D(1, 0, 0, 0, 0.99619496, -0.08715576, 0, 0.08715576, 0.99619496, 0, -0.025, 0)
 
-[node name="Right Upper Leg2" parent="Node/Root Base Model M/Root Center/Lower Body" index="3"]
+[node name="Right Upper Leg2" parent="Node/Root Base Model M/Root Center/Lower Body" index="3" unique_id=1968097622]
 transform = Transform3D(0.995412, -0.039655328, -0.08707283, 0.043577854, 0.998097, 0.04361941, 0.08517733, -0.047213707, 0.99524707, 0.04375, -0.103125, -0.0046875)
 
-[node name="Right Lower Leg2" parent="Node/Root Base Model M/Root Center/Lower Body/Right Upper Leg2" index="3"]
+[node name="Right Lower Leg2" parent="Node/Root Base Model M/Root Center/Lower Body/Right Upper Leg2" index="3" unique_id=222440634]
 transform = Transform3D(1, 0, 0, 0, 0.999048, 0.04361938, 0, -0.04361938, 0.999048, 0, -0.184375, 0.0046875)
 
-[node name="Right Foot2" parent="Node/Root Base Model M/Root Center/Lower Body/Right Upper Leg2/Right Lower Leg2" index="3"]
+[node name="Right Foot2" parent="Node/Root Base Model M/Root Center/Lower Body/Right Upper Leg2/Right Lower Leg2" index="3" unique_id=1299480733]
 transform = Transform3D(0.999048, 0.04361938, 0, -0.04361938, 0.999048, 0, 0, 0, 1, 0, -0.196875, 0)
 
-[node name="Left Upper Leg2" parent="Node/Root Base Model M/Root Center/Lower Body" index="4"]
+[node name="Left Upper Leg2" parent="Node/Root Base Model M/Root Center/Lower Body" index="4" unique_id=1877747154]
 transform = Transform3D(0.9654989, 0.030854298, 0.25857258, -0.043577872, 0.998097, 0.043619372, -0.25673488, -0.053382505, 0.96500605, -0.04375, -0.103125, -0.0046875)
 
-[node name="Left Lower Leg2" parent="Node/Root Base Model M/Root Center/Lower Body/Left Upper Leg2" index="3"]
+[node name="Left Lower Leg2" parent="Node/Root Base Model M/Root Center/Lower Body/Left Upper Leg2" index="3" unique_id=1220674578]
 transform = Transform3D(1, 0, 0, 0, 0.999048, 0.04361938, 0, -0.04361938, 0.999048, 0, -0.184375, 0.0046875)
 
-[node name="Left Foot2" parent="Node/Root Base Model M/Root Center/Lower Body/Left Upper Leg2/Left Lower Leg2" index="3"]
+[node name="Left Foot2" parent="Node/Root Base Model M/Root Center/Lower Body/Left Upper Leg2/Left Lower Leg2" index="3" unique_id=745321421]
 transform = Transform3D(0.999048, -0.04361938, 0, 0.04361938, 0.999048, 0, 0, 0, 1, 0, -0.196875, 0)
 
-[node name="Root Base Model F" parent="Node" index="1"]
+[node name="Root Base Model F" parent="Node" parent_id_path=PackedInt32Array(64873925) index="1" unique_id=1923976103]
 transform = Transform3D(0.95371705, 0, -0.30070582, 0, 1, 0, 0.30070582, 0, 0.95371705, -0.125, 0, 0.1)
 
-[node name="Head_Part2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Neck22" index="1"]
+[node name="Head_Part2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Neck22" parent_id_path=PackedInt32Array(1238771002) index="1" unique_id=1892588824]
 transform = Transform3D(0.96592593, -0.011289525, -0.25857258, 0, 0.999048, -0.04361937, 0.25881907, 0.04213308, 0.96500605, 0, 0.03125, -0.0015625)
 
-[node name="EyeBrow_Left2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Neck22/Head_Part2/Face3/EyeBrows2" index="0"]
+[node name="EyeBrow_Left2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Neck22/Head_Part2/Face3/EyeBrows2" parent_id_path=PackedInt32Array(37835155) index="0" unique_id=1736342172]
 transform = Transform3D(0.999048, -0.043619372, 0, 0.043619372, 0.999048, 0, 0, 0, 1, -0.034375, 0, 0)
 
-[node name="Right_Upper_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2" index="3"]
+[node name="Right_Upper_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2" parent_id_path=PackedInt32Array(1256694125) index="3" unique_id=1715521344]
 transform = Transform3D(0.6199978, -0.72657084, 0.29613733, 0.7700631, 0.63582724, -0.052217018, -0.15035293, 0.26041877, 0.95371693, 0.078125, 0.175, -0.009375)
 
-[node name="Right_Lower_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2" index="3"]
+[node name="Right_Lower_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2" index="3" unique_id=1120702406]
 transform = Transform3D(0.70934993, -0.6557291, 0.25853735, -0.016692478, -0.3823191, -0.92387986, 0.7046589, 0.6510377, -0.28214398, 0.00242188, -0.131917, 0.0015625)
 
-[node name="Right_Hand2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2" index="3"]
+[node name="Right_Hand2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2" index="3" unique_id=708039165]
 transform = Transform3D(-0.99144495, -0.13040194, -0.0056934683, -0.1305262, 0.990501, 0.043246202, -2.7939682e-09, 0.043619372, -0.999048, -0.003125, -0.1125, 0)
 
-[node name="Right_Thumb_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2/Right_Thumb_Lower2" index="3"]
+[node name="Right_Thumb_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2/Right_Thumb_Lower2" parent_id_path=PackedInt32Array(829217771) index="3" unique_id=1537289897]
 transform = Transform3D(1, 0, 0, 0, 0.99619496, -0.08715577, 0, 0.08715577, 0.99619496, 0.00068875, -0.0265831, -0.0022675)
 
-[node name="Right_Index_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2" index="5"]
+[node name="Right_Index_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2" index="5" unique_id=1371218]
 transform = Transform3D(0.8870112, -0.45999122, 0.04024405, 0.4617488, 0.8836348, -0.0773081, 7.450583e-09, 0.087155685, 0.99619496, -0.0078125, -0.0440288, 0.0112044)
 
-[node name="Right_Index_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2/Right_Index_Lower2" index="3"]
+[node name="Right_Index_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2/Right_Index_Lower2" index="3" unique_id=268275862]
 transform = Transform3D(0.9063079, -0.42261836, 0, 0.42261836, 0.9063079, 0, 0, 0, 1, 0, -0.01875, -0.0015625)
 
-[node name="Right_Fingers_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2" index="6"]
+[node name="Right_Fingers_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2" index="6" unique_id=1535427256]
 transform = Transform3D(0.9238789, -0.3812272, 0.033353068, 0.3826832, 0.92036384, -0.08052143, -3.7252879e-09, 0.087155744, 0.99619496, -0.0078125, -0.0424662, -0.0106706)
 
-[node name="Right_Fingers_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2/Right_Fingers_Lower2" index="3"]
+[node name="Right_Fingers_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Right_Upper_Arm2/Right_Lower_Arm2/Right_Hand2/Right_Fingers_Lower2" index="3" unique_id=1311902957]
 transform = Transform3D(0.8870111, -0.46174878, 0, 0.46174878, 0.8870111, 0, 0, 0, 1, 0.0015625, -0.0208131, 0.000511875)
 
-[node name="Left_Upper_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2" index="4"]
+[node name="Left_Upper_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2" parent_id_path=PackedInt32Array(1256694125) index="4" unique_id=16576229]
 transform = Transform3D(0.60876113, 0.5099572, -0.607744, -0.7933529, 0.391304, -0.46633843, 0, 0.7660439, 0.64278764, -0.078125, 0.175, -0.009375)
 
-[node name="Left_Lower_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2" index="3"]
+[node name="Left_Lower_Arm2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2" index="3" unique_id=2116032720]
 transform = Transform3D(1, 0, 0, 0, -0.5735763, -0.8191522, 0, 0.81915176, -0.57357657, -0.00242188, -0.131917, 0.0015625)
 
-[node name="Left_Hand2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2" index="3"]
+[node name="Left_Hand2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2" index="3" unique_id=183077368]
 transform = Transform3D(-0.999048, -0.043577857, -0.0019025895, -0.043619372, 0.99809694, 0.04357786, -6.1001614e-08, 0.043619372, -0.999048, 0.003125, -0.1125, 0)
 
-[node name="Left_Thumb_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2" index="4"]
+[node name="Left_Thumb_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2" index="4" unique_id=1182476597]
 transform = Transform3D(0.9842379, 0.15722574, 0.08096189, -0.1762163, 0.91053903, 0.37398612, -0.014918707, -0.382358, 0.923894, -0.0015625, -0.0174663, 0.0143294)
 
-[node name="Left_Thumb_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2/Left_Thumb_Lower2" index="3"]
+[node name="Left_Thumb_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2/Left_Thumb_Lower2" index="3" unique_id=1721511516]
 transform = Transform3D(1, 0, 0, 0, 0.999048, -0.04361938, 0, 0.04361938, 0.999048, -0.00068875, -0.0265831, -0.0022675)
 
-[node name="Left_Index_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2" index="5"]
+[node name="Left_Index_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2" index="5" unique_id=1896392610]
 transform = Transform3D(0.96592593, 0.2578341, -0.02255757, -0.2588191, 0.96224993, -0.084186, -1.8626454e-09, 0.087155715, 0.9961949, 0.0078125, -0.0440288, 0.0112044)
 
-[node name="Left_Index_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2/Left_Index_Lower2" index="3"]
+[node name="Left_Index_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2/Left_Index_Lower2" index="3" unique_id=1934340471]
 transform = Transform3D(0.96592593, 0.25881907, 0, -0.25881907, 0.96592593, 0, 0, 0, 1, 0, -0.01875, -0.0015625)
 
-[node name="Left_Fingers_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2" index="6"]
+[node name="Left_Fingers_Lower2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2" index="6" unique_id=159398410]
 transform = Transform3D(0.984808, 0.17298734, -0.01513444, -0.17364822, 0.98105997, -0.08583167, 0, 0.08715572, 0.9961949, 0.0078125, -0.0424662, -0.0106706)
 
-[node name="Left_Fingers_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2/Left_Fingers_Lower2" index="3"]
+[node name="Left_Fingers_Upper2" parent="Node/Root Base Model F/Root_Center2/Upper_Body2/Left_Upper_Arm2/Left_Lower_Arm2/Left_Hand2/Left_Fingers_Lower2" index="3" unique_id=218420083]
 transform = Transform3D(0.92388004, 0.3826837, 0, -0.3826837, 0.92388004, 0, 0, 0, 1, -0.0015625, -0.0208131, 0.000511875)
 
-[node name="Right_Upper_Leg2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2" index="2"]
+[node name="Right_Upper_Leg2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2" parent_id_path=PackedInt32Array(688134356) index="2" unique_id=2029855735]
 transform = Transform3D(0.999048, 0.04361938, 0, -0.04361938, 0.999048, 0, 0, 0, 1, 0.04375, -0.084375, -0.0046875)
 
-[node name="Right_Foot2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2/Right_Upper_Leg2/Right_Lower_Leg2" index="3"]
+[node name="Right_Foot2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2/Right_Upper_Leg2/Right_Lower_Leg2" parent_id_path=PackedInt32Array(80081121) index="3" unique_id=2087161162]
 transform = Transform3D(0.999048, -0.04361938, 0, 0.04361938, 0.999048, 0, 0, 0, 1, 0, -0.184375, 0.00625)
 
-[node name="Left_Upper_Leg2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2" index="3"]
+[node name="Left_Upper_Leg2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2" parent_id_path=PackedInt32Array(688134356) index="3" unique_id=94567554]
 transform = Transform3D(0.999048, -0.04361938, 0, 0.04361938, 0.999048, 0, 0, 0, 1, -0.04375, -0.084375, -0.0046875)
 
-[node name="Left_Foot2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2/Left_Upper_Leg2/Left_Lower_Leg2" index="3"]
+[node name="Left_Foot2" parent="Node/Root Base Model F/Root_Center2/Lower_Body2/Left_Upper_Leg2/Left_Lower_Leg2" parent_id_path=PackedInt32Array(837015371) index="3" unique_id=1389290105]
 transform = Transform3D(0.999048, 0.04361938, 0, -0.04361938, 0.999048, 0, 0, 0, 1, 0, -0.184375, 0.00625)
 
-[node name="AnimationPlayer" parent="." index="1"]
+[node name="AnimationPlayer" parent="." index="1" unique_id=1885322982]
 autoplay = &"Anim1Loop"
 
 [node name="Dialogue" type="Control" parent="." index="2" unique_id=1972439204]

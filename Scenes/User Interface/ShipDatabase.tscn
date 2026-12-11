@@ -406,22 +406,18 @@ shadow_enabled = true
 [node name="ShipWallCorner6" type="MeshInstance3D" parent="." unique_id=411783769]
 transform = Transform3D(-15, 0, 2.264937e-06, 0, 15, 0, -2.264937e-06, 0, -15, -15, -25, -8)
 mesh = ExtResource("1_muk5n")
-skeleton = NodePath("")
 
 [node name="ShipWallCorner7" type="MeshInstance3D" parent="." unique_id=827049893]
 transform = Transform3D(-1.609266e-06, 0, -14.999999, 0, 14.999999, 0, 14.999999, 0, -1.609266e-06, -15, -25, 7)
 mesh = ExtResource("1_muk5n")
-skeleton = NodePath("")
 
 [node name="Floor" type="MeshInstance3D" parent="." unique_id=706597229]
 transform = Transform3D(-6.556708e-07, 0, -15, 0, 15, 0, 15, 0, -6.556708e-07, 14.917128, -25.163658, -69.33452)
 mesh = SubResource("ArrayMesh_xa7r7")
-skeleton = NodePath("")
 
 [node name="cuboid" type="MeshInstance3D" parent="." unique_id=1622240249]
 transform = Transform3D(-6.556708e-07, 0, -15, 0, 15, 0, 15, 0, -6.556708e-07, 71.9375, -5.375, 13.160797)
 mesh = SubResource("ArrayMesh_a2x76")
-skeleton = NodePath("")
 
 [node name="Camera3D2" parent="." unique_id=1570521019 instance=ExtResource("2_fsbnf")]
 transform = Transform3D(1, 0, 0, 0, 0.9971546, 0.07538358, 0, -0.07538358, 0.9971546, 0, 2, 0)

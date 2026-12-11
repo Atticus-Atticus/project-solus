@@ -1,7 +1,7 @@
-[gd_scene load_steps=9 format=3 uid="uid://d3wjjeh0gqwdg"]
+[gd_scene format=3 uid="uid://d3wjjeh0gqwdg"]
 
-[ext_resource type="Script" path="res://Scripts/Objective30Script.gd" id="1_jol1q"]
-[ext_resource type="Script" path="res://Scripts/ControlInteractionScript.gd" id="2_qb8j1"]
+[ext_resource type="Script" uid="uid://c3fh4jdn6doca" path="res://Scripts/Objective30Script.gd" id="1_jol1q"]
+[ext_resource type="Script" uid="uid://b52txxfhdi8f1" path="res://Scripts/ControlInteractionScript.gd" id="2_qb8j1"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_d8v04"]
 
@@ -44,32 +44,30 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_u6ada"]
 _data = {
-"Objective": SubResource("Animation_xsxt8"),
-"ObjectiveFlash": SubResource("Animation_ufi1c"),
-"RESET": SubResource("Animation_oeoou")
+&"Objective": SubResource("Animation_xsxt8"),
+&"ObjectiveFlash": SubResource("Animation_ufi1c"),
+&"RESET": SubResource("Animation_oeoou")
 }
 
-[node name="ShipControlsInteract" type="Node3D"]
+[node name="ShipControlsInteract" type="Node3D" unique_id=1560663450]
 script = ExtResource("1_jol1q")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=165513548]
 script = ExtResource("2_qb8j1")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1298061416]
 shape = SubResource("BoxShape3D_d8v04")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=1742048891]
 visible = false
 mesh = SubResource("BoxMesh_r44tj")
 skeleton = NodePath("../../..")
 
-[node name="AnimationPlayerObjective" type="AnimationPlayer" parent="StaticBody3D"]
+[node name="AnimationPlayerObjective" type="AnimationPlayer" parent="StaticBody3D" unique_id=1679760698]
 root_node = NodePath("../OmniLight3D")
-libraries = {
-"": SubResource("AnimationLibrary_u6ada")
-}
+libraries/ = SubResource("AnimationLibrary_u6ada")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="StaticBody3D"]
+[node name="OmniLight3D" type="OmniLight3D" parent="StaticBody3D" unique_id=198372568]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.79339, -0.015887)
 light_color = Color(0, 0.533333, 0, 1)
 light_energy = 0.0

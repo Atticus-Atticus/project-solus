@@ -1,6 +1,6 @@
-[gd_scene load_steps=21 format=3 uid="uid://3d80o4u06sud"]
+[gd_scene format=3 uid="uid://3d80o4u06sud"]
 
-[ext_resource type="Script" path="res://Scripts/ping_Script.gd" id="1_hbiur"]
+[ext_resource type="Script" uid="uid://rcrqk6ysy02i" path="res://Scripts/ping_Script.gd" id="1_hbiur"]
 [ext_resource type="Texture2D" uid="uid://dgqb7kajax7h6" path="res://Scenes/User Interface/ping.png" id="1_sw5co"]
 [ext_resource type="PackedScene" uid="uid://bgjsdkjw3614c" path="res://Scenes/Objects/ping_radius_trigger.tscn" id="3_wt1c3"]
 
@@ -128,12 +128,12 @@ animations = [{
 "duration": 1.0,
 "texture": null
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 15.0
 }]
 
-[node name="AnimatedSprite3D" type="AnimatedSprite3D"]
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" unique_id=1812713867]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 modulate = Color(0.4, 1, 0.941176, 1)
 billboard = 1
@@ -143,5 +143,5 @@ frame_progress = 0.293492
 script = ExtResource("1_hbiur")
 area_path = NodePath("PingRadiusTrigger")
 
-[node name="PingRadiusTrigger" parent="." instance=ExtResource("3_wt1c3")]
+[node name="PingRadiusTrigger" parent="." unique_id=1439305660 instance=ExtResource("3_wt1c3")]
 transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 0, 0, 0)

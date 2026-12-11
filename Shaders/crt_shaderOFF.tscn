@@ -1,7 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://bt2nct81pw135"]
+[gd_scene format=3 uid="uid://bt2nct81pw135"]
 
 [ext_resource type="Texture2D" uid="uid://di0hr7lms5vmy" path="res://Temp Textures/StaticBackground.png" id="1_q6wbl"]
-[ext_resource type="Shader" path="res://Shaders/CRT.gdshader" id="2_mc7h4"]
+[ext_resource type="Shader" uid="uid://cmrbvpubiyrjp" path="res://Shaders/CRT.gdshader" id="2_mc7h4"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qdcnx"]
 shader = ExtResource("2_mc7h4")
@@ -27,7 +27,7 @@ shader_parameter/clip_warp = true
 shader_parameter/vignette_intensity = 0.4
 shader_parameter/vignette_opacity = 1.0
 
-[node name="CRT Shader" type="Control"]
+[node name="CRT Shader" type="Control" unique_id=1471223198]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -35,7 +35,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=564979346]
 layout_mode = 0
 offset_left = -25.0
 offset_top = -37.0
@@ -43,13 +43,13 @@ offset_right = 1996.0
 offset_bottom = 1122.0
 color = Color(0, 0, 0, 1)
 
-[node name="StaticBackground" type="Sprite2D" parent="."]
+[node name="StaticBackground" type="Sprite2D" parent="." unique_id=388601906]
 visible = false
 position = Vector2(969, 552)
 scale = Vector2(1.03646, 1.05463)
 texture = ExtResource("1_q6wbl")
 
-[node name="ColorRect2" type="ColorRect" parent="."]
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1426738282]
 material = SubResource("ShaderMaterial_qdcnx")
 layout_mode = 0
 offset_right = 1920.0

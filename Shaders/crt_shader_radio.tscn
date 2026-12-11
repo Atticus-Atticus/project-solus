@@ -1,6 +1,6 @@
-[gd_scene load_steps=3 format=3 uid="uid://dvh8cg3s24fy3"]
+[gd_scene format=3 uid="uid://dvh8cg3s24fy3"]
 
-[ext_resource type="Shader" path="res://Shaders/crt_shader_radio.gdshader" id="2_hm78d"]
+[ext_resource type="Shader" uid="uid://ctbab6fpa74ny" path="res://Shaders/crt_shader_radio.gdshader" id="2_hm78d"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qdcnx"]
 shader = ExtResource("2_hm78d")
@@ -26,7 +26,7 @@ shader_parameter/clip_warp = false
 shader_parameter/vignette_intensity = 0.4
 shader_parameter/vignette_opacity = 0.5
 
-[node name="CRT Shader" type="Control"]
+[node name="CRT Shader" type="Control" unique_id=317323151]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -38,7 +38,7 @@ offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=953728286]
 material = SubResource("ShaderMaterial_qdcnx")
 layout_mode = 0
 offset_left = -2.0

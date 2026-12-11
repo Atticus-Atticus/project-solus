@@ -55,7 +55,6 @@ data = PackedVector3Array(0.5, 0.5625, 0, 0.5, 3.1875, -0.0938, 0.5, 3.1875, 0, 
 [node name="mesh" type="MeshInstance3D" parent="." unique_id=1559283984]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_r4jmf")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=305763302]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)

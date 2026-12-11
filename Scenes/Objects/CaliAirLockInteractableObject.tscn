@@ -66,7 +66,6 @@ visible = false
 [node name="AirlockDoor" type="MeshInstance3D" parent="." unique_id=712997330]
 material_overlay = ExtResource("4_njbfo")
 mesh = SubResource("ArrayMesh_bd1qj")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1680295071]
 shape = SubResource("ConcavePolygonShape3D_khcsq")

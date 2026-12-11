@@ -1,13 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://q7ysb3bi5fui"]
+[gd_scene format=3 uid="uid://q7ysb3bi5fui"]
 
-[ext_resource type="Script" path="res://Scripts/LockedDoor3Script.gd" id="1_up0sj"]
+[ext_resource type="Script" uid="uid://ca356gwtq5e53" path="res://Scripts/LockedDoor3Script.gd" id="1_up0sj"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8i2dr"]
 
-[node name="LockedDoorInteractableNode" type="Node3D"]
+[node name="LockedDoorInteractableNode" type="Node3D" unique_id=1006270719]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=534894761]
 script = ExtResource("1_up0sj")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1507277333]
 shape = SubResource("BoxShape3D_8i2dr")

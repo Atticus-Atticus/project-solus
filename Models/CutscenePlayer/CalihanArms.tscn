@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=4 uid="uid://dxfc02nvg3ckf"]
+[gd_scene format=4 uid="uid://dxfc02nvg3ckf"]
 
 [ext_resource type="PackedScene" uid="uid://ctogrxdimu3up" path="res://Models/CutscenePlayer/DreamLevelImage4Calihan.gltf" id="1_fthgd"]
 [ext_resource type="Texture2D" uid="uid://c4fh1pkf6dyt5" path="res://Models/Sci-Fi City Assets/Textures/PolygonScifi_01_A.png" id="2_2mv2g"]
@@ -125,52 +125,49 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_rc8fs")
 
-[node name="blockbench_export" instance=ExtResource("1_fthgd")]
+[node name="blockbench_export" unique_id=855193877 instance=ExtResource("1_fthgd")]
 
-[node name="Node" parent="." index="0"]
+[node name="Node" parent="." index="0" unique_id=975957223]
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
 
-[node name="Right Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" index="1"]
+[node name="Right Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" parent_id_path=PackedInt32Array(1364169990) index="1" unique_id=223007735]
 transform = Transform3D(0.990311, 0.0184689, 0.137637, 0.130526, 0.214588, -0.967944, -0.0474121, 0.97653, 0.210098, 0.09375, 0.178125, -0.009375)
 
-[node name="Right Hand" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2" index="3"]
+[node name="Right Hand" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2" parent_id_path=PackedInt32Array(1704537874) index="3" unique_id=2146237941]
 transform = Transform3D(-0.998846, -0.0378524, 0.0295783, -0.0383676, 0.999118, -0.017049, -0.0289069, -0.0181642, -0.999417, 0, -0.11875, -1.19209e-07)
 
-[node name="Right Thumb Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="4"]
+[node name="Right Thumb Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="4" unique_id=1527606810]
 transform = Transform3D(0.850397, -0.526082, 0.00794138, 0.525754, 0.849094, -0.0512086, 0.0201971, 0.0477229, 0.998657, -0.00156251, -0.0140625, 0.0078125)
 
-[node name="Right Thumb Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Thumb Lower" index="3"]
+[node name="Right Thumb Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Thumb Lower" index="3" unique_id=1838414125]
 transform = Transform3D(0.894003, 0.447756, 0.0165156, -0.436054, 0.877931, -0.197721, -0.103031, 0.169562, 0.980119, 0.00468752, -0.028125, 0.00468743)
 
-[node name="Right Index Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="5"]
+[node name="Right Index Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="5" unique_id=1743932149]
 transform = Transform3D(0.942468, -0.329797, -0.0546678, 0.330845, 0.94362, 0.0111148, 0.04792, -0.0285619, 0.998443, -0.00624999, -0.04375, 0.0109376)
 
-[node name="Right Index Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Index Lower" index="3"]
+[node name="Right Index Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Index Lower" index="3" unique_id=1621624438]
 transform = Transform3D(0.787239, -0.59968, -0.143662, 0.609624, 0.79192, 0.034947, 0.0928119, -0.115091, 0.98901, 0, -0.0171875, 0)
 
-[node name="Right Fingers Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="6"]
+[node name="Right Fingers Lower" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="6" unique_id=216978457]
 transform = Transform3D(0.317705, -0.932084, -0.174018, 0.923473, 0.345799, -0.166199, 0.215087, -0.107899, 0.970616, -0.00624999, -0.0421875, -0.00781244)
 
-[node name="Right Fingers Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Fingers Lower" index="3"]
+[node name="Right Fingers Upper" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/Right Fingers Lower" index="3" unique_id=1233824432]
 transform = Transform3D(0.080079, -0.977454, -0.195373, 0.996754, 0.0768804, 0.0239124, -0.00835299, -0.196653, 0.980438, 0, -0.0192213, -0.00138497)
 
-[node name="SM_Wep_Pistol_02" type="MeshInstance3D" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="7"]
+[node name="SM_Wep_Pistol_02" type="MeshInstance3D" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand" index="7" unique_id=1148246978]
 transform = Transform3D(0.329938, 0.0129088, 0.0456649, 0.046484, -0.0233818, -0.329247, -0.0095474, 0.332262, -0.0249438, 0.00509763, -0.0314965, 0.00209504)
 material_override = SubResource("StandardMaterial3D_6a7l8")
 mesh = SubResource("ArrayMesh_ea4bs")
-skeleton = NodePath("")
 
-[node name="SM_Wep_Pistol_Trigger_01" type="MeshInstance3D" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/SM_Wep_Pistol_02" index="0"]
+[node name="SM_Wep_Pistol_Trigger_01" type="MeshInstance3D" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/SM_Wep_Pistol_02" index="0" unique_id=989888657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.9407e-11, 0.0416899, 0.0749728)
 material_override = SubResource("StandardMaterial3D_erjfg")
 mesh = SubResource("ArrayMesh_kc3ik")
-skeleton = NodePath("")
 
-[node name="SM_Wep_Pistol_Slide_01" type="MeshInstance3D" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/SM_Wep_Pistol_02" index="1"]
+[node name="SM_Wep_Pistol_Slide_01" type="MeshInstance3D" parent="Node/Root Base Model M/Root Center/Upper Body/Right Upper Arm2/Right Lower Arm2/Right Hand/SM_Wep_Pistol_02" index="1" unique_id=379751460]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.119421, 0.127768)
 material_override = SubResource("StandardMaterial3D_iyg34")
 mesh = SubResource("ArrayMesh_6bnhc")
-skeleton = NodePath("")
 
-[node name="Left Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" index="2"]
+[node name="Left Upper Arm2" parent="Node/Root Base Model M/Root Center/Upper Body" parent_id_path=PackedInt32Array(1364169990) index="2" unique_id=1962138469]
 transform = Transform3D(0.991445, 0.130402, -0.00569347, -0.130526, 0.990501, -0.0432462, 2.32831e-10, 0.0436194, 0.999048, -0.09375, 0.178125, 0.0603902)

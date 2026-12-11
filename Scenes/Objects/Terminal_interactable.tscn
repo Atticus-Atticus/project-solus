@@ -1,13 +1,13 @@
-[gd_scene load_steps=3 format=3 uid="uid://c2towcdl6sva5"]
+[gd_scene format=3 uid="uid://c2towcdl6sva5"]
 
-[ext_resource type="Script" path="res://Scripts/database_interactable_script.gd" id="1_00i7a"]
+[ext_resource type="Script" uid="uid://yerrguqmnybx" path="res://Scripts/database_interactable_script.gd" id="1_00i7a"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_yqykx"]
 
-[node name="DatabaseInteractable" type="Node3D"]
+[node name="DatabaseInteractable" type="Node3D" unique_id=613619342]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1195816398]
 script = ExtResource("1_00i7a")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=270738232]
 shape = SubResource("BoxShape3D_yqykx")

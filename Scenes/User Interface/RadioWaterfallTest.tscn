@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://bke6eawl3rsvg"]
+[gd_scene format=3 uid="uid://bke6eawl3rsvg"]
 
-[ext_resource type="Script" path="res://Scripts/waterfall_display_test.gd" id="1_xkjd7"]
+[ext_resource type="Script" uid="uid://lrla83ek68ll" path="res://Scripts/waterfall_display_test.gd" id="1_xkjd7"]
 
-[node name="Node2D" type="Control"]
+[node name="Node2D" type="Control" unique_id=1865131151]
 layout_mode = 3
 anchors_preset = 0
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=497302724]
 layout_mode = 0
 offset_left = 477.0
 offset_top = 328.0

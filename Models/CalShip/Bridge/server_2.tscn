@@ -269,34 +269,27 @@ shape = SubResource("ConcavePolygonShape3D_0cdoc")
 
 [node name="mesh" type="MeshInstance3D" parent="." unique_id=54010742]
 mesh = SubResource("ArrayMesh_vy4ni")
-skeleton = NodePath("")
 
 [node name="Server12" type="MeshInstance3D" parent="." unique_id=344882025]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.975, 0)
 mesh = SubResource("ArrayMesh_w61ac")
-skeleton = NodePath("")
 
 [node name="Server2" type="MeshInstance3D" parent="." unique_id=1591326326]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3625, 0)
 mesh = SubResource("ArrayMesh_vdj3w")
-skeleton = NodePath("")
 
 [node name="Server23" type="MeshInstance3D" parent="." unique_id=1807387552]
 transform = Transform3D(-1, 1.2246469e-16, 0, -1.2246469e-16, -1, 0, 0, 0, 1, 0, 1.16875, 0)
 mesh = SubResource("ArrayMesh_4an21")
-skeleton = NodePath("")
 
 [node name="Server4" type="MeshInstance3D" parent="." unique_id=1318752457]
 transform = Transform3D(-1, 1.2246469e-16, 0, -1.2246469e-16, -1, 0, 0, 0, 1, 0, 1.75, 0)
 mesh = SubResource("ArrayMesh_47slc")
-skeleton = NodePath("")
 
 [node name="Server24" type="MeshInstance3D" parent="." unique_id=1798191106]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78125, 0)
 mesh = SubResource("ArrayMesh_5msx4")
-skeleton = NodePath("")
 
 [node name="Server3" type="MeshInstance3D" parent="." unique_id=138474955]
 transform = Transform3D(-1, 1.2246469e-16, 0, -1.2246469e-16, -1, 0, 0, 0, 1, 0, 1.55625, 0)
 mesh = SubResource("ArrayMesh_up5kl")
-skeleton = NodePath("")

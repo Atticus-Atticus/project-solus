@@ -1,7 +1,7 @@
-[gd_scene load_steps=9 format=3 uid="uid://b8yyakknm1s8x"]
+[gd_scene format=3 uid="uid://b8yyakknm1s8x"]
 
-[ext_resource type="Script" path="res://Scripts/Objective40Script.gd" id="1_db2u5"]
-[ext_resource type="Script" path="res://Scripts/AirlockChangeSceneScript.gd" id="2_87sp5"]
+[ext_resource type="Script" uid="uid://dhaulnd4qiu71" path="res://Scripts/Objective40Script.gd" id="1_db2u5"]
+[ext_resource type="Script" uid="uid://4fep2ishesau" path="res://Scripts/AirlockChangeSceneScript.gd" id="2_87sp5"]
 [ext_resource type="ArrayMesh" uid="uid://cpeiu21bcv1oo" path="res://Models/ShipWallAirlock.obj" id="3_s6dt8"]
 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_2wml0"]
@@ -44,32 +44,30 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_u6ada"]
 _data = {
-"Objective": SubResource("Animation_xsxt8"),
-"ObjectiveFlash": SubResource("Animation_ufi1c"),
-"RESET": SubResource("Animation_oeoou")
+&"Objective": SubResource("Animation_xsxt8"),
+&"ObjectiveFlash": SubResource("Animation_ufi1c"),
+&"RESET": SubResource("Animation_oeoou")
 }
 
-[node name="LeaveShipAirlockNode" type="Node3D"]
+[node name="LeaveShipAirlockNode" type="Node3D" unique_id=1033110375]
 script = ExtResource("1_db2u5")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1679162955]
 script = ExtResource("2_87sp5")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=136947973]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_2wml0")
 
-[node name="ShipWallAirlock" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D"]
+[node name="ShipWallAirlock" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=1401607124]
 mesh = ExtResource("3_s6dt8")
 skeleton = NodePath("../../..")
 
-[node name="AnimationPlayerObjective" type="AnimationPlayer" parent="StaticBody3D"]
+[node name="AnimationPlayerObjective" type="AnimationPlayer" parent="StaticBody3D" unique_id=1838374292]
 root_node = NodePath("../OmniLight3D")
-libraries = {
-"": SubResource("AnimationLibrary_u6ada")
-}
+libraries/ = SubResource("AnimationLibrary_u6ada")
 
-[node name="OmniLight3D" type="OmniLight3D" parent="StaticBody3D"]
+[node name="OmniLight3D" type="OmniLight3D" parent="StaticBody3D" unique_id=1522800539]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.91498, -1.08843)
 light_color = Color(0, 0.533333, 0, 1)
 light_energy = 0.0

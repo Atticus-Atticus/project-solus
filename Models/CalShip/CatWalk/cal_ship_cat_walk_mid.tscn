@@ -55,7 +55,6 @@ data = PackedVector3Array(0.94519997, 0.4687, -0.375, 0.875, 0.4687, -0.375, 0.9
 [node name="cylinder" type="MeshInstance3D" parent="." unique_id=637882729]
 transform = Transform3D(-8.742278e-08, -2, 0, 2, -8.742278e-08, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_qe0e0")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1216012182]
 transform = Transform3D(-8.742278e-08, -2, 0, 2, -8.742278e-08, 0, 0, 0, 2, 0, 0, 0)

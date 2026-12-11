@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://bjon3x6ddohyo"]
+[gd_scene format=3 uid="uid://bjon3x6ddohyo"]
 
 [ext_resource type="Texture2D" uid="uid://3qnb01ivy047" path="res://Models/Textures/Smoke.png" id="1_shgas"]
 
@@ -37,14 +37,14 @@ emission = Color(0.926566, 0.544756, 1.54018e-06, 1)
 emission_energy_multiplier = 3.0
 billboard_mode = 1
 
-[node name="FireEffect" type="Node3D"]
+[node name="FireEffect" type="Node3D" unique_id=1415715911]
 
-[node name="GPUParticles3D" type="GPUParticles3D" parent="."]
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1584218895]
 material_override = SubResource("StandardMaterial3D_6iyk3")
 process_material = SubResource("ParticleProcessMaterial_bmicg")
 draw_pass_1 = SubResource("QuadMesh_8xltb")
 
-[node name="GPUParticles3D2" type="GPUParticles3D" parent="."]
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="." unique_id=58841249]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.67569, 0)
 material_override = SubResource("StandardMaterial3D_4r62b")
 lifetime = 2.0

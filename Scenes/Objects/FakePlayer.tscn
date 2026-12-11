@@ -1,6 +1,6 @@
-[gd_scene load_steps=15 format=3 uid="uid://wkbuik3xngwr"]
+[gd_scene format=3 uid="uid://wkbuik3xngwr"]
 
-[ext_resource type="Script" path="res://Scripts/fake_player_script.gd" id="1_4w4ga"]
+[ext_resource type="Script" uid="uid://0cheo6m2gl1j" path="res://Scripts/fake_player_script.gd" id="1_4w4ga"]
 [ext_resource type="PackedScene" uid="uid://dl1vaaowusyjy" path="res://Models/PlayerModel/Naomi/Normal Naomi/Naomi.gltf" id="2_bgm1v"]
 [ext_resource type="Animation" uid="uid://dsyajnkide172" path="res://Models/PlayerModel/Naomi/Normal Naomi/NaomiIdle.res" id="3_gy13v"]
 [ext_resource type="Animation" uid="uid://8fofl5e1uxg1" path="res://Models/PlayerModel/Naomi/Normal Naomi/NaomiWalk.res" id="4_k67a3"]
@@ -12,10 +12,10 @@ size = Vector3(1, 2.00671, 1)
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_nkkps"]
 _data = {
-"NaomiIdle": ExtResource("3_gy13v"),
-"NaomiWalk": ExtResource("4_k67a3"),
-"Pose1": ExtResource("5_gekrv"),
-"Pose2": ExtResource("6_e1k07")
+&"NaomiIdle": ExtResource("3_gy13v"),
+&"NaomiWalk": ExtResource("4_k67a3"),
+&"Pose1": ExtResource("5_gekrv"),
+&"Pose2": ExtResource("6_e1k07")
 }
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_35h7m"]
@@ -44,39 +44,37 @@ states/Start/position = Vector2(203, 100)
 transitions = ["Start", "CaliMations_Cali_Idle", SubResource("AnimationNodeStateMachineTransition_6y137"), "CaliMations_Cali_Idle", "CaliMations_Cali_Walk", SubResource("AnimationNodeStateMachineTransition_qr1np"), "CaliMations_Cali_Walk", "CaliMations_Cali_Idle", SubResource("AnimationNodeStateMachineTransition_7xk0d")]
 graph_offset = Vector2(-91, -67)
 
-[node name="Player" type="Node3D"]
+[node name="Player" type="Node3D" unique_id=1283852665]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 0, 0, 0)
 script = ExtResource("1_4w4ga")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1444552595]
 
-[node name="Body" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="Body" type="CollisionShape3D" parent="StaticBody3D" unique_id=1148484477]
 transform = Transform3D(0.716336, 0, 0, 0, 1.10955, 0, 0, 0, 0.826326, 0, 0.173708, 0)
 shape = SubResource("BoxShape3D_vrw7a")
 
-[node name="blockbench_export2" parent="StaticBody3D/Body" instance=ExtResource("2_bgm1v")]
+[node name="blockbench_export2" parent="StaticBody3D/Body" unique_id=140518530 instance=ExtResource("2_bgm1v")]
 transform = Transform3D(3.5, 0, 0, 0, 2.26, 0, 0, 0, 3.033, -0.0102951, -1.02338, 0.0180146)
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="StaticBody3D/Body/blockbench_export2"]
-libraries = {
-"Naomi": SubResource("AnimationLibrary_nkkps")
-}
-autoplay = "Naomi/NaomiWalk"
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="StaticBody3D/Body/blockbench_export2" unique_id=1808328731]
+libraries/Naomi = SubResource("AnimationLibrary_nkkps")
+autoplay = &"Naomi/NaomiWalk"
 
-[node name="InteractableLight" type="OmniLight3D" parent="StaticBody3D/Body"]
+[node name="InteractableLight" type="OmniLight3D" parent="StaticBody3D/Body" unique_id=1857696176]
 transform = Transform3D(0.697996, 0, 0, 0, 0.450634, 0, 0, 0, 1.17669, 0, 1.50038, 4.3835e-09)
 visible = false
 light_color = Color(1, 0, 0, 1)
 
-[node name="Step1" type="AudioStreamPlayer3D" parent="StaticBody3D/Body"]
+[node name="Step1" type="AudioStreamPlayer3D" parent="StaticBody3D/Body" unique_id=1427427931]
 transform = Transform3D(1.16333, 0, 0, 0, 0.751055, 0, 0, 0, 1.96114, -0.162686, -0.922841, -0.984908)
 volume_db = -10.0
 
-[node name="Step2" type="AudioStreamPlayer3D" parent="StaticBody3D/Body"]
+[node name="Step2" type="AudioStreamPlayer3D" parent="StaticBody3D/Body" unique_id=584890434]
 transform = Transform3D(1.16333, 0, 0, 0, 0.751055, 0, 0, 0, 1.96114, 0.180242, -0.922841, -0.984908)
 volume_db = -10.0
 
-[node name="AnimationTree" type="AnimationTree" parent="StaticBody3D"]
+[node name="AnimationTree" type="AnimationTree" parent="StaticBody3D" unique_id=1636895894]
 tree_root = SubResource("AnimationNodeStateMachine_n0228")
 parameters/conditions/idle = false
 parameters/conditions/walk = true

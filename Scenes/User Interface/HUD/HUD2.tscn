@@ -1,8 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://cq7mjo8ve435w"]
+[gd_scene format=3 uid="uid://cq7mjo8ve435w"]
 
 [ext_resource type="FontFile" uid="uid://cl13vdpjsrg3q" path="res://Fonts/whitrabt.ttf" id="1_maqkh"]
-[ext_resource type="Script" path="res://Scripts/CamCounterScript.gd" id="3_fj1te"]
-[ext_resource type="Texture2D" uid="uid://cqybqni06cl3d" path="res://Scenes/Project Solus Camera HUD Effects.png" id="4_7g1if"]
+[ext_resource type="Script" uid="uid://2ewuo5t3mgfl" path="res://Scripts/CamCounterScript.gd" id="3_fj1te"]
+[ext_resource type="Texture2D" uid="uid://cqybqni06cl3d" path="res://Scenes/User Interface/HUD/Project Solus Camera HUD Effects.png" id="4_7g1if"]
 [ext_resource type="Texture2D" uid="uid://cdrn2bh31o81u" path="res://Scenes/User Interface/HUD/FFWD.png" id="5_f833m"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_cvcec"]
@@ -13,7 +13,7 @@ font_size = 25
 font = ExtResource("1_maqkh")
 font_size = 42
 
-[node name="HUD" type="Control"]
+[node name="HUD" type="Control" unique_id=389335343]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -25,7 +25,7 @@ offset_bottom = -2.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CamLabel" type="Label" parent="."]
+[node name="CamLabel" type="Label" parent="." unique_id=1051425005]
 layout_mode = 0
 offset_left = 418.0
 offset_top = 64.0
@@ -35,7 +35,7 @@ text = "Cam"
 label_settings = SubResource("LabelSettings_cvcec")
 vertical_alignment = 1
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=165785940]
 visible = false
 layout_mode = 0
 offset_left = 258.0
@@ -48,7 +48,7 @@ label_settings = SubResource("LabelSettings_tye4a")
 vertical_alignment = 1
 script = ExtResource("3_fj1te")
 
-[node name="Label2" type="Label" parent="."]
+[node name="Label2" type="Label" parent="." unique_id=480632546]
 layout_mode = 0
 offset_left = 258.0
 offset_top = 94.0
@@ -59,12 +59,12 @@ text = "FFWD"
 label_settings = SubResource("LabelSettings_tye4a")
 vertical_alignment = 1
 
-[node name="ProjectSolusCameraHudEffects" type="Sprite2D" parent="."]
+[node name="ProjectSolusCameraHudEffects" type="Sprite2D" parent="." unique_id=953162927]
 position = Vector2(960, 540)
 scale = Vector2(0.95, 0.95)
 texture = ExtResource("4_7g1if")
 
-[node name="FFWD" type="Sprite2D" parent="."]
+[node name="FFWD" type="Sprite2D" parent="." unique_id=1341953057]
 position = Vector2(232, 140)
 scale = Vector2(0.06, 0.06)
 texture = ExtResource("5_f833m")

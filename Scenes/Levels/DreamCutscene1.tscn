@@ -2577,7 +2577,6 @@ shape = SubResource("ConcavePolygonShape3D_xo2hp")
 
 [node name="HomeWallSide9" type="MeshInstance3D" parent="Level/CollisionShape3D6" unique_id=1159786081]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="Level" unique_id=2132679577]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7, 0, 5)
@@ -2585,7 +2584,6 @@ shape = SubResource("ConcavePolygonShape3D_wrblq")
 
 [node name="HomeWallSide" type="MeshInstance3D" parent="Level/CollisionShape3D7" unique_id=81840666]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="Level" unique_id=1246455446]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 17, 0, -1)
@@ -2593,7 +2591,6 @@ shape = SubResource("ConcavePolygonShape3D_ufdk6")
 
 [node name="HomeWallSide10" type="MeshInstance3D" parent="Level/CollisionShape3D8" unique_id=2064371440]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D9" type="CollisionShape3D" parent="Level" unique_id=292449285]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 17, 0, 1)
@@ -2601,7 +2598,6 @@ shape = SubResource("ConcavePolygonShape3D_emces")
 
 [node name="HomeWallSide11" type="MeshInstance3D" parent="Level/CollisionShape3D9" unique_id=462343665]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D10" type="CollisionShape3D" parent="Level" unique_id=757565005]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 17, 0, 3)
@@ -2609,7 +2605,6 @@ shape = SubResource("ConcavePolygonShape3D_3oek0")
 
 [node name="HomeWallSide12" type="MeshInstance3D" parent="Level/CollisionShape3D10" unique_id=589709882]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D11" type="CollisionShape3D" parent="Level" unique_id=237746293]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 17, 0, 5)
@@ -2617,7 +2612,6 @@ shape = SubResource("ConcavePolygonShape3D_itiw5")
 
 [node name="HomeWallSide13" type="MeshInstance3D" parent="Level/CollisionShape3D11" unique_id=1296382158]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D12" type="CollisionShape3D" parent="Level" unique_id=179537403]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7, 0, 3)
@@ -2625,7 +2619,6 @@ shape = SubResource("ConcavePolygonShape3D_kqet3")
 
 [node name="HomeWallSide3" type="MeshInstance3D" parent="Level/CollisionShape3D12" unique_id=1098926280]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D13" type="CollisionShape3D" parent="Level" unique_id=805723192]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7, 0, 1)
@@ -2633,7 +2626,6 @@ shape = SubResource("ConcavePolygonShape3D_iu6ca")
 
 [node name="HomeWallSide4" type="MeshInstance3D" parent="Level/CollisionShape3D13" unique_id=882897380]
 mesh = ExtResource("8_2648i")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D14" type="CollisionShape3D" parent="Level" unique_id=828588912]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1, 0, 11)
@@ -3527,85 +3519,71 @@ transform = Transform3D(0.5, 0, 0, 0, 0.494347, 0.0749748, 0, -0.0749748, 0.4943
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -35.1776, -7.90294, -51.1701)
 material_override = SubResource("StandardMaterial3D_wbxf1")
 mesh = SubResource("ArrayMesh_hfte1")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Background_Lrg_04" type="MeshInstance3D" parent="Clutter" unique_id=1636089680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.9222, -16.8959, -14.8574)
 material_override = SubResource("StandardMaterial3D_mau6i")
 mesh = SubResource("ArrayMesh_bwyld")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Background_Lrg_07" type="MeshInstance3D" parent="Clutter" unique_id=878186562]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -53.9222, -25.6382, -34.3338)
 material_override = SubResource("StandardMaterial3D_mau6i")
 mesh = SubResource("ArrayMesh_bwyld")
-skeleton = NodePath("")
 
 [node name="SM_Bld_City_Wall_Tower_02" type="MeshInstance3D" parent="Clutter" unique_id=570956833]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.9412, -9.04467, -14.8204)
 material_override = SubResource("StandardMaterial3D_h22y4")
 mesh = SubResource("ArrayMesh_npa0r")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Power_06" type="MeshInstance3D" parent="Clutter" unique_id=1946127606]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -11.2196, 3.725, -15.5707)
 material_override = SubResource("StandardMaterial3D_fdu6g")
 mesh = SubResource("ArrayMesh_7dsn4")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Power_07" type="MeshInstance3D" parent="Clutter" unique_id=1293658767]
 transform = Transform3D(0.184616, 0, 0.236468, 0, 0.3, 0, -0.236468, 0, 0.184616, -18.8895, 3.39576, -8.00681)
 material_override = SubResource("StandardMaterial3D_fdu6g")
 mesh = SubResource("ArrayMesh_7dsn4")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_Part_03" type="MeshInstance3D" parent="Clutter" unique_id=1217587975]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.918, -9.26614, -8.5706)
 material_override = SubResource("StandardMaterial3D_8xx3t")
 mesh = SubResource("ArrayMesh_56rv4")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_Part_04" type="MeshInstance3D" parent="Clutter" unique_id=1108902986]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -9.67587, -6.54984, 8.42331)
 material_override = SubResource("StandardMaterial3D_128rd")
 mesh = SubResource("ArrayMesh_56rv4")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_Part_05" type="MeshInstance3D" parent="Clutter" unique_id=1494683843]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -29.7811, -8.72368, -14.4116)
 material_override = SubResource("StandardMaterial3D_e21fa")
 mesh = SubResource("ArrayMesh_vtf5n")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_Part_07" type="MeshInstance3D" parent="Clutter" unique_id=394348719]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, -21.845, -16.2008, -17.8815)
 material_override = SubResource("StandardMaterial3D_e21fa")
 mesh = SubResource("ArrayMesh_vtf5n")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_Part_08" type="MeshInstance3D" parent="Clutter" unique_id=2029186410]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.2345, -4.81859, 1.31145)
 material_override = SubResource("StandardMaterial3D_s5igg")
 mesh = SubResource("ArrayMesh_uffo4")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_Part_09" type="MeshInstance3D" parent="Clutter" unique_id=1405819063]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -5.17219, -7.35663, -16.8437)
 material_override = SubResource("StandardMaterial3D_s5igg")
 mesh = SubResource("ArrayMesh_uffo4")
-skeleton = NodePath("")
 
 [node name="SM_Prop_SatDish_02" type="MeshInstance3D" parent="Clutter" unique_id=294743576]
 transform = Transform3D(1.31134e-07, -1, 4.37114e-08, 0, -4.37114e-08, -1, 1, 1.31134e-07, -5.73206e-15, -3.176, 3.965, -3.196)
 material_override = SubResource("StandardMaterial3D_eb4no")
 mesh = SubResource("ArrayMesh_nsqca")
-skeleton = NodePath("")
 
 [node name="SM_Prop_SatDish_04" type="MeshInstance3D" parent="Clutter" unique_id=1467625152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.566, 3.807, -13.807)
 material_override = SubResource("StandardMaterial3D_35a5a")
 mesh = SubResource("ArrayMesh_0x7b0")
-skeleton = NodePath("")
 
 [node name="Cupboard Sink" parent="Clutter" unique_id=273666134 instance=ExtResource("25_2byqx")]
 transform = Transform3D(0.325, 0, 0, 0, 0.325, 0, 0, 0, 0.325, 3.13971, 1.60772, 1.05033)
@@ -3701,229 +3679,191 @@ transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 1.47493, 0.768255, -3.5
 transform = Transform3D(0.911166, 0, -0.412039, 0, 1, 0, 0.412039, 0, 0.911166, 0.376477, 1.65894, -2.23287)
 material_override = SubResource("StandardMaterial3D_ddw55")
 mesh = SubResource("ArrayMesh_t3stq")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Books_04" type="MeshInstance3D" parent="Clutter" unique_id=1795096283]
 transform = Transform3D(0.507749, 0, -0.861505, 0, 1, 0, 0.861505, 0, 0.507749, 9.29052, 1.03271, 2.26987)
 material_override = SubResource("StandardMaterial3D_ddw55")
 mesh = SubResource("ArrayMesh_t3stq")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Books_03" type="MeshInstance3D" parent="Clutter" unique_id=1156771861]
 transform = Transform3D(-0.236075, 0, 0.971735, 0, 1, 0, -0.971735, 0, -0.236075, -1.94775, 1.65746, 4.69783)
 material_override = SubResource("StandardMaterial3D_ddw55")
 mesh = SubResource("ArrayMesh_t3stq")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_03" type="MeshInstance3D" parent="Clutter" unique_id=483694247]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.237086, 1.65918, -2.93526)
 material_override = SubResource("StandardMaterial3D_bsg7x")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_04" type="MeshInstance3D" parent="Clutter" unique_id=46958962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0824446, 1.65918, -3.08009)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_06" type="MeshInstance3D" parent="Clutter" unique_id=1590816492]
 transform = Transform3D(-0.556557, 0, -0.83081, 0, 1, 0, 0.83081, 0, -0.556557, 9.03148, 1.01827, 0.839262)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_07" type="MeshInstance3D" parent="Clutter" unique_id=1120764677]
 transform = Transform3D(-0.03701, 0, -0.999315, 0, 1, 0, 0.999315, 0, -0.03701, 9.23401, 1.01827, 1.02812)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_08" type="MeshInstance3D" parent="Clutter" unique_id=63492733]
 transform = Transform3D(0.565053, 0, -0.825054, 0, 1, 0, 0.825054, 0, 0.565053, 8.96353, 1.01827, 1.02812)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_09" type="MeshInstance3D" parent="Clutter" unique_id=594179365]
 transform = Transform3D(-0.233632, 0, 0.972325, 0, 1, 0, -0.972325, 0, -0.233632, 9.12515, 1.01827, 1.23944)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_10" type="MeshInstance3D" parent="Clutter" unique_id=1974892640]
 transform = Transform3D(0.0717586, 0, 0.997422, 0, 1, 0, -0.997422, 0, 0.0717586, 7.31192, 0.264889, 0.432609)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_11" type="MeshInstance3D" parent="Clutter" unique_id=1102001562]
 transform = Transform3D(-3.79195e-08, 0.867496, 0.497443, -1, -4.37114e-08, 0, 2.17439e-08, -0.497443, 0.867496, 7.47082, 0.311775, 0.274189)
 material_override = SubResource("StandardMaterial3D_fm5rs")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_05" type="MeshInstance3D" parent="Clutter" unique_id=767344699]
 transform = Transform3D(3.72605e-08, 0.852421, 0.522856, 1, -4.37114e-08, 0, 2.28547e-08, 0.522856, -0.852421, -0.287663, 1.71702, -2.74969)
 material_override = SubResource("StandardMaterial3D_lhde7")
 mesh = SubResource("ArrayMesh_v6svp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Rubbish_Paper_02" type="MeshInstance3D" parent="Clutter" unique_id=1498496359]
 transform = Transform3D(0.843373, 0, 0.537329, 0, 1, 0, -0.537329, 0, 0.843373, 1.23266, 1.65924, -2.42803)
 material_override = SubResource("StandardMaterial3D_ws6it")
 mesh = SubResource("ArrayMesh_67s6j")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Box_Empty_02" type="MeshInstance3D" parent="Clutter" unique_id=879636590]
 transform = Transform3D(0.97305, 0, 0.230593, 0, 1, 0, -0.230593, 0, 0.97305, 0.909805, 1.64904, -3.50288)
 material_override = SubResource("StandardMaterial3D_gmy20")
 mesh = SubResource("ArrayMesh_r1fju")
-skeleton = NodePath("")
 
 [node name="SM_Prop_TrashBag_03" type="MeshInstance3D" parent="Clutter" unique_id=1739247920]
 transform = Transform3D(0.988618, 0.14295, -0.0469084, -0.15045, 0.939337, -0.308239, 0, 0.311788, 0.950152, 4.92474, 0.046977, -3.42202)
 material_override = SubResource("StandardMaterial3D_7cqtp")
 mesh = SubResource("ArrayMesh_wqybb")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Wall_Table_02" type="MeshInstance3D" parent="Clutter" unique_id=153824425]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 5.47445, 1.74413, 1.96861)
 material_override = SubResource("StandardMaterial3D_ire4q")
 mesh = SubResource("ArrayMesh_m5gkp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Supplies_02" type="MeshInstance3D" parent="Clutter" unique_id=52813135]
 transform = Transform3D(0.209107, 0, 0.977893, 0, 1, 0, -0.977893, 0, 0.209107, -1.93228, 1.65688, 3.05467)
 material_override = SubResource("StandardMaterial3D_uwxxi")
 mesh = SubResource("ArrayMesh_bhx1r")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Pad_02" type="MeshInstance3D" parent="Clutter" unique_id=1858271893]
 transform = Transform3D(0.870074, -1.22187, -5.34097e-08, 0, -6.55671e-08, 1.5, -1.22187, -0.870074, -3.80321e-08, 1.78073, 1.72573, 1.31817)
 material_override = SubResource("StandardMaterial3D_b77po")
 mesh = SubResource("ArrayMesh_2u44u")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Pad_Screen_01" type="MeshInstance3D" parent="Clutter/SM_Prop_Pad_02" unique_id=795170815]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.74075e-08, 3.8989e-08, -1.66123e-23)
 material_override = SubResource("StandardMaterial3D_qc8oc")
 mesh = SubResource("ArrayMesh_1cf25")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Pad_03" type="MeshInstance3D" parent="Clutter" unique_id=1469266477]
 transform = Transform3D(0.666481, 0.745523, 3.25878e-08, 1.44699e-15, -4.37114e-08, 1, 0.745523, -0.666481, -2.91328e-08, 1.66059, 1.66935, -2.07556)
 material_override = SubResource("StandardMaterial3D_b77po")
 mesh = SubResource("ArrayMesh_2u44u")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Pad_Screen_01" type="MeshInstance3D" parent="Clutter/SM_Prop_Pad_03" unique_id=1858251206]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.74075e-08, 3.8989e-08, -1.66123e-23)
 material_override = SubResource("StandardMaterial3D_qc8oc")
 mesh = SubResource("ArrayMesh_1cf25")
-skeleton = NodePath("")
 
 [node name="SM_Prop_WallAttach_Electronics_02" type="MeshInstance3D" parent="Clutter" unique_id=848565883]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -2.57888, 2.65951, 1.72234)
 material_override = SubResource("StandardMaterial3D_mgpaq")
 mesh = SubResource("ArrayMesh_1bmcm")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Scanner_02" type="MeshInstance3D" parent="Clutter" unique_id=2143844202]
 transform = Transform3D(-0.541802, -1.39873, -6.11405e-08, 0, -6.55671e-08, 1.5, -1.39873, 0.541802, 2.36829e-08, -1.72899, 1.67974, 3.65477)
 material_override = SubResource("StandardMaterial3D_4dwvp")
 mesh = SubResource("ArrayMesh_1yj20")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Scanner_03" type="MeshInstance3D" parent="Clutter" unique_id=1978900200]
 transform = Transform3D(-0.432895, 1.43617, 6.27772e-08, -5.59776e-16, -6.55671e-08, 1.5, 1.43617, 0.432895, 1.89225e-08, 9.07141, 1.04958, 1.74623)
 material_override = SubResource("StandardMaterial3D_4dwvp")
 mesh = SubResource("ArrayMesh_1yj20")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Paper_Banner_02" type="MeshInstance3D" parent="Clutter" unique_id=1196626438]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 4.47535, 0.283789, -3.88682)
 material_override = SubResource("StandardMaterial3D_cvj6o")
 mesh = SubResource("ArrayMesh_1pdkw")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Paper_Lantern_03" type="MeshInstance3D" parent="Clutter" unique_id=996054874]
 transform = Transform3D(0.770691, 0, 0.637209, 0, 1, 0, -0.637209, 0, 0.770691, 2.4006, 3.99735, 1.22874)
 material_override = SubResource("StandardMaterial3D_c00ob")
 mesh = SubResource("ArrayMesh_2rl1k")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Paper_Lantern_04" type="MeshInstance3D" parent="Clutter" unique_id=1143869049]
 transform = Transform3D(0.865938, 0, -0.500151, 0, 1, 0, 0.500151, 0, 0.865938, 1.92573, 3.78759, 0.935715)
 material_override = SubResource("StandardMaterial3D_d3odl")
 mesh = SubResource("ArrayMesh_3e00c")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Paper_Lantern_05" type="MeshInstance3D" parent="Clutter" unique_id=1875257892]
 transform = Transform3D(-0.0726285, 0, -0.997359, 0, 1, 0, 0.997359, 0, -0.0726285, 11.5477, 3.82545, 4.89585)
 material_override = SubResource("StandardMaterial3D_c00ob")
 mesh = SubResource("ArrayMesh_2rl1k")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Paper_Lantern_06" type="MeshInstance3D" parent="Clutter" unique_id=955477000]
 transform = Transform3D(-0.9302, 0, -0.367053, 0, 1, 0, 0.367053, 0, -0.9302, 11.7882, 4.05047, 4.39232)
 material_override = SubResource("StandardMaterial3D_d3odl")
 mesh = SubResource("ArrayMesh_3e00c")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Rubbish_Bin_02" type="MeshInstance3D" parent="Clutter" unique_id=2144931203]
 transform = Transform3D(1.96701e-07, 0, 1.5, 0, 1.5, 0, -1.5, 0, 1.96701e-07, -1.99988, 0.2625, 1.75407)
 material_override = SubResource("StandardMaterial3D_1jek5")
 mesh = SubResource("ArrayMesh_apbqs")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Rubbish_Bin_01_Lid" type="MeshInstance3D" parent="Clutter/SM_Prop_Rubbish_Bin_02" unique_id=1194290920]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.92593e-17, 0.890325, -0.065886)
 material_override = SubResource("StandardMaterial3D_gtqmo")
 mesh = SubResource("ArrayMesh_vx728")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Plant_Vase_04" type="MeshInstance3D" parent="Clutter" unique_id=928691897]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 1.97637, 0.2625, 6.24963)
 material_override = SubResource("StandardMaterial3D_pf70p")
 mesh = SubResource("ArrayMesh_wyctp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Plant_Vase_05" type="MeshInstance3D" parent="Clutter" unique_id=911862283]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -4.1379, 0.2625, 1.854)
 material_override = SubResource("StandardMaterial3D_pf70p")
 mesh = SubResource("ArrayMesh_wyctp")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Plant_Vase_03" type="MeshInstance3D" parent="Clutter" unique_id=1429287958]
 transform = Transform3D(0.708826, 0, 1.32196, 0, 1.5, 0, -1.32196, 0, 0.708826, -1.98566, 0.2625, 6.42803)
 material_override = SubResource("StandardMaterial3D_g8kj1")
 mesh = SubResource("ArrayMesh_3ve2d")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Couch_02" type="MeshInstance3D" parent="Clutter" unique_id=1875809528]
 transform = Transform3D(-6.55671e-08, 0, 1.5, 0, 1.5, 0, -1.5, 0, -6.55671e-08, 6.4697, 0.2625, 2.21638)
 material_override = SubResource("StandardMaterial3D_3uw1d")
 mesh = SubResource("ArrayMesh_d04aq")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Couch_03" type="MeshInstance3D" parent="Clutter" unique_id=688899078]
 transform = Transform3D(-1.5, 0, -1.31134e-07, 0, 1.5, 0, 1.31134e-07, 0, -1.5, 9.05727, 0.2625, 4.65552)
 material_override = SubResource("StandardMaterial3D_aynpv")
 mesh = SubResource("ArrayMesh_d04aq")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Table_Small_02" type="MeshInstance3D" parent="Clutter" unique_id=213261702]
 transform = Transform3D(2.5, 0, 0, 0, 1.446, 0, 0, 0, 1.446, 9.68482, 0.2625, 1.58734)
 material_override = SubResource("StandardMaterial3D_n02b4")
 mesh = SubResource("ArrayMesh_a25rs")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Carpet_Mat_02" type="MeshInstance3D" parent="Clutter" unique_id=2056828840]
 transform = Transform3D(1.39416, 0, 0, 0, 1, 0, 0, 0, 1, 9.05533, 0.237257, 1.88851)
 material_override = SubResource("StandardMaterial3D_gna87")
 mesh = SubResource("ArrayMesh_n46r5")
-skeleton = NodePath("")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2143469897]
 
@@ -4006,13 +3946,11 @@ transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 6.9199, 1.8641, -3.4874
 transform = Transform3D(-5.50421e-08, 0, -1, 0, 1, 0, 1.25922, 0, -4.37114e-08, 12.4692, 1.89436, 1.83705)
 material_override = SubResource("StandardMaterial3D_p0o7p")
 mesh = SubResource("ArrayMesh_xa1ec")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Monitor_02_Screen" type="MeshInstance3D" parent="SM_Prop_Monitor_03" unique_id=1792011530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.117462, 0.114143)
 material_override = SubResource("StandardMaterial3D_k8yqu")
 mesh = SubResource("ArrayMesh_e3kd0")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Hologram_Bottle_02" type="MeshInstance3D" parent="." unique_id=1301416107]
 transform = Transform3D(0.013863791, -0.1998799, 0.34620193, -7.620787e-09, 0.34641007, 0.20000006, -0.39976004, -0.0069318977, 0.012006377, -11.208, 2.20398, 1.3481)
@@ -4020,14 +3958,12 @@ material_override = SubResource("StandardMaterial3D_y2rgl")
 transparency = 0.1
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_50ei6")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Bottle_01_Outline" type="MeshInstance3D" parent="SM_Prop_Hologram_Bottle_02" unique_id=1492440196]
 material_override = SubResource("StandardMaterial3D_1wsc1")
 transparency = 0.5
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_6maf7")
-skeleton = NodePath("")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="SM_Prop_Hologram_Bottle_02" unique_id=1895168450]
 transform = Transform3D(2.01647, -0.73889, 1.2798, 0.738891, 2.37912, 0.209374, -1.2798, 0.209374, 2.13735, -0.127825, 0.918346, 0.535326)
@@ -4039,7 +3975,6 @@ omni_range = 2.31088
 transform = Transform3D(1.95544, 0.419817, 0, -0.419817, 1.95544, 0, 0, 0, 2, -19.9506, -3.773, -7.13116)
 material_override = SubResource("StandardMaterial3D_iuuyk")
 mesh = SubResource("ArrayMesh_xbv42")
-skeleton = NodePath("")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="SM_Sign_Neon_03" unique_id=1121617241]
 light_color = Color(0.878291, 0.000919105, 0.924559, 1)
@@ -4052,7 +3987,6 @@ transform = Transform3D(0.951686, -0.307074, 0, 0.307074, 0.951686, 0, 0, 0, 1, 
 visible = false
 material_override = SubResource("StandardMaterial3D_e0baa")
 mesh = SubResource("ArrayMesh_c1of2")
-skeleton = NodePath("")
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1647153345]
 transform = Transform3D(0.977721, 0.209909, 0, -0.209909, 0.977721, 0, 0, 0, 1, -22.3955, -3.12814, -7.00128)
@@ -4092,19 +4026,16 @@ omni_range = 0.781903
 transform = Transform3D(0.994183, 0.107704, 0, -0.107704, 0.994183, 0, 0, 0, 1, -22.4823, -3.06419, -7.13095)
 material_override = SubResource("StandardMaterial3D_agfxl")
 mesh = SubResource("ArrayMesh_c1of2")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Flags_04" type="MeshInstance3D" parent="." unique_id=1863426957]
 transform = Transform3D(-6.55671e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.55671e-08, -5.6, 1.59518, -1.26332)
 material_override = SubResource("StandardMaterial3D_hum4r")
 mesh = SubResource("ArrayMesh_4gxxs")
-skeleton = NodePath("")
 
 [node name="SM_Prop_Flags_03" type="MeshInstance3D" parent="." unique_id=2083735137]
 transform = Transform3D(-6.55671e-08, 0, -1.5, 0, 1.5, 0, 1.5, 0, -6.55671e-08, -5.6, 1.59416, 1.24829)
 material_override = SubResource("StandardMaterial3D_6i5do")
 mesh = SubResource("ArrayMesh_4gxxs")
-skeleton = NodePath("")
 
 [node name="Books A" parent="." unique_id=2012692835 instance=ExtResource("49_5ffn7")]
 transform = Transform3D(-0.3, 0, 4.52987e-08, 0, 0.3, 0, -4.52987e-08, 0, -0.3, 6.50961, 2.06717, -3.5274)
@@ -4131,7 +4062,6 @@ transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 6.50595, 1.70825, 4.681
 transform = Transform3D(10, 0, 0, 0, -4.371139e-07, 10, 0, -10, -4.371139e-07, 9.09008, 3.5893533, 0.772886)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_avqex")
-skeleton = NodePath("")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Ceiling light" unique_id=1024126738]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 8.881784e-16, 0, -8.881784e-16, 0.1, 0, 0, -0.012094736)
@@ -4146,7 +4076,6 @@ shadow_blur = 10.0
 transform = Transform3D(10, 0, 0, 0, -4.371139e-07, 10, 0, -10, -4.371139e-07, 1.0413764, 3.5893533, 2.811493)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_avqex")
-skeleton = NodePath("")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Ceiling light2" unique_id=1734112399]
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 8.881784e-16, 0, -8.881784e-16, 0.1, 0, 0, -0.012094736)
@@ -4217,31 +4146,26 @@ transform = Transform3D(1, 0, 0, 0, 2.06581, 0, 0, 0, 1, -1.89218, 1.30341, 4.16
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -17.2302, -8.35671, -28.6464)
 material_override = SubResource("StandardMaterial3D_d6e3l")
 mesh = SubResource("ArrayMesh_ilkrd")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_08" type="MeshInstance3D" parent="." unique_id=909725500]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.69611, -8.1333, -41.4212)
 material_override = SubResource("StandardMaterial3D_4g2xq")
 mesh = SubResource("ArrayMesh_th0tg")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_09" type="MeshInstance3D" parent="." unique_id=1250933257]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.905, -11.2148, -29.6433)
 material_override = SubResource("StandardMaterial3D_k5bka")
 mesh = SubResource("ArrayMesh_murhf")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_10" type="MeshInstance3D" parent="." unique_id=60908078]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.7322, -13.1068, 4.10595)
 material_override = SubResource("StandardMaterial3D_qyltu")
 mesh = SubResource("ArrayMesh_aetvy")
-skeleton = NodePath("")
 
 [node name="SM_Bld_Large_12" type="MeshInstance3D" parent="." unique_id=124931820]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.6549, -12.2736, -44.6964)
 material_override = SubResource("StandardMaterial3D_rtujr")
 mesh = SubResource("ArrayMesh_hwthk")
-skeleton = NodePath("")
 
 [node name="Ambience" type="AudioStreamPlayer3D" parent="." unique_id=1570525371]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.7925, 2.4631, -6.03069)

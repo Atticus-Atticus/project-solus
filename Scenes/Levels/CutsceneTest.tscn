@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://daqf6a6wnoqax"]
+[gd_scene format=3 uid="uid://daqf6a6wnoqax"]
 
 [ext_resource type="PackedScene" uid="uid://dv64x1mtf4cqn" path="res://Models/CutscenePlayer/ProjectSolusCutscene.gltf" id="1_p52bh"]
 [ext_resource type="Animation" uid="uid://dk7yjjqbxie4d" path="res://Models/CutscenePlayer/sleep.res" id="2_5ckc0"]
@@ -10,93 +10,91 @@
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_0gh2j"]
 _data = {
-"sleep": ExtResource("2_5ckc0")
+&"sleep": ExtResource("2_5ckc0")
 }
 
-[node name="Node3D" type="Node3D"]
+[node name="Node3D" type="Node3D" unique_id=1533168058]
 
-[node name="blockbench_export" parent="." instance=ExtResource("1_p52bh")]
+[node name="blockbench_export" parent="." unique_id=1177997364 instance=ExtResource("1_p52bh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.823759, 0, 0.407282)
 
-[node name="AnimationPlayer2" type="AnimationPlayer" parent="blockbench_export"]
-libraries = {
-"Cutscene": SubResource("AnimationLibrary_0gh2j")
-}
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="blockbench_export" unique_id=1179034633]
+libraries/Cutscene = SubResource("AnimationLibrary_0gh2j")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=598586329]
 
-[node name="ShipMid" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipMid" type="MeshInstance3D" parent="StaticBody3D" unique_id=1225408227]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
 mesh = ExtResource("3_4fte0")
 skeleton = NodePath("../../..")
 
-[node name="ShipMid4" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipMid4" type="MeshInstance3D" parent="StaticBody3D" unique_id=402093068]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 0)
 mesh = ExtResource("3_4fte0")
 skeleton = NodePath("../../..")
 
-[node name="ShipMid2" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipMid2" type="MeshInstance3D" parent="StaticBody3D" unique_id=1200743323]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
 mesh = ExtResource("3_4fte0")
 skeleton = NodePath("../../..")
 
-[node name="ShipMid3" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipMid3" type="MeshInstance3D" parent="StaticBody3D" unique_id=173444189]
 mesh = ExtResource("3_4fte0")
 skeleton = NodePath("../../..")
 
-[node name="ShipWallBase" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallBase" type="MeshInstance3D" parent="StaticBody3D" unique_id=505554454]
 mesh = ExtResource("4_rdgdn")
 skeleton = NodePath("../..")
 
-[node name="ShipWallBase2" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallBase2" type="MeshInstance3D" parent="StaticBody3D" unique_id=132354040]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
 mesh = ExtResource("4_rdgdn")
 skeleton = NodePath("../..")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D" unique_id=355489596]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
 mesh = ExtResource("4_rdgdn")
 skeleton = NodePath("../..")
 
-[node name="ShipWallBase5" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallBase5" type="MeshInstance3D" parent="StaticBody3D" unique_id=897735769]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
 mesh = ExtResource("4_rdgdn")
 skeleton = NodePath("../..")
 
-[node name="ShipWallBase7" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallBase7" type="MeshInstance3D" parent="StaticBody3D" unique_id=892955119]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
 mesh = ExtResource("4_rdgdn")
 skeleton = NodePath("../..")
 
-[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D" unique_id=1409888255]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5)
 mesh = ExtResource("5_41c1x")
 skeleton = NodePath("../../..")
 
-[node name="ShipWallCorner3" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallCorner3" type="MeshInstance3D" parent="StaticBody3D" unique_id=591996601]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
 mesh = ExtResource("5_41c1x")
 skeleton = NodePath("../../..")
 
-[node name="ShipWallCorner4" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallCorner4" type="MeshInstance3D" parent="StaticBody3D" unique_id=1392413532]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7)
 mesh = ExtResource("5_41c1x")
 skeleton = NodePath("../../..")
 
-[node name="ShipWallCorner2" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallCorner2" type="MeshInstance3D" parent="StaticBody3D" unique_id=141875118]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
 mesh = ExtResource("5_41c1x")
 skeleton = NodePath("../../..")
 
-[node name="DoorNode" parent="StaticBody3D" instance=ExtResource("6_wuy81")]
+[node name="DoorNode" parent="StaticBody3D" unique_id=850194186 instance=ExtResource("6_wuy81")]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 4, 0, 2)
 
-[node name="ShipWallPillar2" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallPillar2" type="MeshInstance3D" parent="StaticBody3D" unique_id=1524650683]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
 mesh = ExtResource("7_c7tmh")
 skeleton = NodePath("../../..")
 
-[node name="ShipWallPillar3" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ShipWallPillar3" type="MeshInstance3D" parent="StaticBody3D" unique_id=1013584289]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
 mesh = ExtResource("7_c7tmh")
 skeleton = NodePath("../../..")

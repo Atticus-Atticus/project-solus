@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://buehq2t0ri4h4"]
 
 [ext_resource type="Script" uid="uid://5rkcjq5ua8x6" path="res://Scripts/Jacklyn.gd" id="1_u2lyd"]
-[ext_resource type="Texture2D" uid="uid://cyy5uemdlxc5e" path="res://Models/Textures/TempTextureRed.png" id="2_8vglq"]
+[ext_resource type="Texture2D" uid="uid://cyy5uemdlxc5e" path="res://Temp Textures/TempTextureRed.png" id="2_8vglq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_is8ye"]
 resource_name = "Grey 2"
@@ -122,7 +122,6 @@ script = ExtResource("1_u2lyd")
 [node name="Hoover" type="MeshInstance3D" parent="." unique_id=1560719116]
 transform = Transform3D(100, 0, 0, 0, -4.371139e-06, 100, 0, -100, -4.371139e-06, 0, 0, 0)
 mesh = SubResource("ArrayMesh_7nkrn")
-skeleton = NodePath("")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1450078971]
 transform = Transform3D(0.104, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.18089509, 0.14491463, 0)

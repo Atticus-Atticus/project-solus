@@ -99,7 +99,6 @@ shadow_mesh = SubResource("ArrayMesh_do8f5")
 [node name="mesh2" type="MeshInstance3D" parent="." unique_id=1281423462]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_25wuu")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=600835419]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
@@ -108,4 +107,3 @@ shape = SubResource("ConcavePolygonShape3D_x0pwq")
 [node name="Medium8" type="MeshInstance3D" parent="." unique_id=1922617342]
 transform = Transform3D(2, 0, 3.496911e-07, 0, 2, 0, -3.496911e-07, 0, 2, 0, 0, 0)
 mesh = SubResource("ArrayMesh_k7rcw")
-skeleton = NodePath("")

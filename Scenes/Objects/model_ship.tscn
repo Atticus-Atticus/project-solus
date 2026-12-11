@@ -420,25 +420,21 @@ transform = Transform3D(2.4425428, -0.35816404, 0.39459324, 0.41416982, 2.440723
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.109375, -0.4515625, -0.0953125)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_8h28i")
-skeleton = NodePath("")
 
 [node name="cuboid2" type="MeshInstance3D" parent="bone3" unique_id=995511681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.109375, -0.4703125, 0.0296875)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_0plvr")
-skeleton = NodePath("")
 
 [node name="cuboid3" type="MeshInstance3D" parent="bone3" unique_id=1345009489]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.109375, -0.4640625, -0.2828125)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_i83p6")
-skeleton = NodePath("")
 
 [node name="cylinder" type="MeshInstance3D" parent="bone3" unique_id=1412392714]
 transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.109375, -0.3203125, -0.3078125)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_vik5p")
-skeleton = NodePath("")
 
 [node name="bone" type="Node3D" parent="bone3" unique_id=268393009]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025, -0.31875, 0)
@@ -447,13 +443,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025, -0.31875, 0)
 transform = Transform3D(0.9969173, -0.0784591, 0, 0, 0, -1, 0.0784591, 0.99691737, 0, 0.00625, 0, 0)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_lctwb")
-skeleton = NodePath("")
 
 [node name="cuboid4" type="MeshInstance3D" parent="bone3/bone" unique_id=1554676880]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021875, -0.2515625, 0.0546875)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_jp8m8")
-skeleton = NodePath("")
 
 [node name="bone4" type="Node3D" parent="bone3" unique_id=446697032]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0375, -0.41875, -0.2875)
@@ -462,13 +456,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0375, -0.41875, -0.2875)
 transform = Transform3D(0.9969173, -0.0784591, 0, 0, 0, -1, 0.0784591, 0.99691737, 0, 0.00625, 0, 0)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_vocw1")
-skeleton = NodePath("")
 
 [node name="cuboid5" type="MeshInstance3D" parent="bone3/bone4" unique_id=76962416]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021875, -0.2515625, 0.0546875)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_u88hf")
-skeleton = NodePath("")
 
 [node name="bone2" type="Node3D" parent="bone3" unique_id=1326710132]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25625, -0.41875, -0.2875)
@@ -477,13 +469,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25625, -0.41875, -0.2875)
 transform = Transform3D(0.9969173, 0.0784591, 0, 0, 0, -1, -0.0784591, 0.99691737, 0, -0.00625, 0, 0)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_7c2yn")
-skeleton = NodePath("")
 
 [node name="cuboid6" type="MeshInstance3D" parent="bone3/bone2" unique_id=1329717544]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021875, -0.2515625, 0.0546875)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_kqdcf")
-skeleton = NodePath("")
 
 [node name="bone6" type="Node3D" parent="bone3" unique_id=1639753948]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24375, -0.31875, 0)
@@ -492,10 +482,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24375, -0.31875, 0)
 transform = Transform3D(0.9969173, 0.0784591, 0, 0, 0, -1, -0.0784591, 0.99691737, 0, -0.00625, 0, 0)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_ytioo")
-skeleton = NodePath("")
 
 [node name="cuboid7" type="MeshInstance3D" parent="bone3/bone6" unique_id=1156095491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021875, -0.2515625, 0.0546875)
 material_overlay = ExtResource("2_s5ei0")
 mesh = SubResource("ArrayMesh_e60e4")
-skeleton = NodePath("")

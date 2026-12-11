@@ -96,7 +96,6 @@ shape = SubResource("ConcavePolygonShape3D_lp0np")
 [node name="Floor" type="MeshInstance3D" parent="StaticBody3D" unique_id=1601942658]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.125, -0.1875, -1)
 mesh = SubResource("ArrayMesh_jvavd")
-skeleton = NodePath("")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=2121098535]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.51074, 1.05261, 0.307673)

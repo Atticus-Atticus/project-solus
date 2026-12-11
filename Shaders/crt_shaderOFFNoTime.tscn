@@ -1,6 +1,6 @@
-[gd_scene load_steps=3 format=3 uid="uid://bfcd338u12bne"]
+[gd_scene format=3 uid="uid://bfcd338u12bne"]
 
-[ext_resource type="Shader" path="res://Shaders/CRT.gdshader" id="4_mddc2"]
+[ext_resource type="Shader" uid="uid://cmrbvpubiyrjp" path="res://Shaders/CRT.gdshader" id="4_mddc2"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qdcnx"]
 shader = ExtResource("4_mddc2")
@@ -26,7 +26,7 @@ shader_parameter/clip_warp = false
 shader_parameter/vignette_intensity = 0.4
 shader_parameter/vignette_opacity = 0.5
 
-[node name="CRT Shader" type="Control"]
+[node name="CRT Shader" type="Control" unique_id=647503173]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -34,7 +34,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=284436900]
 material = SubResource("ShaderMaterial_qdcnx")
 layout_mode = 0
 offset_right = 1920.0

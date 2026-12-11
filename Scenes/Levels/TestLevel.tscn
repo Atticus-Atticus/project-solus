@@ -1,4 +1,4 @@
-[gd_scene load_steps=71 format=3 uid="uid://c3ckxpfq0r7xe"]
+[gd_scene format=3 uid="uid://c3ckxpfq0r7xe"]
 
 [ext_resource type="PackedScene" uid="uid://dr013f3737p1a" path="res://Scenes/Objects/DoorObject.tscn" id="2_1tuhh"]
 [ext_resource type="PackedScene" uid="uid://bs2yc8pa41ft5" path="res://Scenes/Objects/DatadriveCollectable1.tscn" id="3_fsc4i"]
@@ -148,495 +148,495 @@ data = PackedVector3Array(0.058, 0.4687, 0.2165, 0.0335, 0.5831, 0.125, 0.1585, 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_at2l3"]
 data = PackedVector3Array(0.8125, 0.875, 0.3125, 0.8125, 0.875, -0.5625, 0.8125, 0, 0.3125, 0.8125, 0, 0.3125, 0.8125, 0.875, -0.5625, 0.8125, 0, -0.5625, -0.8125, 0.875, 0.3125, -0.8125, 0, 0.3125, -0.8125, 0.875, -0.5625, -0.8125, 0.875, -0.5625, -0.8125, 0, 0.3125, -0.8125, 0, -0.5625, 0.0781, 0.9062, -0.3438, 0.7344, 0.9062, -0.3438, 0.0781, 0.9062, 0.2187, 0.0781, 0.9062, 0.2187, 0.7344, 0.9062, -0.3438, 0.7344, 0.9062, 0.2187, 0, 0, 0.3125, 0.8125, 0, 0.3125, 0, 0, -0.5625, 0, 0, -0.5625, 0.8125, 0, 0.3125, 0.8125, 0, -0.5625, 0, 0.875, 0.3125, 0.8125, 0.875, 0.3125, 0, 0, 0.3125, 0, 0, 0.3125, 0.8125, 0.875, 0.3125, 0.8125, 0, 0.3125, 0, 0, -0.5625, 0.8125, 0, -0.5625, 0, 0.875, -0.5625, 0, 0.875, -0.5625, 0.8125, 0, -0.5625, 0.8125, 0.875, -0.5625, -0.0781, 0.625, 0.0937, -0.7344, 0.625, 0.0937, -0.0781, 0.625, -0.4688, -0.0781, 0.625, -0.4688, -0.7344, 0.625, 0.0937, -0.7344, 0.625, -0.4688, 0, 0.875, -0.5625, -0.8125, 0.875, -0.5625, 0, 0, -0.5625, 0, 0, -0.5625, -0.8125, 0.875, -0.5625, -0.8125, 0, -0.5625, 0, 0, -0.5625, -0.8125, 0, -0.5625, 0, 0, 0.3125, 0, 0, 0.3125, -0.8125, 0, -0.5625, -0.8125, 0, 0.3125, 0, 0, 0.3125, -0.8125, 0, 0.3125, 0, 0.875, 0.3125, 0, 0.875, 0.3125, -0.8125, 0, 0.3125, -0.8125, 0.875, 0.3125, -0.7344, 0.875, 0.0937, -0.0781, 0.875, 0.0937, -0.8125, 0.875, 0.3125, -0.8125, 0.875, 0.3125, -0.0781, 0.875, 0.0937, 0, 0.875, 0.3125, -0.0781, 0.875, 0.0937, -0.0781, 0.875, -0.4688, 0, 0.875, 0.3125, 0, 0.875, 0.3125, -0.0781, 0.875, -0.4688, 0, 0.875, -0.5625, -0.0781, 0.875, -0.4688, -0.7344, 0.875, -0.4688, 0, 0.875, -0.5625, 0, 0.875, -0.5625, -0.7344, 0.875, -0.4688, -0.8125, 0.875, -0.5625, -0.7344, 0.875, -0.4688, -0.7344, 0.875, 0.0937, -0.8125, 0.875, -0.5625, -0.8125, 0.875, -0.5625, -0.7344, 0.875, 0.0937, -0.8125, 0.875, 0.3125, -0.7344, 0.625, 0.0937, -0.0781, 0.625, 0.0937, -0.7344, 0.875, 0.0937, -0.7344, 0.875, 0.0937, -0.0781, 0.625, 0.0937, -0.0781, 0.875, 0.0937, -0.0781, 0.625, 0.0937, -0.0781, 0.625, -0.4688, -0.0781, 0.875, 0.0937, -0.0781, 0.875, 0.0937, -0.0781, 0.625, -0.4688, -0.0781, 0.875, -0.4688, -0.0781, 0.625, -0.4688, -0.7344, 0.625, -0.4688, -0.0781, 0.875, -0.4688, -0.0781, 0.875, -0.4688, -0.7344, 0.625, -0.4688, -0.7344, 0.875, -0.4688, -0.7344, 0.625, -0.4688, -0.7344, 0.625, 0.0937, -0.7344, 0.875, -0.4688, -0.7344, 0.875, -0.4688, -0.7344, 0.625, 0.0937, -0.7344, 0.875, 0.0937, 0.7344, 0.875, -0.3438, 0.0781, 0.875, -0.3438, 0.8125, 0.875, -0.5625, 0.8125, 0.875, -0.5625, 0.0781, 0.875, -0.3438, 0, 0.875, -0.5625, 0.0781, 0.875, -0.3438, 0.0781, 0.875, 0.2187, 0, 0.875, -0.5625, 0, 0.875, -0.5625, 0.0781, 0.875, 0.2187, 0, 0.875, 0.3125, 0.0781, 0.875, 0.2187, 0.7344, 0.875, 0.2187, 0, 0.875, 0.3125, 0, 0.875, 0.3125, 0.7344, 0.875, 0.2187, 0.8125, 0.875, 0.3125, 0.7344, 0.875, 0.2187, 0.7344, 0.875, -0.3438, 0.8125, 0.875, 0.3125, 0.8125, 0.875, 0.3125, 0.7344, 0.875, -0.3438, 0.8125, 0.875, -0.5625, 0.7344, 0.9062, -0.3438, 0.0781, 0.9062, -0.3438, 0.7344, 0.875, -0.3438, 0.7344, 0.875, -0.3438, 0.0781, 0.9062, -0.3438, 0.0781, 0.875, -0.3438, 0.0781, 0.9062, -0.3438, 0.0781, 0.9062, 0.2187, 0.0781, 0.875, -0.3438, 0.0781, 0.875, -0.3438, 0.0781, 0.9062, 0.2187, 0.0781, 0.875, 0.2187, 0.0781, 0.9062, 0.2187, 0.7344, 0.9062, 0.2187, 0.0781, 0.875, 0.2187, 0.0781, 0.875, 0.2187, 0.7344, 0.9062, 0.2187, 0.7344, 0.875, 0.2187, 0.7344, 0.9062, 0.2187, 0.7344, 0.9062, -0.3438, 0.7344, 0.875, 0.2187, 0.7344, 0.875, 0.2187, 0.7344, 0.9062, -0.3438, 0.7344, 0.875, -0.3438, 0.648, 0.8437, -0.3938, 0.6711, 0.8437, -0.4375, 0.625, 0.8437, -0.4375, 0.6711, 0.8437, -0.4375, 0.648, 0.8437, -0.3938, 0.6711, 0.9062, -0.4375, 0.6711, 0.9062, -0.4375, 0.648, 0.8437, -0.3938, 0.648, 0.9062, -0.3938, 0.6711, 0.9062, -0.4375, 0.648, 0.9062, -0.3938, 0.625, 0.9062, -0.4375, 0.6711, 0.8437, -0.4375, 0.648, 0.8437, -0.4813, 0.625, 0.8437, -0.4375, 0.648, 0.8437, -0.4813, 0.6711, 0.8437, -0.4375, 0.648, 0.9062, -0.4813, 0.648, 0.9062, -0.4813, 0.6711, 0.8437, -0.4375, 0.6711, 0.9062, -0.4375, 0.648, 0.9062, -0.4813, 0.6711, 0.9062, -0.4375, 0.625, 0.9062, -0.4375, 0.648, 0.8437, -0.4813, 0.6019, 0.8437, -0.4813, 0.625, 0.8437, -0.4375, 0.6019, 0.8437, -0.4813, 0.648, 0.8437, -0.4813, 0.6019, 0.9062, -0.4813, 0.6019, 0.9062, -0.4813, 0.648, 0.8437, -0.4813, 0.648, 0.9062, -0.4813, 0.6019, 0.9062, -0.4813, 0.648, 0.9062, -0.4813, 0.625, 0.9062, -0.4375, 0.6019, 0.8437, -0.4813, 0.5789, 0.8437, -0.4375, 0.625, 0.8437, -0.4375, 0.5789, 0.8437, -0.4375, 0.6019, 0.8437, -0.4813, 0.5789, 0.9062, -0.4375, 0.5789, 0.9062, -0.4375, 0.6019, 0.8437, -0.4813, 0.6019, 0.9062, -0.4813, 0.5789, 0.9062, -0.4375, 0.6019, 0.9062, -0.4813, 0.625, 0.9062, -0.4375, 0.5789, 0.8437, -0.4375, 0.6019, 0.8437, -0.3938, 0.625, 0.8437, -0.4375, 0.6019, 0.8437, -0.3938, 0.5789, 0.8437, -0.4375, 0.6019, 0.9062, -0.3938, 0.6019, 0.9062, -0.3938, 0.5789, 0.8437, -0.4375, 0.5789, 0.9062, -0.4375, 0.6019, 0.9062, -0.3938, 0.5789, 0.9062, -0.4375, 0.625, 0.9062, -0.4375, 0.6019, 0.8437, -0.3938, 0.648, 0.8437, -0.3938, 0.625, 0.8437, -0.4375, 0.648, 0.8437, -0.3938, 0.6019, 0.8437, -0.3938, 0.648, 0.9062, -0.3938, 0.648, 0.9062, -0.3938, 0.6019, 0.8437, -0.3938, 0.6019, 0.9062, -0.3938, 0.648, 0.9062, -0.3938, 0.6019, 0.9062, -0.3938, 0.625, 0.9062, -0.4375, 0.523, 0.8437, -0.3938, 0.5461, 0.8437, -0.4375, 0.5, 0.8437, -0.4375, 0.5461, 0.8437, -0.4375, 0.523, 0.8437, -0.3938, 0.5461, 0.9062, -0.4375, 0.5461, 0.9062, -0.4375, 0.523, 0.8437, -0.3938, 0.523, 0.9062, -0.3938, 0.5461, 0.9062, -0.4375, 0.523, 0.9062, -0.3938, 0.5, 0.9062, -0.4375, 0.5461, 0.8437, -0.4375, 0.523, 0.8437, -0.4813, 0.5, 0.8437, -0.4375, 0.523, 0.8437, -0.4813, 0.5461, 0.8437, -0.4375, 0.523, 0.9062, -0.4813, 0.523, 0.9062, -0.4813, 0.5461, 0.8437, -0.4375, 0.5461, 0.9062, -0.4375, 0.523, 0.9062, -0.4813, 0.5461, 0.9062, -0.4375, 0.5, 0.9062, -0.4375, 0.523, 0.8437, -0.4813, 0.4769, 0.8437, -0.4813, 0.5, 0.8437, -0.4375, 0.4769, 0.8437, -0.4813, 0.523, 0.8437, -0.4813, 0.4769, 0.9062, -0.4813, 0.4769, 0.9062, -0.4813, 0.523, 0.8437, -0.4813, 0.523, 0.9062, -0.4813, 0.4769, 0.9062, -0.4813, 0.523, 0.9062, -0.4813, 0.5, 0.9062, -0.4375, 0.4769, 0.8437, -0.4813, 0.4539, 0.8437, -0.4375, 0.5, 0.8437, -0.4375, 0.4539, 0.8437, -0.4375, 0.4769, 0.8437, -0.4813, 0.4539, 0.9062, -0.4375, 0.4539, 0.9062, -0.4375, 0.4769, 0.8437, -0.4813, 0.4769, 0.9062, -0.4813, 0.4539, 0.9062, -0.4375, 0.4769, 0.9062, -0.4813, 0.5, 0.9062, -0.4375, 0.4539, 0.8437, -0.4375, 0.4769, 0.8437, -0.3938, 0.5, 0.8437, -0.4375, 0.4769, 0.8437, -0.3938, 0.4539, 0.8437, -0.4375, 0.4769, 0.9062, -0.3938, 0.4769, 0.9062, -0.3938, 0.4539, 0.8437, -0.4375, 0.4539, 0.9062, -0.4375, 0.4769, 0.9062, -0.3938, 0.4539, 0.9062, -0.4375, 0.5, 0.9062, -0.4375, 0.4769, 0.8437, -0.3938, 0.523, 0.8437, -0.3938, 0.5, 0.8437, -0.4375, 0.523, 0.8437, -0.3938, 0.4769, 0.8437, -0.3938, 0.523, 0.9062, -0.3938, 0.523, 0.9062, -0.3938, 0.4769, 0.8437, -0.3938, 0.4769, 0.9062, -0.3938, 0.523, 0.9062, -0.3938, 0.4769, 0.9062, -0.3938, 0.5, 0.9062, -0.4375, 0.3355, 0.8437, -0.3938, 0.3586, 0.8437, -0.4375, 0.3125, 0.8437, -0.4375, 0.3586, 0.8437, -0.4375, 0.3355, 0.8437, -0.3938, 0.3586, 0.9062, -0.4375, 0.3586, 0.9062, -0.4375, 0.3355, 0.8437, -0.3938, 0.3355, 0.9062, -0.3938, 0.3586, 0.9062, -0.4375, 0.3355, 0.9062, -0.3938, 0.3125, 0.9062, -0.4375, 0.3586, 0.8437, -0.4375, 0.3355, 0.8437, -0.4813, 0.3125, 0.8437, -0.4375, 0.3355, 0.8437, -0.4813, 0.3586, 0.8437, -0.4375, 0.3355, 0.9062, -0.4813, 0.3355, 0.9062, -0.4813, 0.3586, 0.8437, -0.4375, 0.3586, 0.9062, -0.4375, 0.3355, 0.9062, -0.4813, 0.3586, 0.9062, -0.4375, 0.3125, 0.9062, -0.4375, 0.3355, 0.8437, -0.4813, 0.2894, 0.8437, -0.4813, 0.3125, 0.8437, -0.4375, 0.2894, 0.8437, -0.4813, 0.3355, 0.8437, -0.4813, 0.2894, 0.9062, -0.4813, 0.2894, 0.9062, -0.4813, 0.3355, 0.8437, -0.4813, 0.3355, 0.9062, -0.4813, 0.2894, 0.9062, -0.4813, 0.3355, 0.9062, -0.4813, 0.3125, 0.9062, -0.4375, 0.2894, 0.8437, -0.4813, 0.2664, 0.8437, -0.4375, 0.3125, 0.8437, -0.4375, 0.2664, 0.8437, -0.4375, 0.2894, 0.8437, -0.4813, 0.2664, 0.9062, -0.4375, 0.2664, 0.9062, -0.4375, 0.2894, 0.8437, -0.4813, 0.2894, 0.9062, -0.4813, 0.2664, 0.9062, -0.4375, 0.2894, 0.9062, -0.4813, 0.3125, 0.9062, -0.4375, 0.2664, 0.8437, -0.4375, 0.2894, 0.8437, -0.3938, 0.3125, 0.8437, -0.4375, 0.2894, 0.8437, -0.3938, 0.2664, 0.8437, -0.4375, 0.2894, 0.9062, -0.3938, 0.2894, 0.9062, -0.3938, 0.2664, 0.8437, -0.4375, 0.2664, 0.9062, -0.4375, 0.2894, 0.9062, -0.3938, 0.2664, 0.9062, -0.4375, 0.3125, 0.9062, -0.4375, 0.2894, 0.8437, -0.3938, 0.3355, 0.8437, -0.3938, 0.3125, 0.8437, -0.4375, 0.3355, 0.8437, -0.3938, 0.2894, 0.8437, -0.3938, 0.3355, 0.9062, -0.3938, 0.3355, 0.9062, -0.3938, 0.2894, 0.8437, -0.3938, 0.2894, 0.9062, -0.3938, 0.3355, 0.9062, -0.3938, 0.2894, 0.9062, -0.3938, 0.3125, 0.9062, -0.4375, -0.227, 0.875, 0.2312, -0.2039, 0.875, 0.1875, -0.25, 0.875, 0.1875, -0.2039, 0.875, 0.1875, -0.227, 0.875, 0.2312, -0.2039, 0.9375, 0.1875, -0.2039, 0.9375, 0.1875, -0.227, 0.875, 0.2312, -0.227, 0.9375, 0.2312, -0.2039, 0.9375, 0.1875, -0.227, 0.9375, 0.2312, -0.25, 0.9375, 0.1875, -0.2039, 0.875, 0.1875, -0.227, 0.875, 0.1437, -0.25, 0.875, 0.1875, -0.227, 0.875, 0.1437, -0.2039, 0.875, 0.1875, -0.227, 0.9375, 0.1437, -0.227, 0.9375, 0.1437, -0.2039, 0.875, 0.1875, -0.2039, 0.9375, 0.1875, -0.227, 0.9375, 0.1437, -0.2039, 0.9375, 0.1875, -0.25, 0.9375, 0.1875, -0.227, 0.875, 0.1437, -0.2731, 0.875, 0.1437, -0.25, 0.875, 0.1875, -0.2731, 0.875, 0.1437, -0.227, 0.875, 0.1437, -0.2731, 0.9375, 0.1437, -0.2731, 0.9375, 0.1437, -0.227, 0.875, 0.1437, -0.227, 0.9375, 0.1437, -0.2731, 0.9375, 0.1437, -0.227, 0.9375, 0.1437, -0.25, 0.9375, 0.1875, -0.2731, 0.875, 0.1437, -0.2961, 0.875, 0.1875, -0.25, 0.875, 0.1875, -0.2961, 0.875, 0.1875, -0.2731, 0.875, 0.1437, -0.2961, 0.9375, 0.1875, -0.2961, 0.9375, 0.1875, -0.2731, 0.875, 0.1437, -0.2731, 0.9375, 0.1437, -0.2961, 0.9375, 0.1875, -0.2731, 0.9375, 0.1437, -0.25, 0.9375, 0.1875, -0.2961, 0.875, 0.1875, -0.2731, 0.875, 0.2312, -0.25, 0.875, 0.1875, -0.2731, 0.875, 0.2312, -0.2961, 0.875, 0.1875, -0.2731, 0.9375, 0.2312, -0.2731, 0.9375, 0.2312, -0.2961, 0.875, 0.1875, -0.2961, 0.9375, 0.1875, -0.2731, 0.9375, 0.2312, -0.2961, 0.9375, 0.1875, -0.25, 0.9375, 0.1875, -0.2731, 0.875, 0.2312, -0.227, 0.875, 0.2312, -0.25, 0.875, 0.1875, -0.227, 0.875, 0.2312, -0.2731, 0.875, 0.2312, -0.227, 0.9375, 0.2312, -0.227, 0.9375, 0.2312, -0.2731, 0.875, 0.2312, -0.2731, 0.9375, 0.2312, -0.227, 0.9375, 0.2312, -0.2731, 0.9375, 0.2312, -0.25, 0.9375, 0.1875, -0.477, 0.875, 0.2312, -0.4539, 0.875, 0.1875, -0.5, 0.875, 0.1875, -0.4539, 0.875, 0.1875, -0.477, 0.875, 0.2312, -0.4539, 0.9375, 0.1875, -0.4539, 0.9375, 0.1875, -0.477, 0.875, 0.2312, -0.477, 0.9375, 0.2312, -0.4539, 0.9375, 0.1875, -0.477, 0.9375, 0.2312, -0.5, 0.9375, 0.1875, -0.4539, 0.875, 0.1875, -0.477, 0.875, 0.1437, -0.5, 0.875, 0.1875, -0.477, 0.875, 0.1437, -0.4539, 0.875, 0.1875, -0.477, 0.9375, 0.1437, -0.477, 0.9375, 0.1437, -0.4539, 0.875, 0.1875, -0.4539, 0.9375, 0.1875, -0.477, 0.9375, 0.1437, -0.4539, 0.9375, 0.1875, -0.5, 0.9375, 0.1875, -0.477, 0.875, 0.1437, -0.5231, 0.875, 0.1437, -0.5, 0.875, 0.1875, -0.5231, 0.875, 0.1437, -0.477, 0.875, 0.1437, -0.5231, 0.9375, 0.1437, -0.5231, 0.9375, 0.1437, -0.477, 0.875, 0.1437, -0.477, 0.9375, 0.1437, -0.5231, 0.9375, 0.1437, -0.477, 0.9375, 0.1437, -0.5, 0.9375, 0.1875, -0.5231, 0.875, 0.1437, -0.5461, 0.875, 0.1875, -0.5, 0.875, 0.1875, -0.5461, 0.875, 0.1875, -0.5231, 0.875, 0.1437, -0.5461, 0.9375, 0.1875, -0.5461, 0.9375, 0.1875, -0.5231, 0.875, 0.1437, -0.5231, 0.9375, 0.1437, -0.5461, 0.9375, 0.1875, -0.5231, 0.9375, 0.1437, -0.5, 0.9375, 0.1875, -0.5461, 0.875, 0.1875, -0.5231, 0.875, 0.2312, -0.5, 0.875, 0.1875, -0.5231, 0.875, 0.2312, -0.5461, 0.875, 0.1875, -0.5231, 0.9375, 0.2312, -0.5231, 0.9375, 0.2312, -0.5461, 0.875, 0.1875, -0.5461, 0.9375, 0.1875, -0.5231, 0.9375, 0.2312, -0.5461, 0.9375, 0.1875, -0.5, 0.9375, 0.1875, -0.5231, 0.875, 0.2312, -0.477, 0.875, 0.2312, -0.5, 0.875, 0.1875, -0.477, 0.875, 0.2312, -0.5231, 0.875, 0.2312, -0.477, 0.9375, 0.2312, -0.477, 0.9375, 0.2312, -0.5231, 0.875, 0.2312, -0.5231, 0.9375, 0.2312, -0.477, 0.9375, 0.2312, -0.5231, 0.9375, 0.2312, -0.5, 0.9375, 0.1875, 0.2105, 0.8437, -0.3938, 0.2336, 0.8437, -0.4375, 0.1875, 0.8437, -0.4375, 0.2336, 0.8437, -0.4375, 0.2105, 0.8437, -0.3938, 0.2336, 0.9062, -0.4375, 0.2336, 0.9062, -0.4375, 0.2105, 0.8437, -0.3938, 0.2105, 0.9062, -0.3938, 0.2336, 0.9062, -0.4375, 0.2105, 0.9062, -0.3938, 0.1875, 0.9062, -0.4375, 0.2336, 0.8437, -0.4375, 0.2105, 0.8437, -0.4813, 0.1875, 0.8437, -0.4375, 0.2105, 0.8437, -0.4813, 0.2336, 0.8437, -0.4375, 0.2105, 0.9062, -0.4813, 0.2105, 0.9062, -0.4813, 0.2336, 0.8437, -0.4375, 0.2336, 0.9062, -0.4375, 0.2105, 0.9062, -0.4813, 0.2336, 0.9062, -0.4375, 0.1875, 0.9062, -0.4375, 0.2105, 0.8437, -0.4813, 0.1644, 0.8437, -0.4813, 0.1875, 0.8437, -0.4375, 0.1644, 0.8437, -0.4813, 0.2105, 0.8437, -0.4813, 0.1644, 0.9062, -0.4813, 0.1644, 0.9062, -0.4813, 0.2105, 0.8437, -0.4813, 0.2105, 0.9062, -0.4813, 0.1644, 0.9062, -0.4813, 0.2105, 0.9062, -0.4813, 0.1875, 0.9062, -0.4375, 0.1644, 0.8437, -0.4813, 0.1414, 0.8437, -0.4375, 0.1875, 0.8437, -0.4375, 0.1414, 0.8437, -0.4375, 0.1644, 0.8437, -0.4813, 0.1414, 0.9062, -0.4375, 0.1414, 0.9062, -0.4375, 0.1644, 0.8437, -0.4813, 0.1644, 0.9062, -0.4813, 0.1414, 0.9062, -0.4375, 0.1644, 0.9062, -0.4813, 0.1875, 0.9062, -0.4375, 0.1414, 0.8437, -0.4375, 0.1644, 0.8437, -0.3938, 0.1875, 0.8437, -0.4375, 0.1644, 0.8437, -0.3938, 0.1414, 0.8437, -0.4375, 0.1644, 0.9062, -0.3938, 0.1644, 0.9062, -0.3938, 0.1414, 0.8437, -0.4375, 0.1414, 0.9062, -0.4375, 0.1644, 0.9062, -0.3938, 0.1414, 0.9062, -0.4375, 0.1875, 0.9062, -0.4375, 0.1644, 0.8437, -0.3938, 0.2105, 0.8437, -0.3938, 0.1875, 0.8437, -0.4375, 0.2105, 0.8437, -0.3938, 0.1644, 0.8437, -0.3938, 0.2105, 0.9062, -0.3938, 0.2105, 0.9062, -0.3938, 0.1644, 0.8437, -0.3938, 0.1644, 0.9062, -0.3938, 0.2105, 0.9062, -0.3938, 0.1644, 0.9062, -0.3938, 0.1875, 0.9062, -0.4375, -0.3621, 0.875, 0.2187, -0.3438, 0.875, 0.2004, -0.375, 0.875, 0.1875, -0.3438, 0.875, 0.2004, -0.3621, 0.875, 0.2187, -0.3438, 1.125, 0.2004, -0.3438, 1.125, 0.2004, -0.3621, 0.875, 0.2187, -0.3621, 1.125, 0.2187, -0.3438, 0.875, 0.2004, -0.3438, 0.875, 0.1746, -0.375, 0.875, 0.1875, -0.3438, 0.875, 0.1746, -0.3438, 0.875, 0.2004, -0.3438, 1.125, 0.1746, -0.3438, 1.125, 0.1746, -0.3438, 0.875, 0.2004, -0.3438, 1.125, 0.2004, -0.3438, 0.875, 0.1746, -0.3621, 0.875, 0.1562, -0.375, 0.875, 0.1875, -0.3621, 0.875, 0.1562, -0.3438, 0.875, 0.1746, -0.3621, 1.125, 0.1562, -0.3621, 1.125, 0.1562, -0.3438, 0.875, 0.1746, -0.3438, 1.125, 0.1746, -0.3621, 0.875, 0.1562, -0.3879, 0.875, 0.1562, -0.375, 0.875, 0.1875, -0.3879, 0.875, 0.1562, -0.3621, 0.875, 0.1562, -0.3879, 1.125, 0.1562, -0.3879, 1.125, 0.1562, -0.3621, 0.875, 0.1562, -0.3621, 1.125, 0.1562, -0.3879, 0.875, 0.1562, -0.4063, 0.875, 0.1746, -0.375, 0.875, 0.1875, -0.4063, 0.875, 0.1746, -0.3879, 0.875, 0.1562, -0.4063, 1.125, 0.1746, -0.4063, 1.125, 0.1746, -0.3879, 0.875, 0.1562, -0.3879, 1.125, 0.1562, -0.4063, 0.875, 0.1746, -0.4063, 0.875, 0.2004, -0.375, 0.875, 0.1875, -0.4063, 0.875, 0.2004, -0.4063, 0.875, 0.1746, -0.4063, 1.125, 0.2004, -0.4063, 1.125, 0.2004, -0.4063, 0.875, 0.1746, -0.4063, 1.125, 0.1746, -0.4063, 0.875, 0.2004, -0.3879, 0.875, 0.2187, -0.375, 0.875, 0.1875, -0.3879, 0.875, 0.2187, -0.4063, 0.875, 0.2004, -0.3879, 1.125, 0.2187, -0.3879, 1.125, 0.2187, -0.4063, 0.875, 0.2004, -0.4063, 1.125, 0.2004, -0.3879, 0.875, 0.2187, -0.3621, 0.875, 0.2187, -0.375, 0.875, 0.1875, -0.3621, 0.875, 0.2187, -0.3879, 0.875, 0.2187, -0.3621, 1.125, 0.2187, -0.3621, 1.125, 0.2187, -0.3879, 0.875, 0.2187, -0.3879, 1.125, 0.2187, -0.3621, 1.075, 0.0125, -0.3438, 1.075, -0.0058, -0.375, 1.1375, -0.0188, -0.3438, 1.075, -0.0058, -0.3621, 1.075, 0.0125, -0.3438, 1.1375, -0.0058, -0.3438, 1.1375, -0.0058, -0.3621, 1.075, 0.0125, -0.3621, 1.1375, 0.0125, -0.3438, 1.075, -0.0058, -0.3438, 1.075, -0.0317, -0.375, 1.1375, -0.0188, -0.3438, 1.075, -0.0317, -0.3438, 1.075, -0.0058, -0.3438, 1.1375, -0.0317, -0.3438, 1.1375, -0.0317, -0.3438, 1.075, -0.0058, -0.3438, 1.1375, -0.0058, -0.3438, 1.075, -0.0317, -0.3621, 1.075, -0.05, -0.375, 1.1375, -0.0188, -0.3621, 1.075, -0.05, -0.3438, 1.075, -0.0317, -0.3621, 1.1375, -0.05, -0.3621, 1.1375, -0.05, -0.3438, 1.075, -0.0317, -0.3438, 1.1375, -0.0317, -0.3621, 1.075, -0.05, -0.3879, 1.075, -0.05, -0.375, 1.1375, -0.0188, -0.3879, 1.075, -0.05, -0.3621, 1.075, -0.05, -0.3879, 1.1375, -0.05, -0.3879, 1.1375, -0.05, -0.3621, 1.075, -0.05, -0.3621, 1.1375, -0.05, -0.3879, 1.075, -0.05, -0.4063, 1.075, -0.0317, -0.375, 1.1375, -0.0188, -0.4063, 1.075, -0.0317, -0.3879, 1.075, -0.05, -0.4063, 1.1375, -0.0317, -0.4063, 1.1375, -0.0317, -0.3879, 1.075, -0.05, -0.3879, 1.1375, -0.05, -0.4063, 1.075, -0.0317, -0.4063, 1.075, -0.0058, -0.375, 1.1375, -0.0188, -0.4063, 1.075, -0.0058, -0.4063, 1.075, -0.0317, -0.4063, 1.1375, -0.0058, -0.4063, 1.1375, -0.0058, -0.4063, 1.075, -0.0317, -0.4063, 1.1375, -0.0317, -0.4063, 1.075, -0.0058, -0.3879, 1.075, 0.0125, -0.375, 1.1375, -0.0188, -0.3879, 1.075, 0.0125, -0.4063, 1.075, -0.0058, -0.3879, 1.1375, 0.0125, -0.3879, 1.1375, 0.0125, -0.4063, 1.075, -0.0058, -0.4063, 1.1375, -0.0058, -0.3879, 1.075, 0.0125, -0.3621, 1.075, 0.0125, -0.375, 1.1375, -0.0188, -0.3621, 1.075, 0.0125, -0.3879, 1.075, 0.0125, -0.3621, 1.1375, 0.0125, -0.3621, 1.1375, 0.0125, -0.3879, 1.075, 0.0125, -0.3879, 1.1375, 0.0125, -0.3438, 1.2004, 0.125, -0.3621, 1.2188, 0.125, -0.3438, 1.2004, 0.0312, -0.3438, 1.2004, 0.0312, -0.3621, 1.2188, 0.125, -0.3621, 1.2188, 0.0312, -0.3438, 1.1745, 0.125, -0.3438, 1.2004, 0.125, -0.3438, 1.1745, 0.0312, -0.3438, 1.1745, 0.0312, -0.3438, 1.2004, 0.125, -0.3438, 1.2004, 0.0312, -0.3621, 1.1562, 0.125, -0.3438, 1.1745, 0.125, -0.3621, 1.1562, 0.0312, -0.3621, 1.1562, 0.0312, -0.3438, 1.1745, 0.125, -0.3438, 1.1745, 0.0312, -0.3879, 1.1562, 0.125, -0.3621, 1.1562, 0.125, -0.3879, 1.1562, 0.0312, -0.3879, 1.1562, 0.0312, -0.3621, 1.1562, 0.125, -0.3621, 1.1562, 0.0312, -0.4063, 1.1745, 0.125, -0.3879, 1.1562, 0.125, -0.4063, 1.1745, 0.0312, -0.4063, 1.1745, 0.0312, -0.3879, 1.1562, 0.125, -0.3879, 1.1562, 0.0312, -0.4063, 1.2004, 0.125, -0.4063, 1.1745, 0.125, -0.4063, 1.2004, 0.0312, -0.4063, 1.2004, 0.0312, -0.4063, 1.1745, 0.125, -0.4063, 1.1745, 0.0312, -0.3879, 1.2188, 0.125, -0.4063, 1.2004, 0.125, -0.3879, 1.2188, 0.0312, -0.3879, 1.2188, 0.0312, -0.4063, 1.2004, 0.125, -0.4063, 1.2004, 0.0312, -0.3621, 1.2188, 0.125, -0.3879, 1.2188, 0.125, -0.3621, 1.2188, 0.0312, -0.3621, 1.2188, 0.0312, -0.3879, 1.2188, 0.125, -0.3879, 1.2188, 0.0312, -0.3879, 1.1531, 0.0156, -0.3879, 1.1562, 0.0312, -0.3621, 1.1531, 0.0156, -0.3621, 1.1531, 0.0156, -0.3879, 1.1562, 0.0312, -0.3621, 1.1562, 0.0312, -0.3621, 1.1531, 0.0156, -0.3621, 1.1562, 0.0312, -0.3438, 1.1641, 0.0028, -0.3438, 1.1641, 0.0028, -0.3621, 1.1562, 0.0312, -0.3438, 1.1745, 0.0312, -0.4063, 1.1641, 0.0028, -0.4063, 1.1745, 0.0312, -0.3879, 1.1531, 0.0156, -0.3879, 1.1531, 0.0156, -0.4063, 1.1745, 0.0312, -0.3879, 1.1562, 0.0312, -0.4063, 1.1796, -0.0153, -0.4063, 1.2004, 0.0312, -0.4063, 1.1641, 0.0028, -0.4063, 1.1641, 0.0028, -0.4063, 1.2004, 0.0312, -0.4063, 1.1745, 0.0312, -0.3438, 1.1641, 0.0028, -0.3438, 1.1745, 0.0312, -0.3438, 1.1796, -0.0153, -0.3438, 1.1796, -0.0153, -0.3438, 1.1745, 0.0312, -0.3438, 1.2004, 0.0312, -0.3438, 1.1796, -0.0153, -0.3438, 1.2004, 0.0312, -0.3621, 1.1906, -0.0281, -0.3621, 1.1906, -0.0281, -0.3438, 1.2004, 0.0312, -0.3621, 1.2188, 0.0312, -0.3621, 1.1906, -0.0281, -0.3621, 1.2188, 0.0312, -0.3879, 1.1906, -0.0281, -0.3879, 1.1906, -0.0281, -0.3621, 1.2188, 0.0312, -0.3879, 1.2188, 0.0312, -0.3879, 1.1906, -0.0281, -0.3879, 1.2188, 0.0312, -0.4063, 1.1796, -0.0153, -0.4063, 1.1796, -0.0153, -0.3879, 1.2188, 0.0312, -0.4063, 1.2004, 0.0312, -0.3621, 1.1469, 0.1469, -0.3621, 1.1562, 0.125, -0.3879, 1.1469, 0.1469, -0.3879, 1.1469, 0.1469, -0.3621, 1.1562, 0.125, -0.3879, 1.1562, 0.125, -0.3879, 1.1469, 0.1469, -0.3879, 1.1562, 0.125, -0.4063, 1.1597, 0.1597, -0.4063, 1.1597, 0.1597, -0.3879, 1.1562, 0.125, -0.4063, 1.1745, 0.125, -0.3438, 1.1597, 0.1597, -0.3438, 1.1745, 0.125, -0.3621, 1.1469, 0.1469, -0.3621, 1.1469, 0.1469, -0.3438, 1.1745, 0.125, -0.3621, 1.1562, 0.125, -0.3438, 1.1778, 0.1778, -0.3438, 1.2004, 0.125, -0.3438, 1.1597, 0.1597, -0.3438, 1.1597, 0.1597, -0.3438, 1.2004, 0.125, -0.3438, 1.1745, 0.125, -0.4063, 1.1597, 0.1597, -0.4063, 1.1745, 0.125, -0.4063, 1.1778, 0.1778, -0.4063, 1.1778, 0.1778, -0.4063, 1.1745, 0.125, -0.4063, 1.2004, 0.125, -0.4063, 1.1778, 0.1778, -0.4063, 1.2004, 0.125, -0.3879, 1.1906, 0.1906, -0.3879, 1.1906, 0.1906, -0.4063, 1.2004, 0.125, -0.3879, 1.2188, 0.125, -0.3879, 1.1906, 0.1906, -0.3879, 1.2188, 0.125, -0.3621, 1.1906, 0.1906, -0.3621, 1.1906, 0.1906, -0.3879, 1.2188, 0.125, -0.3621, 1.2188, 0.125, -0.3621, 1.1906, 0.1906, -0.3621, 1.2188, 0.125, -0.3438, 1.1778, 0.1778, -0.3438, 1.1778, 0.1778, -0.3621, 1.2188, 0.125, -0.3438, 1.2004, 0.125, -0.3621, 1.1906, 0.1906, -0.3621, 1.125, 0.2187, -0.3879, 1.1906, 0.1906, -0.3879, 1.1906, 0.1906, -0.3621, 1.125, 0.2187, -0.3879, 1.125, 0.2187, -0.3879, 1.1906, 0.1906, -0.3879, 1.125, 0.2187, -0.4063, 1.1778, 0.1778, -0.4063, 1.1778, 0.1778, -0.3879, 1.125, 0.2187, -0.4063, 1.125, 0.2004, -0.4063, 1.1778, 0.1778, -0.4063, 1.125, 0.2004, -0.4063, 1.1597, 0.1597, -0.4063, 1.1597, 0.1597, -0.4063, 1.125, 0.2004, -0.4063, 1.125, 0.1746, -0.4063, 1.1597, 0.1597, -0.4063, 1.125, 0.1746, -0.3879, 1.1469, 0.1469, -0.3879, 1.1469, 0.1469, -0.4063, 1.125, 0.1746, -0.3879, 1.125, 0.1562, -0.3879, 1.1469, 0.1469, -0.3879, 1.125, 0.1562, -0.3621, 1.1469, 0.1469, -0.3621, 1.1469, 0.1469, -0.3879, 1.125, 0.1562, -0.3621, 1.125, 0.1562, -0.3621, 1.1469, 0.1469, -0.3621, 1.125, 0.1562, -0.3438, 1.1597, 0.1597, -0.3438, 1.1597, 0.1597, -0.3621, 1.125, 0.1562, -0.3438, 1.125, 0.1746, -0.3438, 1.1597, 0.1597, -0.3438, 1.125, 0.1746, -0.3438, 1.1778, 0.1778, -0.3438, 1.1778, 0.1778, -0.3438, 1.125, 0.1746, -0.3438, 1.125, 0.2004, -0.3438, 1.1778, 0.1778, -0.3438, 1.125, 0.2004, -0.3621, 1.1906, 0.1906, -0.3621, 1.1906, 0.1906, -0.3438, 1.125, 0.2004, -0.3621, 1.125, 0.2187, -0.3879, 1.1906, -0.0281, -0.3879, 1.1375, -0.05, -0.3621, 1.1906, -0.0281, -0.3621, 1.1906, -0.0281, -0.3879, 1.1375, -0.05, -0.3621, 1.1375, -0.05, -0.3621, 1.1906, -0.0281, -0.3621, 1.1375, -0.05, -0.3438, 1.1796, -0.0153, -0.3438, 1.1796, -0.0153, -0.3621, 1.1375, -0.05, -0.3438, 1.1375, -0.0317, -0.3438, 1.1796, -0.0153, -0.3438, 1.1375, -0.0317, -0.3438, 1.1641, 0.0028, -0.3438, 1.1641, 0.0028, -0.3438, 1.1375, -0.0317, -0.3438, 1.1375, -0.0058, -0.3438, 1.1641, 0.0028, -0.3438, 1.1375, -0.0058, -0.3621, 1.1531, 0.0156, -0.3621, 1.1531, 0.0156, -0.3438, 1.1375, -0.0058, -0.3621, 1.1375, 0.0125, -0.3621, 1.1531, 0.0156, -0.3621, 1.1375, 0.0125, -0.3879, 1.1531, 0.0156, -0.3879, 1.1531, 0.0156, -0.3621, 1.1375, 0.0125, -0.3879, 1.1375, 0.0125, -0.3879, 1.1531, 0.0156, -0.3879, 1.1375, 0.0125, -0.4063, 1.1641, 0.0028, -0.4063, 1.1641, 0.0028, -0.3879, 1.1375, 0.0125, -0.4063, 1.1375, -0.0058, -0.4063, 1.1641, 0.0028, -0.4063, 1.1375, -0.0058, -0.4063, 1.1796, -0.0153, -0.4063, 1.1796, -0.0153, -0.4063, 1.1375, -0.0058, -0.4063, 1.1375, -0.0317, -0.4063, 1.1796, -0.0153, -0.4063, 1.1375, -0.0317, -0.3879, 1.1906, -0.0281, -0.3879, 1.1906, -0.0281, -0.4063, 1.1375, -0.0317, -0.3879, 1.1375, -0.05)
 
-[node name="Node3D" type="Node3D"]
+[node name="Node3D" type="Node3D" unique_id=1127205910]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=999628225]
 
-[node name="Datadrive" parent="StaticBody3D" instance=ExtResource("3_fsc4i")]
+[node name="Datadrive" parent="StaticBody3D" unique_id=1188217884 instance=ExtResource("3_fsc4i")]
 transform = Transform3D(0.734548, 0, 0.678557, 0, 1, 0, -0.678557, 0, 0.734548, 16.6946, -0.682241, -3.6897)
 
-[node name="InvisableWall" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="InvisableWall" type="CollisionShape3D" parent="StaticBody3D" unique_id=1607691622]
 transform = Transform3D(6.49834, 0, 0.247118, 0, 2.70826, 0, -1.40487, 0, 1.14306, 16.4327, 1.70463, 4.72195)
 shape = SubResource("BoxShape3D_t0rxb")
 
-[node name="InvisableWall2" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="InvisableWall2" type="CollisionShape3D" parent="StaticBody3D" unique_id=121886693]
 transform = Transform3D(6.49391, 0.180939, 0.238211, -0.449159, 2.70205, -0.00384424, -1.35259, -0.0285725, 1.14495, 16.2021, 1.87322, 4.99005)
 shape = SubResource("BoxShape3D_rm5bm")
 
-[node name="DoorNode2" parent="StaticBody3D" instance=ExtResource("2_1tuhh")]
+[node name="DoorNode2" parent="StaticBody3D" unique_id=856175093 instance=ExtResource("2_1tuhh")]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 13, -1, -2)
 
-[node name="CollisionShape3D54" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D54" type="CollisionShape3D" parent="StaticBody3D" unique_id=87402193]
 transform = Transform3D(2.62268e-07, 0, 2, 0, 2, 0, -2, 0, 2.62268e-07, 19, -1, 0)
 shape = SubResource("ConcavePolygonShape3D_532w7")
 
-[node name="ShipWallPillar2" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D54"]
+[node name="ShipWallPillar2" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D54" unique_id=702734979]
 mesh = ExtResource("3_w0iei")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D54/ShipWallPillar2"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D54/ShipWallPillar2" unique_id=156876733]
 navigation_mesh = SubResource("NavigationMesh_rdcyb")
 
-[node name="CollisionShape3D56" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D56" type="CollisionShape3D" parent="StaticBody3D" unique_id=1919100485]
 transform = Transform3D(2.62268e-07, 0, 2, 0, 2, 0, -2, 0, 2.62268e-07, 19, -1, -4)
 shape = SubResource("ConcavePolygonShape3D_532w7")
 
-[node name="ShipWallPillar2" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D56"]
+[node name="ShipWallPillar2" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D56" unique_id=1024338024]
 mesh = ExtResource("3_w0iei")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D56/ShipWallPillar2"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D56/ShipWallPillar2" unique_id=1201562847]
 navigation_mesh = SubResource("NavigationMesh_8wpg5")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=470259533]
 transform = Transform3D(-8.74228e-08, 0, -2, 0, 2, 0, 2, 0, -8.74228e-08, 15, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_f8od8")
 
-[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D"]
+[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D" unique_id=75314458]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D/ShipWallCorner1"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D/ShipWallCorner1" unique_id=1321015381]
 navigation_mesh = SubResource("NavigationMesh_0tefp")
 
-[node name="CollisionShape3D22" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D22" type="CollisionShape3D" parent="StaticBody3D" unique_id=1460935167]
 transform = Transform3D(2, 0, -2.13163e-14, 0, 2, 0, 2.13163e-14, 0, 2, 13, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_f8od8")
 
-[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D22"]
+[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D22" unique_id=1858161582]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D22/ShipWallCorner1"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D22/ShipWallCorner1" unique_id=1512473643]
 navigation_mesh = SubResource("NavigationMesh_ykenq")
 
-[node name="CollisionShape3D23" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D23" type="CollisionShape3D" parent="StaticBody3D" unique_id=1902655684]
 transform = Transform3D(-8.74228e-08, 0, -2, 0, 2, 0, 2, 0, -8.74228e-08, 5, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_f8od8")
 
-[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D23"]
+[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D23" unique_id=19490254]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D23/ShipWallCorner1"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D23/ShipWallCorner1" unique_id=938298508]
 navigation_mesh = SubResource("NavigationMesh_8tnji")
 
-[node name="CollisionShape3D24" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D24" type="CollisionShape3D" parent="StaticBody3D" unique_id=81181561]
 transform = Transform3D(-2, 0, 1.74846e-07, 0, 2, 0, -1.74846e-07, 0, -2, 5, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_f8od8")
 
-[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D24"]
+[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D24" unique_id=1551821661]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D24/ShipWallCorner1"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D24/ShipWallCorner1" unique_id=816192271]
 navigation_mesh = SubResource("NavigationMesh_tk8mq")
 
-[node name="CollisionShape3D25" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D25" type="CollisionShape3D" parent="StaticBody3D" unique_id=1719605940]
 transform = Transform3D(2.62268e-07, 0, 2, 0, 2, 0, -2, 0, 2.62268e-07, 13, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_f8od8")
 
-[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D25"]
+[node name="ShipWallCorner1" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D25" unique_id=1870570899]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D25/ShipWallCorner1"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D25/ShipWallCorner1" unique_id=1584884028]
 navigation_mesh = SubResource("NavigationMesh_bjlc4")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=1270585646]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 19, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_7tkrc")
 
-[node name="ShipWallCorner3" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D2"]
+[node name="ShipWallCorner3" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D2" unique_id=1494402043]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D2/ShipWallCorner3"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D2/ShipWallCorner3" unique_id=1849191855]
 navigation_mesh = SubResource("NavigationMesh_aa8qw")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" unique_id=1354737287]
 transform = Transform3D(-8.74228e-08, 0, 2, 0, 2, 0, -2, 0, -8.74228e-08, 19, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_rwhxv")
 
-[node name="ShipWallCorner4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D3"]
+[node name="ShipWallCorner4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D3" unique_id=2094629095]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D3/ShipWallCorner4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D3/ShipWallCorner4" unique_id=1138192039]
 navigation_mesh = SubResource("NavigationMesh_eupvd")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" unique_id=1797875003]
 transform = Transform3D(-2, 0, 1.74846e-07, 0, 2, 0, -1.74846e-07, 0, -2, 15, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_o5f2a")
 
-[node name="ShipWallCorner2" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D4"]
+[node name="ShipWallCorner2" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D4" unique_id=824527196]
 mesh = ExtResource("4_qpbpc")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D4/ShipWallCorner2"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D4/ShipWallCorner2" unique_id=1596860574]
 navigation_mesh = SubResource("NavigationMesh_b8o7w")
 
-[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D" unique_id=1575609681]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 17, -1, 0)
 shape = SubResource("ConcavePolygonShape3D_xd6uw")
 
-[node name="ShipMid" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D5"]
+[node name="ShipMid" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D5" unique_id=664428971]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D5/ShipMid"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D5/ShipMid" unique_id=1611075871]
 navigation_mesh = SubResource("NavigationMesh_jot2j")
 
-[node name="CollisionShape3D6" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="StaticBody3D" unique_id=929616525]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 17, -1, -4)
 shape = SubResource("ConcavePolygonShape3D_hcr6u")
 
-[node name="ShipMid5" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D6"]
+[node name="ShipMid5" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D6" unique_id=327822378]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D6/ShipMid5"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D6/ShipMid5" unique_id=662236834]
 navigation_mesh = SubResource("NavigationMesh_hfxnu")
 
-[node name="CollisionShape3D7" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="StaticBody3D" unique_id=1608174827]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 17, -1, -2)
 shape = SubResource("ConcavePolygonShape3D_p0mcx")
 
-[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D7"]
+[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D7" unique_id=890319977]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D7/ShipMid6"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D7/ShipMid6" unique_id=1256876641]
 navigation_mesh = SubResource("NavigationMesh_2rga5")
 
-[node name="CollisionShape3D19" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D19" type="CollisionShape3D" parent="StaticBody3D" unique_id=1135473880]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 11, -1, -2)
 shape = SubResource("ConcavePolygonShape3D_p0mcx")
 
-[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D19"]
+[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D19" unique_id=1347520076]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D19/ShipMid6"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D19/ShipMid6" unique_id=892787259]
 navigation_mesh = SubResource("NavigationMesh_vhaoh")
 
-[node name="CollisionShape3D20" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D20" type="CollisionShape3D" parent="StaticBody3D" unique_id=116728054]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9, -1, -2)
 shape = SubResource("ConcavePolygonShape3D_p0mcx")
 
-[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D20"]
+[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D20" unique_id=1268345374]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D20/ShipMid6"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D20/ShipMid6" unique_id=160778918]
 navigation_mesh = SubResource("NavigationMesh_7jf3d")
 
-[node name="CollisionShape3D35" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D35" type="CollisionShape3D" parent="StaticBody3D" unique_id=1313341779]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7, -1, 0)
 shape = SubResource("ConcavePolygonShape3D_ge87n")
 
-[node name="ShipMid7" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D35"]
+[node name="ShipMid7" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D35" unique_id=82645811]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D35/ShipMid7"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D35/ShipMid7" unique_id=314885314]
 navigation_mesh = SubResource("NavigationMesh_pxsmu")
 
-[node name="CollisionShape3D36" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D36" type="CollisionShape3D" parent="StaticBody3D" unique_id=2064596693]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9, -1, 0)
 shape = SubResource("ConcavePolygonShape3D_6urpl")
 
-[node name="ShipMid8" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D36"]
+[node name="ShipMid8" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D36" unique_id=399044567]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D36/ShipMid8"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D36/ShipMid8" unique_id=510163369]
 navigation_mesh = SubResource("NavigationMesh_ysjmh")
 
-[node name="CollisionShape3D37" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D37" type="CollisionShape3D" parent="StaticBody3D" unique_id=781596820]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 11, -1, 0)
 shape = SubResource("ConcavePolygonShape3D_dfjv7")
 
-[node name="ShipMid9" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D37"]
+[node name="ShipMid9" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D37" unique_id=991939755]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D37/ShipMid9"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D37/ShipMid9" unique_id=1552852249]
 navigation_mesh = SubResource("NavigationMesh_ahfd8")
 
-[node name="CollisionShape3D38" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D38" type="CollisionShape3D" parent="StaticBody3D" unique_id=1854318571]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 11, -1, -4)
 shape = SubResource("ConcavePolygonShape3D_jn7wt")
 
-[node name="ShipMid10" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D38"]
+[node name="ShipMid10" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D38" unique_id=1948606954]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D38/ShipMid10"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D38/ShipMid10" unique_id=717996692]
 navigation_mesh = SubResource("NavigationMesh_vkvwx")
 
-[node name="CollisionShape3D39" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D39" type="CollisionShape3D" parent="StaticBody3D" unique_id=455967836]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 9, -1, -4)
 shape = SubResource("ConcavePolygonShape3D_ckuj6")
 
-[node name="ShipMid11" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D39"]
+[node name="ShipMid11" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D39" unique_id=358457770]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D39/ShipMid11"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D39/ShipMid11" unique_id=967228354]
 navigation_mesh = SubResource("NavigationMesh_f70r6")
 
-[node name="CollisionShape3D40" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D40" type="CollisionShape3D" parent="StaticBody3D" unique_id=1731695576]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7, -1, -4)
 shape = SubResource("ConcavePolygonShape3D_3e2pp")
 
-[node name="ShipMid12" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D40"]
+[node name="ShipMid12" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D40" unique_id=422756511]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D40/ShipMid12"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D40/ShipMid12" unique_id=834464526]
 navigation_mesh = SubResource("NavigationMesh_mif07")
 
-[node name="CollisionShape3D21" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D21" type="CollisionShape3D" parent="StaticBody3D" unique_id=1510677951]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 7, -1, -2)
 shape = SubResource("ConcavePolygonShape3D_p0mcx")
 
-[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D21"]
+[node name="ShipMid6" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D21" unique_id=2018402453]
 mesh = ExtResource("5_hhj6g")
 skeleton = NodePath("../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D21/ShipMid6"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D21/ShipMid6" unique_id=350663225]
 navigation_mesh = SubResource("NavigationMesh_e32vy")
 
-[node name="CollisionShape3D8" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="StaticBody3D" unique_id=1907153855]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 17, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_suv48")
 
-[node name="ShipWallBase" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D8"]
+[node name="ShipWallBase" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D8" unique_id=93188482]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D8/ShipWallBase"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D8/ShipWallBase" unique_id=1392028311]
 navigation_mesh = SubResource("NavigationMesh_vuovh")
 
-[node name="CollisionShape3D10" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D10" type="CollisionShape3D" parent="StaticBody3D" unique_id=536574066]
 transform = Transform3D(-8.74228e-08, 0, 2, 0, 2, 0, -2, 0, -8.74228e-08, 19, -1, -2)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D10"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D10" unique_id=1000748946]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D10/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D10/ShipWallBase4" unique_id=626298803]
 navigation_mesh = SubResource("NavigationMesh_dt552")
 
-[node name="CollisionShape3D26" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D26" type="CollisionShape3D" parent="StaticBody3D" unique_id=1226489106]
 transform = Transform3D(-2, 0, -1.74846e-07, 0, 2, 0, 1.74846e-07, 0, -2, 11, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D26"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D26" unique_id=1129389025]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D26/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D26/ShipWallBase4" unique_id=1935004500]
 navigation_mesh = SubResource("NavigationMesh_qhoja")
 
-[node name="CollisionShape3D27" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D27" type="CollisionShape3D" parent="StaticBody3D" unique_id=1783204835]
 transform = Transform3D(-2, 0, -1.74846e-07, 0, 2, 0, 1.74846e-07, 0, -2, 9, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D27"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D27" unique_id=1341786437]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D27/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D27/ShipWallBase4" unique_id=623865268]
 navigation_mesh = SubResource("NavigationMesh_aglt6")
 
-[node name="CollisionShape3D28" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D28" type="CollisionShape3D" parent="StaticBody3D" unique_id=1615225808]
 transform = Transform3D(-2, 0, -1.74846e-07, 0, 2, 0, 1.74846e-07, 0, -2, 7, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D28"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D28" unique_id=563122540]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D28/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D28/ShipWallBase4" unique_id=1181407869]
 navigation_mesh = SubResource("NavigationMesh_s3dcd")
 
-[node name="CollisionShape3D29" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D29" type="CollisionShape3D" parent="StaticBody3D" unique_id=2077573078]
 transform = Transform3D(2.62268e-07, 0, -2, 0, 2, 0, 2, 0, 2.62268e-07, 5, -1, -4)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D29"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D29" unique_id=1338058478]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D29/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D29/ShipWallBase4" unique_id=2136403444]
 navigation_mesh = SubResource("NavigationMesh_vv67e")
 
-[node name="CollisionShape3D30" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D30" type="CollisionShape3D" parent="StaticBody3D" unique_id=1616696628]
 transform = Transform3D(2.62268e-07, 0, -2, 0, 2, 0, 2, 0, 2.62268e-07, 5, -1, -2)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D30"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D30" unique_id=1310263792]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D30/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D30/ShipWallBase4" unique_id=2145336246]
 navigation_mesh = SubResource("NavigationMesh_hgyrm")
 
-[node name="CollisionShape3D31" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D31" type="CollisionShape3D" parent="StaticBody3D" unique_id=1020072232]
 transform = Transform3D(2.62268e-07, 0, -2, 0, 2, 0, 2, 0, 2.62268e-07, 5, -1, 0)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D31"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D31" unique_id=3847109]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D31/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D31/ShipWallBase4" unique_id=1077854981]
 navigation_mesh = SubResource("NavigationMesh_x5nqs")
 
-[node name="CollisionShape3D32" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D32" type="CollisionShape3D" parent="StaticBody3D" unique_id=762495794]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 7, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D32"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D32" unique_id=1342038060]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D32/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D32/ShipWallBase4" unique_id=532389]
 navigation_mesh = SubResource("NavigationMesh_w8382")
 
-[node name="CollisionShape3D33" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D33" type="CollisionShape3D" parent="StaticBody3D" unique_id=1205630193]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 9, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D33"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D33" unique_id=1204864192]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D33/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D33/ShipWallBase4" unique_id=1781906668]
 navigation_mesh = SubResource("NavigationMesh_vs1ay")
 
-[node name="CollisionShape3D34" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D34" type="CollisionShape3D" parent="StaticBody3D" unique_id=1130999110]
 transform = Transform3D(2, 0, 3.49691e-07, 0, 2, 0, -3.49691e-07, 0, 2, 11, -1, 2)
 shape = SubResource("ConcavePolygonShape3D_ie8yh")
 
-[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D34"]
+[node name="ShipWallBase4" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D34" unique_id=826501337]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D34/ShipWallBase4"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D34/ShipWallBase4" unique_id=1461330910]
 navigation_mesh = SubResource("NavigationMesh_uw0r5")
 
-[node name="CollisionShape3D12" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="StaticBody3D" unique_id=366497626]
 transform = Transform3D(-2, 0, -1.74846e-07, 0, 2, 0, 1.74846e-07, 0, -2, 17, -1, -6)
 shape = SubResource("ConcavePolygonShape3D_7nk5g")
 
-[node name="ShipWallBase7" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D12"]
+[node name="ShipWallBase7" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D12" unique_id=1103732072]
 mesh = ExtResource("6_p7oow")
 skeleton = NodePath("../../..")
 
-[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D12/ShipWallBase7"]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="StaticBody3D/CollisionShape3D12/ShipWallBase7" unique_id=775688265]
 navigation_mesh = SubResource("NavigationMesh_o78gp")
 
-[node name="ElectricalBox4" type="MeshInstance3D" parent="StaticBody3D"]
+[node name="ElectricalBox4" type="MeshInstance3D" parent="StaticBody3D" unique_id=1765042632]
 transform = Transform3D(-2, 0, -1.74846e-07, 0, 2, 0, 1.74846e-07, 0, -2, 17.7991, -0.963526, -6.01891)
 material_override = SubResource("StandardMaterial3D_3l00b")
 mesh = ExtResource("8_wvuk5")
 skeleton = NodePath("../..")
 
-[node name="CollisionShape3D9" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D9" type="CollisionShape3D" parent="StaticBody3D" unique_id=194134149]
 transform = Transform3D(3.23661, 0.366085, 0.184548, -0.381773, 2.51066, -0.934154, -0.307907, 0.735204, 3.09816, 18.6058, -1.02489, 0.511005)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D9"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D9" unique_id=752786848]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D11" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D11" type="CollisionShape3D" parent="StaticBody3D" unique_id=183493444]
 transform = Transform3D(2.6241, 0.690528, 1.74271, -0.859901, 2.54089, -0.246416, -1.75809, -0.212104, 2.72168, 17.1289, -1.2354, 1.12286)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D11"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D11" unique_id=1522533489]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D13" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="StaticBody3D" unique_id=1697080283]
 transform = Transform3D(2.41127, -0.578471, 2.07406, 1.05993, 2.49587, -0.159998, -1.94384, 0.643364, 2.48555, 16.2609, -1.09086, 1.03277)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D13"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D13" unique_id=104478502]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D14" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="StaticBody3D" unique_id=301844175]
 transform = Transform3D(2.6312, 0.589391, 1.78756, -0.120403, 2.49332, -1.06392, -1.94385, 0.643364, 2.48555, 15.1126, -1.47506, 1.69081)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D14"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D14" unique_id=243082140]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D15" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="StaticBody3D" unique_id=1747284820]
 transform = Transform3D(2.6312, 0.589391, 1.78756, -0.120403, 2.49332, -1.06392, -1.94385, 0.643364, 2.48555, 15.8752, -0.516707, 2.10777)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D15"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D15" unique_id=140999817]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D16" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D16" type="CollisionShape3D" parent="StaticBody3D" unique_id=862861718]
 transform = Transform3D(2.61992, -0.0586997, 1.94197, -0.445895, 2.55294, 0.705893, -1.91139, -0.676014, 2.49715, 16.9817, -0.823138, 2.10777)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D16"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D16" unique_id=633362942]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D17" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D17" type="CollisionShape3D" parent="StaticBody3D" unique_id=521423483]
 transform = Transform3D(2.61279, 0.253208, 1.92782, -0.215097, 2.62896, -0.234065, -1.96043, 0.0490199, 2.595, 18.2145, -0.352547, 1.79398)
 shape = SubResource("ConcavePolygonShape3D_e0abj")
 
-[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D17"]
+[node name="TrashBag" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D17" unique_id=1471916282]
 transform = Transform3D(1, -4.65661e-09, 0, 1.86265e-09, 1, 1.49012e-08, -7.45058e-09, -2.98023e-08, 1, 0, 0, 0)
 mesh = ExtResource("9_sbhn8")
 skeleton = NodePath("../../../CaliRoom")
 
-[node name="CollisionShape3D18" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D18" type="CollisionShape3D" parent="StaticBody3D" unique_id=1026246834]
 transform = Transform3D(-8.74228e-08, 0, 2, 0, 1.71129, 0, -2, 0, -8.74228e-08, 19.0921, -0.56697, -1.98128)
 shape = SubResource("ConcavePolygonShape3D_at2l3")
 
-[node name="Kitchen" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D18"]
+[node name="Kitchen" type="MeshInstance3D" parent="StaticBody3D/CollisionShape3D18" unique_id=974801736]
 mesh = ExtResource("10_uupgn")
 skeleton = NodePath("../../..")
 
-[node name="CameraMallHall" parent="StaticBody3D" instance=ExtResource("4_md582")]
+[node name="CameraMallHall" parent="StaticBody3D" unique_id=169059870 instance=ExtResource("4_md582")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 14.1535, 2.48224, 1.74425)
 
-[node name="CameraTrigger" parent="StaticBody3D/CameraMallHall" instance=ExtResource("5_fbotx")]
+[node name="CameraTrigger" parent="StaticBody3D/CameraMallHall" unique_id=1652234196 instance=ExtResource("5_fbotx")]
 transform = Transform3D(27.7845, 0, 0, 0, 10.9824, 0, 0, 0, 41.065, 8.69869, -13.8874, -16.281)
 
-[node name="Datadrive2" parent="StaticBody3D" instance=ExtResource("13_s83kp")]
+[node name="Datadrive2" parent="StaticBody3D" unique_id=351252193 instance=ExtResource("13_s83kp")]
 transform = Transform3D(0.825961, 0, -0.563728, 0, 1, 0, 0.563728, 0, 0.825961, 14.0148, -1.6296, 0.483771)
 
-[node name="CameraCaliRoom" parent="." instance=ExtResource("4_md582")]
+[node name="CameraCaliRoom" parent="." unique_id=525978690 instance=ExtResource("4_md582")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 6.07921, 3.56573, 1.77162)
 
-[node name="CameraTrigger" parent="CameraCaliRoom" instance=ExtResource("5_fbotx")]
+[node name="CameraTrigger" parent="CameraCaliRoom" unique_id=1787455789 instance=ExtResource("5_fbotx")]
 transform = Transform3D(52.8248, 0, 0, 0, 18.0274, 0, 0, 0, 43.3888, 11.8447, -10.3013, -17.8524)
 
-[node name="CameraCaliRoom2" parent="." instance=ExtResource("4_md582")]
+[node name="CameraCaliRoom2" parent="." unique_id=1685458561 instance=ExtResource("4_md582")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 15.2784, 3.56573, 1.77162)
 
-[node name="CameraTrigger" parent="CameraCaliRoom2" instance=ExtResource("5_fbotx")]
+[node name="CameraTrigger" parent="CameraCaliRoom2" unique_id=1127649433 instance=ExtResource("5_fbotx")]
 transform = Transform3D(26.3236, 0, 0, 0, 18.0274, 0, 0, 0, 43.3888, 9.14957, -10.3013, -17.8524)
 
-[node name="Player" parent="." instance=ExtResource("14_7cyl8")]
+[node name="Player" parent="." unique_id=826089003 instance=ExtResource("14_7cyl8")]
 transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 8.9434, 1.57686, -3.1243)

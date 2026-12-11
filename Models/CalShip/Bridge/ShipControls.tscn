@@ -511,73 +511,59 @@ shape = SubResource("ConcavePolygonShape3D_64aaw")
 
 [node name="Controls" type="MeshInstance3D" parent="." unique_id=904536505]
 mesh = SubResource("ArrayMesh_pq0on")
-skeleton = NodePath("")
 
 [node name="Interactable" type="MeshInstance3D" parent="." unique_id=1187559687]
 visible = false
 material_overlay = ExtResource("2_ny3x5")
 mesh = SubResource("ArrayMesh_v7awq")
-skeleton = NodePath("")
 
 [node name="mesh" type="MeshInstance3D" parent="." unique_id=1433649961]
 transform = Transform3D(-1, 1.2246467e-16, -8.271806e-25, 1.2060416e-16, 0.9848077, 0.17364818, 2.1265768e-17, 0.17364818, -0.98480785, -1.15625, 0.759375, -0.6875)
 mesh = SubResource("ArrayMesh_gm6hl")
-skeleton = NodePath("")
 
 [node name="mesh2" type="MeshInstance3D" parent="." unique_id=294815109]
 transform = Transform3D(-1, 1.2246467e-16, -8.271806e-25, 1.2060416e-16, 0.9848077, 0.17364818, 2.1265768e-17, 0.17364818, -0.98480785, -0.46875, 0.759375, -0.6875)
 mesh = SubResource("ArrayMesh_w48p5")
-skeleton = NodePath("")
 
 [node name="mesh3" type="MeshInstance3D" parent="." unique_id=199035260]
 transform = Transform3D(-1, -1.2246467e-16, 8.271806e-25, -1.2060416e-16, 0.9848077, 0.17364818, -2.1265768e-17, 0.17364818, -0.98480785, 1.1625, 0.759375, -0.6875)
 mesh = SubResource("ArrayMesh_md6xh")
-skeleton = NodePath("")
 
 [node name="mesh4" type="MeshInstance3D" parent="." unique_id=729578152]
 transform = Transform3D(-1, -1.2246467e-16, 8.271806e-25, -1.2060416e-16, 0.9848077, 0.17364818, -2.1265768e-17, 0.17364818, -0.98480785, 0.475, 0.759375, -0.6875)
 mesh = SubResource("ArrayMesh_lw57p")
-skeleton = NodePath("")
 
 [node name="cylinder" type="MeshInstance3D" parent="." unique_id=2021464037]
 transform = Transform3D(1, 0, 0, 0, 0.9848077, -0.17364818, 0, 0.17364818, 0.9848077, -1.15625, 0.7625, -0.34375)
 mesh = SubResource("ArrayMesh_ms75a")
-skeleton = NodePath("")
 
 [node name="cylinder2" type="MeshInstance3D" parent="." unique_id=1799763413]
 transform = Transform3D(1, 0, 0, 0, 0.9848077, -0.17364818, 0, 0.17364818, 0.9848077, -0.46875, 0.775, -0.46875)
 mesh = SubResource("ArrayMesh_i1gsx")
-skeleton = NodePath("")
 
 [node name="cylinder3" type="MeshInstance3D" parent="." unique_id=531027839]
 transform = Transform3D(1, 0, 0, 0, 0.9848077, -0.17364818, 0, 0.17364818, 0.9848077, 1.1625, 0.775, -0.46875)
 mesh = SubResource("ArrayMesh_7qosc")
-skeleton = NodePath("")
 
 [node name="cylinder4" type="MeshInstance3D" parent="." unique_id=680744528]
 transform = Transform3D(1, 0, 0, 0, 0.9848077, -0.17364818, 0, 0.17364818, 0.9848077, 0.475, 0.7625, -0.34375)
 mesh = SubResource("ArrayMesh_sfqhr")
-skeleton = NodePath("")
 
 [node name="mesh5" type="MeshInstance3D" parent="." unique_id=263437940]
 transform = Transform3D(1, 0, 0, 0, 0.7071067, -0.7071068, 0, 0.7071068, 0.7071067, -0.96875, 0.1875, -0.58125)
 mesh = SubResource("ArrayMesh_urmwm")
-skeleton = NodePath("")
 
 [node name="mesh6" type="MeshInstance3D" parent="." unique_id=987334053]
 transform = Transform3D(1, 0, 0, 0, 0.7071067, -0.7071068, 0, 0.7071068, 0.7071067, -0.65625, 0.1875, -0.58125)
 mesh = SubResource("ArrayMesh_eeetb")
-skeleton = NodePath("")
 
 [node name="mesh7" type="MeshInstance3D" parent="." unique_id=2139820747]
 transform = Transform3D(1, 0, 0, 0, 0.7071067, -0.7071068, 0, 0.7071068, 0.7071067, 0.6625, 0.1875, -0.58125)
 mesh = SubResource("ArrayMesh_mi6u8")
-skeleton = NodePath("")
 
 [node name="mesh8" type="MeshInstance3D" parent="." unique_id=103781890]
 transform = Transform3D(1, 0, 0, 0, 0.7071067, -0.7071068, 0, 0.7071068, 0.7071067, 0.975, 0.1875, -0.58125)
 mesh = SubResource("ArrayMesh_hp3om")
-skeleton = NodePath("")
 
 [node name="group" type="Node3D" parent="." unique_id=642864262]
 transform = Transform3D(1, 0, 0, 0, 0.76604444, -0.64278764, 0, 0.64278764, 0.76604444, 0, 0.65, -0.1765625)
@@ -585,4 +571,3 @@ transform = Transform3D(1, 0, 0, 0, 0.76604444, -0.64278764, 0, 0.64278764, 0.76
 [node name="cylinder5" type="MeshInstance3D" parent="group" unique_id=1652996782]
 transform = Transform3D(-1.1920929e-07, 1.0000001, 1.4901161e-08, -0.9396927, -1.1920929e-07, -0.34202015, -0.34202015, 1.4901161e-08, 0.9396926, -0.125, 0, 0)
 mesh = SubResource("ArrayMesh_ich6h")
-skeleton = NodePath("")

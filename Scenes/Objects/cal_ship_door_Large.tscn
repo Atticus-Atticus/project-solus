@@ -294,7 +294,6 @@ shape = SubResource("BoxShape3D_fuwtd")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6875, 0)
 material_overlay = ExtResource("3_x0yqq")
 mesh = SubResource("ArrayMesh_yekcu")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="group" unique_id=1161597311]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6875, 0)
@@ -306,7 +305,6 @@ shape = SubResource("ConcavePolygonShape3D_l3mnl")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9375, 0)
 material_overlay = ExtResource("3_x0yqq")
 mesh = SubResource("ArrayMesh_x0yqq")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="group/group2" unique_id=411806799]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9375, 0)
@@ -318,7 +316,6 @@ shape = SubResource("ConcavePolygonShape3D_h2ob4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1875, 0)
 material_overlay = ExtResource("3_x0yqq")
 mesh = SubResource("ArrayMesh_0680l")
-skeleton = NodePath("")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="group/group2/group3" unique_id=252630201]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1875, 0)
