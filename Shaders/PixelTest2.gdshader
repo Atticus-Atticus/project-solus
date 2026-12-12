@@ -14,7 +14,7 @@ uniform bool invert = false;
 
 vec4 get_gradient_color(sampler2D src, float position) {
 	position = clamp(position, 0.01, 0.99); // Color at 0.0 and 1.0 get interpolated by both end
-    return texture(src, vec2(position, 0.5));
+	return texture(src, vec2(position, 0.5));
 }
 
 float square_shape(vec2 uv, vec2 size) {
@@ -54,7 +54,7 @@ vec2 segmented_bar(vec2 uv) {
 
 float snap(float original, float numerator, float denominator)
 {
-    return round(original * denominator / numerator) * numerator / denominator;
+	return round(original * denominator / numerator) * numerator / denominator;
 }
 
 vec3 hsv_to_rgb(vec3 color) {
